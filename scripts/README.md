@@ -1,0 +1,9 @@
+# scripts
+
+- `run_extension.py <run-id>`: the sealed extension run. It checks the seal first and refuses to write into an existing run directory. Outputs go to results/extension/<run-id>/.
+- `build_env.sh`: builds the pristine and instrumented private copies of the Cosine models and the analysis venv. It is sealed, so it keeps the absolute paths of the laptop it ran on; on another machine run the same three steps by hand (environment/README.md).
+- `run_amendment_1.py <run-id>`: the AMENDMENT-1 run (development slice D and the 10% and 15% latency thresholds). It checks both seals (results/freeze.json and results/freeze-amendment-1.json) and draws the same price streams as the sealed runner.
+- `write_claims_md.py`: writes CLAIMS.md from claims.json.
+- `compare_reserved_prices.py`: compares the code's hourly rates for the 6 AWS and 7 Azure VM types with public 2026 rates (AWS bulk price list rows for us-east-1, Azure Retail Prices API for eastus) saved in private/prices-raw/, and writes results/price-basis-2026.json.
+- `check_build_equivalence.py`: builds two private pristine copies of the released code (only the execution mode changed, one with the print-only dump lines), runs them and the instrumented copy on slice D and the 9 cohort mixes, diffs every printed continuum row and every dumped configuration, and re-selects each cell on the full tuple (provider, VM type, count, latency, design class). Outputs go to results/build-equivalence/.
+- `run_amendment_2.py <run-id>`: the AMENDMENT-2 run on the sealed dumps (slack-margin sweep, the cap-forced and feasible-regret split, equal-spend regret, the common price multiplier control, leave-one-workload-out rates, the run without G and H, and the N check). Each finished part is written once to results/extension/<run-id>/parts/, so a stopped run resumes.

@@ -1,0 +1,172 @@
+{
+ "0.0000": {
+  "counts": {
+   "cap_forced_count": 62811,
+   "changed_cap_exceeded_count": 76541,
+   "changed_count": 145513,
+   "changed_within_cap_count": 68972,
+   "equal_spend_gain_median_when_regret": 0.15398647191180037,
+   "equal_spend_regret_count": 5027,
+   "feasible_regret_count": 58974,
+   "feasible_regret_gain_median": 0.23927021024426331,
+   "material_count": 121785,
+   "no_feasible_new_count": 0,
+   "pairs": 200000
+  },
+  "rates": {
+   "cap_exceeded": 0.382705,
+   "cap_forced": 0.314055,
+   "cap_forced_0.05": 0.314055,
+   "cap_forced_0.10": 0.280925,
+   "cap_forced_0.15": 0.25468,
+   "changed": 0.727565,
+   "equal_spend_regret": 0.025135,
+   "feasible_regret": 0.29487,
+   "feasible_regret_0.05": 0.29487,
+   "feasible_regret_0.10": 0.268105,
+   "feasible_regret_0.15": 0.21589,
+   "hard_overrun": 0.382705,
+   "material": 0.608925,
+   "material_0.05": 0.608925,
+   "material_0.10": 0.54903,
+   "material_0.15": 0.47057,
+   "no_feasible_new": 0.0
+  }
+ },
+ "0.0200": {
+  "counts": {
+   "cap_forced_count": 63961,
+   "changed_cap_exceeded_count": 72464,
+   "changed_count": 150565,
+   "changed_within_cap_count": 78101,
+   "equal_spend_gain_median_when_regret": 0.34890252368143626,
+   "equal_spend_regret_count": 9463,
+   "feasible_regret_count": 65854,
+   "feasible_regret_gain_median": 0.22280960985912776,
+   "material_count": 129815,
+   "no_feasible_new_count": 0,
+   "pairs": 200000
+  },
+  "rates": {
+   "cap_exceeded": 0.36232,
+   "cap_forced": 0.319805,
+   "cap_forced_0.05": 0.319805,
+   "cap_forced_0.10": 0.27554,
+   "cap_forced_0.15": 0.233805,
+   "changed": 0.752825,
+   "equal_spend_regret": 0.047315,
+   "feasible_regret": 0.32927,
+   "feasible_regret_0.05": 0.32927,
+   "feasible_regret_0.10": 0.297875,
+   "feasible_regret_0.15": 0.227205,
+   "hard_overrun": 0.26807,
+   "material": 0.649075,
+   "material_0.05": 0.649075,
+   "material_0.10": 0.573415,
+   "material_0.15": 0.46101,
+   "no_feasible_new": 0.0
+  }
+ },
+ "0.0500": {
+  "counts": {
+   "cap_forced_count": 50451,
+   "changed_cap_exceeded_count": 64068,
+   "changed_count": 141692,
+   "changed_within_cap_count": 77624,
+   "equal_spend_gain_median_when_regret": 0.3970611989663254,
+   "equal_spend_regret_count": 5511,
+   "feasible_regret_count": 66581,
+   "feasible_regret_gain_median": 0.2370611968320799,
+   "material_count": 117032,
+   "no_feasible_new_count": 0,
+   "pairs": 200000
+  },
+  "rates": {
+   "cap_exceeded": 0.32034,
+   "cap_forced": 0.252255,
+   "cap_forced_0.05": 0.252255,
+   "cap_forced_0.10": 0.238905,
+   "cap_forced_0.15": 0.22285,
+   "changed": 0.70846,
+   "equal_spend_regret": 0.027555,
+   "feasible_regret": 0.332905,
+   "feasible_regret_0.05": 0.332905,
+   "feasible_regret_0.10": 0.28577,
+   "feasible_regret_0.15": 0.250075,
+   "hard_overrun": 0.12927,
+   "material": 0.58516,
+   "material_0.05": 0.58516,
+   "material_0.10": 0.524675,
+   "material_0.15": 0.472925,
+   "no_feasible_new": 0.0
+  }
+ },
+ "0.1000": {
+  "counts": {
+   "cap_forced_count": 45878,
+   "changed_cap_exceeded_count": 60347,
+   "changed_count": 137523,
+   "changed_within_cap_count": 77176,
+   "equal_spend_gain_median_when_regret": 0.3628276070736395,
+   "equal_spend_regret_count": 8063,
+   "feasible_regret_count": 64831,
+   "feasible_regret_gain_median": 0.20867907554276827,
+   "material_count": 110709,
+   "no_feasible_new_count": 0,
+   "pairs": 200000
+  },
+  "rates": {
+   "cap_exceeded": 0.301735,
+   "cap_forced": 0.22939,
+   "cap_forced_0.05": 0.22939,
+   "cap_forced_0.10": 0.204825,
+   "cap_forced_0.15": 0.182275,
+   "changed": 0.687615,
+   "equal_spend_regret": 0.040315,
+   "feasible_regret": 0.324155,
+   "feasible_regret_0.05": 0.324155,
+   "feasible_regret_0.10": 0.291225,
+   "feasible_regret_0.15": 0.231495,
+   "hard_overrun": 0.01052,
+   "material": 0.553545,
+   "material_0.05": 0.553545,
+   "material_0.10": 0.49605,
+   "material_0.15": 0.41377,
+   "no_feasible_new": 0.0
+  }
+ },
+ "0.1304": {
+  "counts": {
+   "cap_forced_count": 53230,
+   "changed_cap_exceeded_count": 55626,
+   "changed_count": 124877,
+   "changed_within_cap_count": 69251,
+   "equal_spend_gain_median_when_regret": 0.31167962555370876,
+   "equal_spend_regret_count": 11199,
+   "feasible_regret_count": 58209,
+   "feasible_regret_gain_median": 0.22724079219427365,
+   "material_count": 111439,
+   "no_feasible_new_count": 0,
+   "pairs": 200000
+  },
+  "rates": {
+   "cap_exceeded": 0.27813,
+   "cap_forced": 0.26615,
+   "cap_forced_0.05": 0.26615,
+   "cap_forced_0.10": 0.2334,
+   "cap_forced_0.15": 0.208725,
+   "changed": 0.624385,
+   "equal_spend_regret": 0.055995,
+   "feasible_regret": 0.291045,
+   "feasible_regret_0.05": 0.291045,
+   "feasible_regret_0.10": 0.26756,
+   "feasible_regret_0.15": 0.23842,
+   "hard_overrun": 0.0,
+   "material": 0.557195,
+   "material_0.05": 0.557195,
+   "material_0.10": 0.50096,
+   "material_0.15": 0.447145,
+   "no_feasible_new": 0.0
+  }
+ }
+}

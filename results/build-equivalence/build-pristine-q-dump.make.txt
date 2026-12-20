@@ -1,0 +1,52 @@
+mkdir -p build/./src/
+cc -O3  -c src/VM_library.c -o build/./src/VM_library.c.o
+mkdir -p build/./src/
+cc -O3  -c src/design_space_navigation.c -o build/./src/design_space_navigation.c.o
+mkdir -p build/./src/
+cc -O3  -c src/compare_designs.c -o build/./src/compare_designs.c.o
+mkdir -p build/./src/
+cc -O3  -c src/read_cost.c -o build/./src/read_cost.c.o
+mkdir -p build/./src/
+cc -O3  -c src/experiments.c -o build/./src/experiments.c.o
+mkdir -p build/./src/
+cc -O3  -c src/continuum.c -o build/./src/continuum.c.o
+mkdir -p build/./src/
+cc -O3  -c src/parameter_computation.c -o build/./src/parameter_computation.c.o
+mkdir -p build/./src/
+cc -O3  -c src/update_cost.c -o build/./src/update_cost.c.o
+mkdir -p build/./src/
+cc -O3  -c src/long_scan_cost.c -o build/./src/long_scan_cost.c.o
+mkdir -p build/./src/
+cc -O3  -c src/parallelism.c -o build/./src/parallelism.c.o
+mkdir -p build/./src/
+cc -O3  -c src/compression_library.c -o build/./src/compression_library.c.o
+mkdir -p build/./src/
+cc -O3  -c src/index.c -o build/./src/index.c.o
+mkdir -p build/./src/
+cc -O3  -c src/design_template.c -o build/./src/design_template.c.o
+mkdir -p build/./src/
+cc -O3  -c src/workload.c -o build/./src/workload.c.o
+mkdir -p build/./src/
+cc -O3  -c src/SLA_factors.c -o build/./src/SLA_factors.c.o
+mkdir -p build/./src/
+cc -O3  -c src/VM_migration.c -o build/./src/VM_migration.c.o
+mkdir -p build/./src/
+cc -O3  -c src/short_scan_cost.c -o build/./src/short_scan_cost.c.o
+cc ./build/./src/VM_library.c.o ./build/./src/design_space_navigation.c.o ./build/./src/compare_designs.c.o ./build/./src/read_cost.c.o ./build/./src/experiments.c.o ./build/./src/continuum.c.o ./build/./src/parameter_computation.c.o ./build/./src/update_cost.c.o ./build/./src/long_scan_cost.c.o ./build/./src/parallelism.c.o ./build/./src/compression_library.c.o ./build/./src/index.c.o ./build/./src/design_template.c.o ./build/./src/workload.c.o ./build/./src/SLA_factors.c.o ./build/./src/VM_migration.c.o ./build/./src/short_scan_cost.c.o -o build/a.out  -lm
+In file included from src/index.c:16:
+src/include/index.h:20:6: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+   20 | void setPricesBasedOnScheme();
+      |      ^
+src/index.c:41:6: note: conflicting prototype is here
+   41 | void setPricesBasedOnScheme(double cost)
+      |      ^
+In file included from src/index.c:16:
+src/include/index.h:17:6: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a subsequent definition [-Wdeprecated-non-prototype]
+   17 | void initParameters();
+      |      ^
+src/index.c:165:6: note: conflicting prototype is here
+  165 | void initParameters(double cost)
+      |      ^
+2 warnings generated.
+
+make exit=0

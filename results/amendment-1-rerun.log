@@ -1,0 +1,41 @@
+{
+ "cohort_first_seed": {
+  "0.05": [
+   0.34753555555555554,
+   [
+    0.2751822222222222,
+    0.44119745833333335
+   ]
+  ],
+  "0.10": [
+   0.22122666666666665,
+   [
+    0.15123855555555557,
+    0.321726125
+   ]
+  ],
+  "0.15": [
+   0.10814000000000001,
+   [
+    0.04528055555555556,
+    0.19356415277777772
+   ]
+  ]
+ },
+ "verdicts": {
+  "0.05": "contradicts the report sentence",
+  "0.10": "contradicts the report sentence",
+  "0.15": "inconclusive"
+ },
+ "identity_main_1": true,
+ "D_first_seed": {
+  "material_0.05": 0.608925,
+  "material_0.10": 0.54903,
+  "material_0.15": 0.47057,
+  "changed": 0.727565,
+  "provider_switch": 0.05896,
+  "class_switch": 0.03512,
+  "overrun": 0.382705
+ }
+}
+exit=0

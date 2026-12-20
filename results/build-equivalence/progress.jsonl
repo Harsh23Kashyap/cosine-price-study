@@ -1,0 +1,32 @@
+{"build": "pristine-q", "sha256": "72928e27ba8c9cc83f14b4b62edddca50be9aad3153fc632119f36e095aabb3c"}
+{"build": "pristine-q-dump", "sha256": "14e1d7e2528dcf28784a6849fa685ffef4fed683e8136782cec8bbee028147a8"}
+{"workload": "D", "variant": "pristine-q", "returncode": 0}
+{"workload": "D", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "D", "compared": true}
+{"workload": "A", "variant": "pristine-q", "returncode": 0}
+{"workload": "A", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "A", "compared": true}
+{"workload": "B", "variant": "pristine-q", "returncode": 0}
+{"workload": "B", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "B", "compared": true}
+{"workload": "C", "variant": "pristine-q", "returncode": 0}
+{"workload": "C", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "C", "compared": true}
+{"workload": "E", "variant": "pristine-q", "returncode": 0}
+{"workload": "E", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "E", "compared": true}
+{"workload": "F", "variant": "pristine-q", "returncode": 0}
+{"workload": "F", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "F", "compared": true}
+{"workload": "G", "variant": "pristine-q", "returncode": 0}
+{"workload": "G", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "G", "compared": true}
+{"workload": "H", "variant": "pristine-q", "returncode": 0}
+{"workload": "H", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "H", "compared": true}
+{"workload": "I", "variant": "pristine-q", "returncode": 0}
+{"workload": "I", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "I", "compared": true}
+{"workload": "J", "variant": "pristine-q", "returncode": 0}
+{"workload": "J", "variant": "pristine-q-dump", "returncode": 0}
+{"workload": "J", "compared": true}

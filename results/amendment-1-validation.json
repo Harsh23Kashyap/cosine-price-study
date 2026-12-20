@@ -1,0 +1,1275 @@
+{
+ "validator": "validate/validate_amendment_1.py",
+ "label": "separately implemented local validation",
+ "amendment": "AMENDMENT-1.md",
+ "run_id": "amend-1-main",
+ "inputs": {
+  "results/extension/amend-1-main/summary.json": "42ee76477635c061dd0d688a023c59201953d5220d795fc0393386fc6034e984",
+  "results/extension/amend-1-main/progress.jsonl": "bdb62bce8773db4d44b7adf26aa67358f461575f3dec83c8172fd236901e7dbd",
+  "results/extension/amend-1-main/continua/workload-A/configs.tsv": "550bbeee73cfe93d9ac2ce3f14fe46ba9aacc74b0dc31a091d6a4e428e89cadf",
+  "results/extension/amend-1-main/continua/workload-A/stdout.txt": "5f970602c8c575502af0755185037b40b3bf846808873d06d125d009a8c5cd75",
+  "results/extension/amend-1-main/continua/workload-A/workload.json": "ebc9452356ed12f8e22dd1e2c12006ae0c1a889621a95a8571a64da16adf770b",
+  "results/extension/amend-1-main/continua/workload-A/receipt.json.gz": "ff388da2afc56b4bbb4079662cc8ce6aa5c566aa8ad4e8eb5ba32067b064a96b",
+  "results/extension/amend-1-main/continua/workload-B/configs.tsv": "dc6cc8626b77403185594a1e8c2e90140f7c15656c295b9f4565a06e84e9e9a1",
+  "results/extension/amend-1-main/continua/workload-B/stdout.txt": "e09b5eff371559faff2bff31a53d7553ed043a4ed5c71da814c7143bf3530a9b",
+  "results/extension/amend-1-main/continua/workload-B/workload.json": "085c5e6289ee7def7d5a850bb0734d061d8b9202a125c862896eaa1f4ca2d2d3",
+  "results/extension/amend-1-main/continua/workload-B/receipt.json.gz": "bd9a1701c13f9b22db92cb1a452a7768d62bb02f4eecd6abb3625930411106b5",
+  "results/extension/amend-1-main/continua/workload-C/configs.tsv": "bed721e53397daf470b3be48befa2ed7f7870c4448713d92706c22ea5ca48cd6",
+  "results/extension/amend-1-main/continua/workload-C/stdout.txt": "b9160146832679586549fa1f57320aced9118f44b775d355851b6a0ebf28195b",
+  "results/extension/amend-1-main/continua/workload-C/workload.json": "1c3e0df96aed647900abea0ff8b5be3d4dc4d42e66eafd420eb31334f6ecaedd",
+  "results/extension/amend-1-main/continua/workload-C/receipt.json.gz": "8362f6597ed434bee805af0489114c3ddf5af356279b4d46251021e7ad554bec",
+  "results/extension/amend-1-main/continua/workload-D/configs.tsv": "90fa534892308b9919adf5d799da94868b5966b69451204a320dcd5bcffcadee",
+  "results/extension/amend-1-main/continua/workload-D/stdout.txt": "9b1119b8f407b1337e422b504a3fbb39c2ee02d702d4acd064a74446b24d37f4",
+  "results/extension/amend-1-main/continua/workload-D/workload.json": "96030998d9d4c8ae4f00356ef9b5ddd9f68cc01c9a2ad2970ff6b492c4b39df5",
+  "results/extension/amend-1-main/continua/workload-D/receipt.json.gz": "375d9100179d32ea38374c079d1e7339e87e58bc5fff3082bd002464a786ad6d",
+  "results/extension/amend-1-main/continua/workload-E/configs.tsv": "3d2217a4ef31e19260cd3dd058e40d5215787794538fa309eb69bfdc4facea10",
+  "results/extension/amend-1-main/continua/workload-E/stdout.txt": "44d52bcd45608b542e75608776164b278d843b0e45680225efa0fd32a250b73e",
+  "results/extension/amend-1-main/continua/workload-E/workload.json": "560cd5b67568c5fdbf23fc372ad56b5f45fba603c23fead00508648f5f7cf041",
+  "results/extension/amend-1-main/continua/workload-E/receipt.json.gz": "b01ab4443749d5f277f95c546eba124348fe8b03a0eddb4bb2486a62ddb922fe",
+  "results/extension/amend-1-main/continua/workload-F/configs.tsv": "2399d9cae1dedafc40992b19a15fe5c72d069dd5756ecae913ce2ea53e27de93",
+  "results/extension/amend-1-main/continua/workload-F/stdout.txt": "a2b27b11e971cbe5cb758523547943c9880648dfc911719b48d5e1e9abd8754e",
+  "results/extension/amend-1-main/continua/workload-F/workload.json": "3644b35de0b7b30710cd0b9996942d08c95f082b9b1f7db718a12a31e0a72880",
+  "results/extension/amend-1-main/continua/workload-F/receipt.json.gz": "5c400aa628fcd6b4cdd501cb6d7e9ee4c6eac6d5d47f8a781347775968933e96",
+  "results/extension/amend-1-main/continua/workload-G/configs.tsv": "df08a14edbe555419d903cdeea19f4aaa47a6a04fc4eaf93290cee94ad305b38",
+  "results/extension/amend-1-main/continua/workload-G/stdout.txt": "167504a6556b256afe07894138982bb7182073ec6585a31b47ad6ee2b0a6b394",
+  "results/extension/amend-1-main/continua/workload-G/workload.json": "13f54bd307fa04ca0b83fc1635e0e66b86e58f4f77426eef0c0a5d6e4f1b90cf",
+  "results/extension/amend-1-main/continua/workload-G/receipt.json.gz": "d6466e98a91a4b152360a91e78ebfec17005b84ca368ec0cb53e52fcf7cad7d2",
+  "results/extension/amend-1-main/continua/workload-H/configs.tsv": "d5cbb32a029cc0f24997d55ded0fa6797e7700e3e7945d7e84a2476858e98ac1",
+  "results/extension/amend-1-main/continua/workload-H/stdout.txt": "50a82deb44adc4a4f220288acb352664ea316397391ed6ff91863192eb2566d2",
+  "results/extension/amend-1-main/continua/workload-H/workload.json": "67b07041442900d99dfd45cbb9a28a1936eba790b10a3155c97158c432682551",
+  "results/extension/amend-1-main/continua/workload-H/receipt.json.gz": "2267d802db13086b511b8f4f34395e74038dfaa83d68272ddf98e7a3812ba8f2",
+  "results/extension/amend-1-main/continua/workload-I/configs.tsv": "7879dececc5fead7fb1268a0ce85c17efd46df511081c9929668f23af1ede687",
+  "results/extension/amend-1-main/continua/workload-I/stdout.txt": "b9d402df587fe847db3772e04ea9915ea56dc74d7c73f2c38eb1a1058bdd4ed1",
+  "results/extension/amend-1-main/continua/workload-I/workload.json": "219a78f0911862d0d4a69c3aa7b40fb4671fe103c87d3796f775b8f058dd11d5",
+  "results/extension/amend-1-main/continua/workload-I/receipt.json.gz": "cd6f94d481b7ee5952c0b4fcc349e22c4e8f4d4b61a67f4ec7464d97df4039e0",
+  "results/extension/amend-1-main/continua/workload-J/configs.tsv": "9cf51eaa261205f62febf5ddb0670114e87be8d9d4c31fd990193e1db79bc678",
+  "results/extension/amend-1-main/continua/workload-J/stdout.txt": "bc3273dd4166f3d4849438310bad1f780d3c0dc06e3d30c05c2ce97b90cfe1b9",
+  "results/extension/amend-1-main/continua/workload-J/workload.json": "58a550918827e13233655f36cd7adf6c3fc4fd3b6e1467b47ddd1e58caab8b9b",
+  "results/extension/amend-1-main/continua/workload-J/receipt.json.gz": "8ccd37b512059fd0d68d76eb01935d2ab5a17c6c2f42ec0edc1767b1943c6c9c",
+  "results/freeze.json": "1b1bba68e6dd292c4c4fbb2d89c671777e7de33040619f0ef1ca7b652a09f995",
+  "results/freeze-amendment-1.json": "8d0ecf9da5efeeb4274ffbeec45ac04db8e11897f1e422fc0a82c937133f5a58",
+  "data/prices-2026.csv": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+  "results/extension/main-1/summary.json": "d47074b25ab7f79c8090eb467aab1cfecdf335ebb5127ca5432ae408ef2e6bea"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "results/freeze.json: hash PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash data/prices-2026.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash data/prices-2026.manifest.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash environment/pyproject.toml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash environment/uv.lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash private/notes/cosine-dump.patch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash private/upstream/cosine_dump/build/a.out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash scripts/build_env.sh",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash scripts/run_extension.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash src/cosine_run.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash src/prices.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash src/reprice.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze.json: hash tests/test_reprice.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash AMENDMENT-1.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash data/prices-2026.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash data/prices-2026.manifest.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash environment/pyproject.toml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash environment/uv.lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash private/notes/cosine-dump.patch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash private/upstream/cosine_dump/build/a.out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash scripts/run_amendment_1.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash scripts/run_extension.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash src/cosine_run.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash src/prices.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/freeze-amendment-1.json: hash src/reprice.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "both seals name the same binary",
+   "ok": true,
+   "detail": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32"
+  },
+  {
+   "name": "membership: cohort plus development slice D",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "A: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A: workload settings",
+   "ok": true,
+   "detail": "mix [10, 0, 20, 70, 0, 0]"
+  },
+  {
+   "name": "A: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "A: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "A: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "A: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B: workload settings",
+   "ok": true,
+   "detail": "mix [70, 25, 0, 5, 0, 0]"
+  },
+  {
+   "name": "B: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "B: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "B: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "B: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C: workload settings",
+   "ok": true,
+   "detail": "mix [0, 70, 0, 30, 0, 0]"
+  },
+  {
+   "name": "C: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "C: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "C: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "C: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: workload settings",
+   "ok": true,
+   "detail": "mix [25, 25, 25, 25, 0, 0]"
+  },
+  {
+   "name": "D: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "D: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "D: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "E: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E: workload settings",
+   "ok": true,
+   "detail": "mix [10, 25, 5, 30, 10, 20]"
+  },
+  {
+   "name": "E: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "E: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "E: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "E: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F: workload settings",
+   "ok": true,
+   "detail": "mix [10, 0, 70, 20, 0, 0]"
+  },
+  {
+   "name": "F: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "F: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "F: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "F: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G: workload settings",
+   "ok": true,
+   "detail": "mix [0, 0, 0, 30, 70, 0]"
+  },
+  {
+   "name": "G: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "G: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "G: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "G: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H: workload settings",
+   "ok": true,
+   "detail": "mix [0, 0, 0, 30, 20, 50]"
+  },
+  {
+   "name": "H: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "H: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "H: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "H: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I: workload settings",
+   "ok": true,
+   "detail": "mix [25, 25, 25, 25, 0, 0]"
+  },
+  {
+   "name": "I: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "I: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "I: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "I: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "J: binary hash in workload.json and receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "J: receipt return code 0 and stdout kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "J: workload settings",
+   "ok": true,
+   "detail": "mix [10, 25, 5, 30, 10, 20]"
+  },
+  {
+   "name": "J: 600 homogeneous rows, no latency ties",
+   "ok": true,
+   "detail": "rows 600"
+  },
+  {
+   "name": "J: cost rebuild (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "2.21e-16"
+  },
+  {
+   "name": "J: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "J: dump byte-identical to the sealed run main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "settings: thresholds 0.05, 0.10, 0.15; 10,000 draws; seeds 0 to 4; s = 0.15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 0 threshold 0.05: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 0 threshold 0.05: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.05: cluster bootstrap recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2747 to 0.4387; reported [0.2751822222222222, 0.44119745833333335]"
+  },
+  {
+   "name": "cohort threshold 0.05: verdict follows the sealed rule",
+   "ok": true,
+   "detail": "contradicts the report sentence"
+  },
+  {
+   "name": "cohort threshold 0.05: our verdict agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 0 threshold 0.10: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 0 threshold 0.10: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.10: cluster bootstrap recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.1518 to 0.3203; reported [0.15123855555555557, 0.321726125]"
+  },
+  {
+   "name": "cohort threshold 0.10: verdict follows the sealed rule",
+   "ok": true,
+   "detail": "contradicts the report sentence"
+  },
+  {
+   "name": "cohort threshold 0.10: our verdict agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 0 threshold 0.15: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 0 threshold 0.15: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.15: cluster bootstrap recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0452 to 0.1949; reported [0.04528055555555556, 0.19356415277777772]"
+  },
+  {
+   "name": "cohort threshold 0.15: verdict follows the sealed rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "cohort threshold 0.15: our verdict agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 0: 5% column equals the sealed main-1 primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 1 threshold 0.05: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 1 threshold 0.05: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 1 threshold 0.10: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 1 threshold 0.10: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 1 threshold 0.15: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 1 threshold 0.15: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 1: 5% column equals the sealed main-1 primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 2 threshold 0.05: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 2 threshold 0.05: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 2 threshold 0.10: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 2 threshold 0.10: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 2 threshold 0.15: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 2 threshold 0.15: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 2: 5% column equals the sealed main-1 primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 3 threshold 0.05: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 3 threshold 0.05: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 3 threshold 0.10: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 3 threshold 0.10: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 3 threshold 0.15: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 3 threshold 0.15: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 3: 5% column equals the sealed main-1 primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 4 threshold 0.05: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 4 threshold 0.05: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 4 threshold 0.10: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 4 threshold 0.10: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 4 threshold 0.15: per-workload rates recomputed exactly",
+   "ok": true,
+   "detail": "max diff 0"
+  },
+  {
+   "name": "cohort seed 4 threshold 0.15: mean is the 9-workload average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed 4: 5% column equals the sealed main-1 primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort seed spread recomputed and at most 1 percentage point",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "changed pairs at seed 0: count and share above each threshold",
+   "ok": true,
+   "detail": "n 856141"
+  },
+  {
+   "name": "changed pairs at seed 0: quartiles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.02, threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.05, threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.1, threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.15, threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_regional_2026 threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_ondemand_2026_basis threshold 0.05: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.05: no workload rate rises as the threshold widens (follows from the definition)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.02, threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.05, threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.1, threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.15, threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_regional_2026 threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_ondemand_2026_basis threshold 0.10: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.10: no workload rate rises as the threshold widens (follows from the definition)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.02, threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.05, threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.1, threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose s = 0.15, threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_regional_2026 threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort_ondemand_2026_basis threshold 0.15: recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort threshold 0.15: no workload rate rises as the threshold widens (follows from the definition)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort dose 5% column equals main-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: kept apart (no D key in any cohort block)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: 20 of 20 valid 2021 cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: reported 2021 choices equal our selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: Figure 5(D) labels at $20K and $45K as matched before the seal",
+   "ok": true,
+   "detail": "{20000.0: ('AWS', 'r5d.2xlarge', 30, 'B-Tree'), 45000.0: ('AZURE', 'E64 v3', 24, 'LSH')}"
+  },
+  {
+   "name": "D seed 0 material_0.05: recomputed",
+   "ok": true,
+   "detail": "reported 0.608925, ours 0.608925"
+  },
+  {
+   "name": "D seed 0 material_0.10: recomputed",
+   "ok": true,
+   "detail": "reported 0.549030, ours 0.549030"
+  },
+  {
+   "name": "D seed 0 material_0.15: recomputed",
+   "ok": true,
+   "detail": "reported 0.470570, ours 0.470570"
+  },
+  {
+   "name": "D seed 0 changed: recomputed",
+   "ok": true,
+   "detail": "reported 0.727565, ours 0.727565"
+  },
+  {
+   "name": "D seed 0 provider_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.058960, ours 0.058960"
+  },
+  {
+   "name": "D seed 0 class_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.035120, ours 0.035120"
+  },
+  {
+   "name": "D seed 0 overrun: recomputed",
+   "ok": true,
+   "detail": "reported 0.382705, ours 0.382705"
+  },
+  {
+   "name": "D seed 1 material_0.05: recomputed",
+   "ok": true,
+   "detail": "reported 0.610070, ours 0.610070"
+  },
+  {
+   "name": "D seed 1 material_0.10: recomputed",
+   "ok": true,
+   "detail": "reported 0.551320, ours 0.551320"
+  },
+  {
+   "name": "D seed 1 material_0.15: recomputed",
+   "ok": true,
+   "detail": "reported 0.472410, ours 0.472410"
+  },
+  {
+   "name": "D seed 1 changed: recomputed",
+   "ok": true,
+   "detail": "reported 0.729135, ours 0.729135"
+  },
+  {
+   "name": "D seed 1 provider_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.058840, ours 0.058840"
+  },
+  {
+   "name": "D seed 1 class_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.034990, ours 0.034990"
+  },
+  {
+   "name": "D seed 1 overrun: recomputed",
+   "ok": true,
+   "detail": "reported 0.378980, ours 0.378980"
+  },
+  {
+   "name": "D seed 2 material_0.05: recomputed",
+   "ok": true,
+   "detail": "reported 0.608920, ours 0.608920"
+  },
+  {
+   "name": "D seed 2 material_0.10: recomputed",
+   "ok": true,
+   "detail": "reported 0.549535, ours 0.549535"
+  },
+  {
+   "name": "D seed 2 material_0.15: recomputed",
+   "ok": true,
+   "detail": "reported 0.471540, ours 0.471540"
+  },
+  {
+   "name": "D seed 2 changed: recomputed",
+   "ok": true,
+   "detail": "reported 0.728115, ours 0.728115"
+  },
+  {
+   "name": "D seed 2 provider_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.059280, ours 0.059280"
+  },
+  {
+   "name": "D seed 2 class_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.035830, ours 0.035830"
+  },
+  {
+   "name": "D seed 2 overrun: recomputed",
+   "ok": true,
+   "detail": "reported 0.378850, ours 0.378850"
+  },
+  {
+   "name": "D seed 3 material_0.05: recomputed",
+   "ok": true,
+   "detail": "reported 0.609925, ours 0.609925"
+  },
+  {
+   "name": "D seed 3 material_0.10: recomputed",
+   "ok": true,
+   "detail": "reported 0.551245, ours 0.551245"
+  },
+  {
+   "name": "D seed 3 material_0.15: recomputed",
+   "ok": true,
+   "detail": "reported 0.472730, ours 0.472730"
+  },
+  {
+   "name": "D seed 3 changed: recomputed",
+   "ok": true,
+   "detail": "reported 0.729110, ours 0.729110"
+  },
+  {
+   "name": "D seed 3 provider_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.058570, ours 0.058570"
+  },
+  {
+   "name": "D seed 3 class_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.035405, ours 0.035405"
+  },
+  {
+   "name": "D seed 3 overrun: recomputed",
+   "ok": true,
+   "detail": "reported 0.380190, ours 0.380190"
+  },
+  {
+   "name": "D seed 4 material_0.05: recomputed",
+   "ok": true,
+   "detail": "reported 0.608385, ours 0.608385"
+  },
+  {
+   "name": "D seed 4 material_0.10: recomputed",
+   "ok": true,
+   "detail": "reported 0.549530, ours 0.549530"
+  },
+  {
+   "name": "D seed 4 material_0.15: recomputed",
+   "ok": true,
+   "detail": "reported 0.471270, ours 0.471270"
+  },
+  {
+   "name": "D seed 4 changed: recomputed",
+   "ok": true,
+   "detail": "reported 0.728070, ours 0.728070"
+  },
+  {
+   "name": "D seed 4 provider_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.058610, ours 0.058610"
+  },
+  {
+   "name": "D seed 4 class_switch: recomputed",
+   "ok": true,
+   "detail": "reported 0.035180, ours 0.035180"
+  },
+  {
+   "name": "D seed 4 overrun: recomputed",
+   "ok": true,
+   "detail": "reported 0.380670, ours 0.380670"
+  },
+  {
+   "name": "D: overrun size when over (n, median, max)",
+   "ok": true,
+   "detail": "n 76541"
+  },
+  {
+   "name": "D: latency gain when changed and feasible (n, median, p95)",
+   "ok": true,
+   "detail": "n 68972"
+  },
+  {
+   "name": "D: dose_response_independent at every spread and threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: dose_response_provider_level at every spread and threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: regional 2026 at every threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: 2026 on-demand basis at every threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D: seed spread recomputed",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the 10% and 15% cohort blocks at seed 0",
+   "rejected": true,
+   "failed_checks": [
+    "cohort seed 0 threshold 0.10: per-workload rates recomputed exactly",
+    "cohort threshold 0.10: cluster bootstrap recomputed (abs tol 0.01)",
+    "cohort threshold 0.10: verdict follows the sealed rule",
+    "cohort seed 0 threshold 0.15: per-workload rates recomputed exactly"
+   ]
+  },
+  {
+   "name": "score change: cohort 15% rate of C raised by 0.01 with a consistent mean",
+   "rejected": true,
+   "failed_checks": [
+    "cohort seed 0 threshold 0.15: per-workload rates recomputed exactly",
+    "cohort seed spread recomputed and at most 1 percentage point"
+   ]
+  },
+  {
+   "name": "score change: D material rate at 15% raised by 0.005",
+   "rejected": true,
+   "failed_checks": [
+    "D seed 0 material_0.15: recomputed"
+   ]
+  },
+  {
+   "name": "score change: regional 15% rate of B lowered by 0.02",
+   "rejected": true,
+   "failed_checks": [
+    "cohort_regional_2026 threshold 0.15: recomputed exactly"
+   ]
+  },
+  {
+   "name": "score change: dose s = 0.05 at 10% for A raised by 0.003",
+   "rejected": true,
+   "failed_checks": [
+    "cohort dose s = 0.05, threshold 0.10: recomputed exactly"
+   ]
+  },
+  {
+   "name": "score change: sealed main-1 value of H at seed 2 moved by 1e-6",
+   "rejected": true,
+   "failed_checks": [
+    "cohort seed 2: 5% column equals the sealed main-1 primary"
+   ]
+  },
+  {
+   "name": "score change: latency of the D row 30 x r5d.2xlarge (the $20K choice) raised 10%",
+   "rejected": true,
+   "failed_checks": [
+    "D: 2021 re-selection equals the C code's printed choice at 20 budgets",
+    "D seed 0 material_0.10: recomputed",
+    "D seed 0 material_0.15: recomputed",
+    "D seed 1 material_0.10: recomputed"
+   ]
+  },
+  {
+   "name": "score change: one cost in the B dump raised 1%",
+   "rejected": true,
+   "failed_checks": [
+    "B: cost rebuild (rel err <= 1e-6)",
+    "B: dump byte-identical to the sealed run main-1"
+   ]
+  },
+  {
+   "name": "membership change: D pooled into the cohort 5% block",
+   "rejected": true,
+   "failed_checks": [
+    "cohort seed 0 threshold 0.05: per-workload rates recomputed exactly",
+    "cohort seed 0: 5% column equals the sealed main-1 primary",
+    "cohort seed spread recomputed and at most 1 percentage point",
+    "D: kept apart (no D key in any cohort block)"
+   ]
+  },
+  {
+   "name": "membership change: workload D removed",
+   "rejected": true,
+   "failed_checks": [
+    "membership: cohort plus development slice D",
+    "development slice D present"
+   ]
+  },
+  {
+   "name": "membership change: D mix changed in workload.json",
+   "rejected": true,
+   "failed_checks": [
+    "D: workload settings"
+   ]
+  },
+  {
+   "name": "label flip: 15% verdict set to contradicts",
+   "rejected": true,
+   "failed_checks": [
+    "cohort threshold 0.15: verdict follows the sealed rule",
+    "cohort threshold 0.15: our verdict agrees"
+   ]
+  },
+  {
+   "name": "label flip: D $20K choice VM changed",
+   "rejected": true,
+   "failed_checks": [
+    "D: reported 2021 choices equal our selection",
+    "D: Figure 5(D) labels at $20K and $45K as matched before the seal"
+   ]
+  },
+  {
+   "name": "hash: one byte of AMENDMENT-1.md changed",
+   "rejected": true,
+   "failed_checks": [
+    "results/freeze-amendment-1.json: hash AMENDMENT-1.md"
+   ]
+  },
+  {
+   "name": "hash: binary sha256 in the J receipt replaced",
+   "rejected": true,
+   "failed_checks": [
+    "J: binary hash in workload.json and receipt"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.34753555555555554,
+  "cohort_thresholds_seed_0": {
+   "0.05": {
+    "mean": 0.34753555555555554,
+    "ci95_own_bootstrap": [
+     0.27465768055555556,
+     0.4387165
+    ],
+    "verdict": "contradicts the report sentence"
+   },
+   "0.10": {
+    "mean": 0.22122666666666665,
+    "ci95_own_bootstrap": [
+     0.15181025,
+     0.3202888888888889
+    ],
+    "verdict": "contradicts the report sentence"
+   },
+   "0.15": {
+    "mean": 0.10814000000000001,
+    "ci95_own_bootstrap": [
+     0.04519055555555555,
+     0.19494055555555556
+    ],
+    "verdict": "inconclusive"
+   }
+  },
+  "development_slice_D_seed_0": {
+   "material_0.05": 0.608925,
+   "material_0.10": 0.54903,
+   "material_0.15": 0.47057
+  }
+ },
+ "notes": [
+  "Price draws follow the streams fixed in AMENDMENT-1.md and are compared exactly; bootstrap intervals use our own streams (tolerance 0.01 for the cohort, 0.02 for D's budget resampling)."
+ ]
+}

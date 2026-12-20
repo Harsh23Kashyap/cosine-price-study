@@ -1,0 +1,16 @@
+{"workload": "A", "status": "dumped", "configs": 600, "seconds": 22.299, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "B", "status": "dumped", "configs": 600, "seconds": 10.784, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "C", "status": "dumped", "configs": 600, "seconds": 10.229, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "E", "status": "dumped", "configs": 600, "seconds": 20.115, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "F", "status": "dumped", "configs": 600, "seconds": 14.517, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "G", "status": "dumped", "configs": 600, "seconds": 8.307, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "H", "status": "dumped", "configs": 600, "seconds": 8.906, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "I", "status": "dumped", "configs": 600, "seconds": 34.185, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "J", "status": "dumped", "configs": 600, "seconds": 27.677, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"seed": 0, "primary_mean": 0.34753555555555554}
+{"seed": 1, "primary_mean": 0.34780388888888886}
+{"seed": 2, "primary_mean": 0.34803666666666666}
+{"seed": 3, "primary_mean": 0.3479877777777778}
+{"seed": 4, "primary_mean": 0.34762222222222217}
+{"stage": "dose-response done"}
+{"stage": "done", "seconds": 223.3}

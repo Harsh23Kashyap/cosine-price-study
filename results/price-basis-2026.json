@@ -1,0 +1,163 @@
+{
+ "label": "authored diagnostic",
+ "fetched": "2026-12-15",
+ "sources": {
+  "aws": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
+  "azure": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview"
+ },
+ "aws_us_east_1": [
+  {
+   "vm": "r5d.large",
+   "code_rate": 0.091,
+   "reserved_1yr_standard_no_upfront": 0.091,
+   "reserved_1yr_convertible_no_upfront": 0.105,
+   "on_demand": 0.144,
+   "reserved_over_code": 1.0,
+   "code_over_on_demand": 0.6319444444444444
+  },
+  {
+   "vm": "r5d.xlarge",
+   "code_rate": 0.182,
+   "reserved_1yr_standard_no_upfront": 0.181,
+   "reserved_1yr_convertible_no_upfront": 0.209,
+   "on_demand": 0.288,
+   "reserved_over_code": 0.9945054945054945,
+   "code_over_on_demand": 0.6319444444444444
+  },
+  {
+   "vm": "r5d.2xlarge",
+   "code_rate": 0.364,
+   "reserved_1yr_standard_no_upfront": 0.363,
+   "reserved_1yr_convertible_no_upfront": 0.418,
+   "on_demand": 0.576,
+   "reserved_over_code": 0.9972527472527473,
+   "code_over_on_demand": 0.6319444444444444
+  },
+  {
+   "vm": "r5d.4xlarge",
+   "code_rate": 0.727,
+   "reserved_1yr_standard_no_upfront": 0.726,
+   "reserved_1yr_convertible_no_upfront": 0.836,
+   "on_demand": 1.152,
+   "reserved_over_code": 0.9986244841815681,
+   "code_over_on_demand": 0.631076388888889
+  },
+  {
+   "vm": "r5d.12xlarge",
+   "code_rate": 2.181,
+   "reserved_1yr_standard_no_upfront": 2.177,
+   "reserved_1yr_convertible_no_upfront": 2.508,
+   "on_demand": 3.456,
+   "reserved_over_code": 0.9981659789087575,
+   "code_over_on_demand": 0.631076388888889
+  },
+  {
+   "vm": "r5d.24xlarge",
+   "code_rate": 4.362,
+   "reserved_1yr_standard_no_upfront": 4.355,
+   "reserved_1yr_convertible_no_upfront": 5.017,
+   "on_demand": 6.912,
+   "reserved_over_code": 0.9983952315451629,
+   "code_over_on_demand": 0.631076388888889
+  }
+ ],
+ "aws_meta": {
+  "publication_date": "2026-12-14T21:59:58Z",
+  "version": "20261214215958",
+  "full_csv_sha256": "134cbc513b0ba674ad43a0bd9d01bc9b79b87750706de563c0ac3f07c69050cd",
+  "rows_file_sha256": "170e6b4704498c0ca94fd6bc93f4be48c2bb938a0fe8662ed2bcfc7a29c83e7a"
+ },
+ "azure_eastus": [
+  {
+   "vm": "E2 v3",
+   "code_rate": 0.0782,
+   "pay_as_you_go": 0.126,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 0.08694,
+   "savings_plan_1yr_over_code": 1.111764705882353,
+   "code_over_pay_as_you_go": 0.6206349206349207
+  },
+  {
+   "vm": "E4 v3",
+   "code_rate": 0.1564,
+   "pay_as_you_go": 0.252,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 0.17388,
+   "savings_plan_1yr_over_code": 1.111764705882353,
+   "code_over_pay_as_you_go": 0.6206349206349207
+  },
+  {
+   "vm": "E8 v3",
+   "code_rate": 0.3128,
+   "pay_as_you_go": 0.504,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 0.34776,
+   "savings_plan_1yr_over_code": 1.111764705882353,
+   "code_over_pay_as_you_go": 0.6206349206349207
+  },
+  {
+   "vm": "E16 v3",
+   "code_rate": 0.6256,
+   "pay_as_you_go": 1.008,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 0.69552,
+   "savings_plan_1yr_over_code": 1.111764705882353,
+   "code_over_pay_as_you_go": 0.6206349206349207
+  },
+  {
+   "vm": "E20 v3",
+   "code_rate": 0.7409,
+   "pay_as_you_go": 1.26,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 0.8694,
+   "savings_plan_1yr_over_code": 1.173437710892158,
+   "code_over_pay_as_you_go": 0.588015873015873
+  },
+  {
+   "vm": "E32 v3",
+   "code_rate": 1.2512,
+   "pay_as_you_go": 2.016,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 1.39104,
+   "savings_plan_1yr_over_code": 1.111764705882353,
+   "code_over_pay_as_you_go": 0.6206349206349207
+  },
+  {
+   "vm": "E64 v3",
+   "code_rate": 2.5024,
+   "pay_as_you_go": 3.629,
+   "reservation_rows": 0,
+   "savings_plan_1yr": 2.50401,
+   "savings_plan_1yr_over_code": 1.000643382352941,
+   "code_over_pay_as_you_go": 0.6895563516120143
+  }
+ ],
+ "azure_meta": {
+  "reservation_listing_items": 912,
+  "reservation_listing_ev3_items": 0,
+  "sha256": {
+   "azure-ev3-eastus-all-E2.json": "5a9c4513ae4455927e90ad9bf2bce4ba30e0d646040e9e6534a6605243cd6c8e",
+   "azure-ev3-eastus-all-E4.json": "5f94406672a51dcea0d4b7bd8cf1082853418b4eb83033225d5856dd8b633b74",
+   "azure-ev3-eastus-all-E8.json": "5cf7b21cc7e438b6e9e2c9230e58d5b55c5679b682918c491f4beb3d3033e88b",
+   "azure-ev3-eastus-all-E16.json": "e822ce25d5a31dd7399b6da5d1e59055d3774bf8d59e1e13257f3ad6b0163722",
+   "azure-ev3-eastus-all-E20.json": "44f7538e6af0e33c66711f07e8a2ed3d6c1a7385b9e42c1ffaccf8a53ecfa6f0",
+   "azure-ev3-eastus-all-E32.json": "7f3801bfb7960b76d36f604d4801df801f2db6022fd5170cf3a1504630d8a8ba",
+   "azure-ev3-eastus-all-E64.json": "35796abd86233c30e0055f04e0d4abe6851007e3442d34ebf31638fd0f161367",
+   "azure-reservation-eastus-p1.json": "5ffad896deb5d9820005ea9a74969bcc2c34f3d91c111ff001da6416cbb8a27b"
+  }
+ },
+ "summary": {
+  "aws_vm_types": 6,
+  "aws_reserved_equal_code": 1,
+  "aws_reserved_over_code_min": 0.9945054945054945,
+  "aws_reserved_over_code_max": 1.0,
+  "aws_max_abs_change": 0.005494505494505475,
+  "aws_code_over_on_demand_min": 0.631076388888889,
+  "aws_code_over_on_demand_max": 0.6319444444444444,
+  "azure_vm_types": 7,
+  "azure_vm_types_with_reservation_rows": 0,
+  "azure_savings_plan_over_code_min": 1.000643382352941,
+  "azure_savings_plan_over_code_max": 1.173437710892158,
+  "gcp_compared": false
+ }
+}

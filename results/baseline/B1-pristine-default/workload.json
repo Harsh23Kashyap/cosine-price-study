@@ -1,0 +1,7 @@
+{
+ "workload": "released workload.c defaults",
+ "cmd": [
+  "./private/upstream/cosine_models/build/a.out"
+ ],
+ "binary_sha256": "fe8f407683b4ee2e0b0931dee947f36b18f8a6098faf6a48bec6e70c94b983e7"
+}

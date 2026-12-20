@@ -1,0 +1,1 @@
+Attempt 1 of B2 exited with signal 11 (returncode -11) before writing a dump: the runner passed a relative COSINE_DUMP path while the binary ran in its own working directory, so fopen returned NULL. Fixed by making run_dir absolute; rerun as B2b-dump-default.

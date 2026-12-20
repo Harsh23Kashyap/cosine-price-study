@@ -1,0 +1,818 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-2.md",
+ "environment": "fresh venv private/amend2-venv built by uv sync --frozen --no-cache with UV_NO_CACHE=1 (outside environment/, deleted after); python -B with PYTHONDONTWRITEBYTECODE=1 and an empty PYTHONPYCACHEPREFIX; env -i with PATH and HOME only; new run directory results/extension/amend-2-rerun; every part recomputed, including the 18 N-check continua through the sealed binary",
+ "first_run": "results/extension/amend-2-main",
+ "rerun": "results/extension/amend-2-rerun",
+ "commands": [
+  "cd environment && UV_PROJECT_ENVIRONMENT=./private/amend2-venv UV_NO_CACHE=1 uv sync --frozen --no-cache (through prt heavy, PRT_HEAVY_GB=1; log private/notes/amend-2-rerun/uv-sync.log)",
+  "/usr/bin/time -l /usr/bin/env -i PATH=/usr/bin:/bin HOME=./private/notes/amend-2-rerun/home PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=./private/notes/amend-2-rerun/pycache-empty ./private/amend2-venv/bin/python -B ./scripts/run_amendment_2.py amend-2-rerun (same prt heavy job, script private/notes/amend-2-rerun/run.sh; log results/amendment-2-rerun.log; 220.9 s wall, peak RSS 97 MB)",
+  "private/amend2-venv/bin/python -B validate/compare_amendment_2_rerun.py amend-2-main amend-2-rerun results/amendment-2-rerun.json <commands> <environment>"
+ ],
+ "compared": [
+  "continua/N-2000000000000/workload-A/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-A/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-A/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-A/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-A/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-A/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-A/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-B/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-B/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-B/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-B/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-B/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-B/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-B/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-C/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-C/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-C/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-C/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-C/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-C/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-C/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-E/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-E/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-E/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-E/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-E/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-E/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-E/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-F/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-F/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-F/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-F/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-F/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-F/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-F/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-G/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-G/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-G/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-G/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-G/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-G/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-G/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-H/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-H/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-H/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-H/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-H/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-H/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-H/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-I/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-I/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-I/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-I/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-I/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-I/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-I/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-2000000000000/workload-J/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-J/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-J/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-2000000000000/workload-J/configs.tsv (bytes)",
+  "continua/N-2000000000000/workload-J/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-2000000000000/workload-J/stdout.txt (every line except the continuum build time)",
+  "continua/N-2000000000000/workload-J/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-A/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-A/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-A/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-A/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-A/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-A/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-A/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-B/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-B/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-B/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-B/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-B/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-B/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-B/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-C/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-C/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-C/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-C/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-C/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-C/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-C/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-E/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-E/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-E/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-E/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-E/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-E/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-E/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-F/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-F/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-F/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-F/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-F/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-F/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-F/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-G/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-G/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-G/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-G/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-G/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-G/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-G/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-H/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-H/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-H/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-H/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-H/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-H/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-H/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-I/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-I/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-I/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-I/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-I/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-I/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-I/workload.json (workload and arguments; binary path excluded)",
+  "continua/N-500000000000/workload-J/AWS_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-J/AZURE_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-J/GCP_VM_library.txt.kept (bytes)",
+  "continua/N-500000000000/workload-J/configs.tsv (bytes)",
+  "continua/N-500000000000/workload-J/receipt.json.gz (every field except cwd and seconds; stdout without the timing line)",
+  "continua/N-500000000000/workload-J/stdout.txt (every line except the continuum build time)",
+  "continua/N-500000000000/workload-J/workload.json (workload and arguments; binary path excluded)",
+  "parts/global-multiplier.json (every field except seconds, run id and resume flag)",
+  "parts/latency-cost-of-slack.json (every field except seconds, run id and resume flag)",
+  "parts/n-sensitivity.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0000-seed-0.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0000-seed-1.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0000-seed-2.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0000-seed-3.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0000-seed-4.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0200-seed-0.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0200-seed-1.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0200-seed-2.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0200-seed-3.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0200-seed-4.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0500-seed-0.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0500-seed-1.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0500-seed-2.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0500-seed-3.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.0500-seed-4.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1000-seed-0.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1000-seed-1.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1000-seed-2.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1000-seed-3.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1000-seed-4.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1304-seed-0.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1304-seed-1.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1304-seed-2.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1304-seed-3.json (every field except seconds, run id and resume flag)",
+  "parts/slack-0.1304-seed-4.json (every field except seconds, run id and resume flag)",
+  "parts/slice-D.json (every field except seconds, run id and resume flag)",
+  "progress.jsonl (every field except seconds and the resume flag)",
+  "summary.json (every field except seconds, run id and resume flag)"
+ ],
+ "excluded_fields": [
+  "resume",
+  "resume_used",
+  "run_id",
+  "seconds",
+  "seconds_this_attempt",
+  "workload.json cmd[0] (binary path)",
+  "receipt cwd",
+  "stdout continuum build-time line"
+ ],
+ "tolerances": {
+  "values": "identical",
+  "dumps": "byte-identical",
+  "wall_clock": "excluded"
+ },
+ "hashes": {
+  "continua/N-2000000000000/workload-A/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-A/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-A/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-A/configs.tsv": {
+   "amend-2-main": "fe430ce5992ccc3f8a196d53578bc43e7869c558531477266be9ab6524540ce7",
+   "amend-2-rerun": "fe430ce5992ccc3f8a196d53578bc43e7869c558531477266be9ab6524540ce7"
+  },
+  "continua/N-2000000000000/workload-A/receipt.json.gz": {
+   "amend-2-main": "b800b1f8ce3183ce7e7b9245cc3133cb0ad237778c931cdfad8438f35f0197fb",
+   "amend-2-rerun": "ff8cb48ed2199917484a2e6d7f73f07fce2498bd4853ca6b84c354209069d0bb"
+  },
+  "continua/N-2000000000000/workload-A/stdout.txt": {
+   "amend-2-main": "91929464be8eca2987baec5a262f430dd6cbd935f68f288d7c45c7ed752637af",
+   "amend-2-rerun": "59f95c171105e83704c001eae693fa87b657f35ca0405754039ef1865d4674d0"
+  },
+  "continua/N-2000000000000/workload-A/workload.json": {
+   "amend-2-main": "2106c9ef253f85d77404ff65c5856e288257ccb5a371f2b98ebe1cf20f19bf74",
+   "amend-2-rerun": "2106c9ef253f85d77404ff65c5856e288257ccb5a371f2b98ebe1cf20f19bf74"
+  },
+  "continua/N-2000000000000/workload-B/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-B/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-B/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-B/configs.tsv": {
+   "amend-2-main": "25e386aa14bf697d9c5de031eaadeeb041f61534b833e123009e8b42240e815f",
+   "amend-2-rerun": "25e386aa14bf697d9c5de031eaadeeb041f61534b833e123009e8b42240e815f"
+  },
+  "continua/N-2000000000000/workload-B/receipt.json.gz": {
+   "amend-2-main": "724cfa906853df5a0732de5af12e81e62a3663ec572fe8827cc14cb5a97083ea",
+   "amend-2-rerun": "6d7f7f20985e8e2f163d5265a430bb85e0ab8af1a11b0487886d29223db3038c"
+  },
+  "continua/N-2000000000000/workload-B/stdout.txt": {
+   "amend-2-main": "e9f21f48893b9474d7a55b276a6cdc2f45e1c7836b3cff9bc2cedb45c71b9a5d",
+   "amend-2-rerun": "8718dc72bea7922005bea56f87a762299b2d699e56fd85c7f5d0dae56f292bd6"
+  },
+  "continua/N-2000000000000/workload-B/workload.json": {
+   "amend-2-main": "f0558315d949086cf1417f0861c1429f57a1c8f5362e15de6292eac2b409defa",
+   "amend-2-rerun": "f0558315d949086cf1417f0861c1429f57a1c8f5362e15de6292eac2b409defa"
+  },
+  "continua/N-2000000000000/workload-C/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-C/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-C/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-C/configs.tsv": {
+   "amend-2-main": "5ff6612940eabbeb2659ec88a4a541868a1761e25e2b8a160042ea996f743805",
+   "amend-2-rerun": "5ff6612940eabbeb2659ec88a4a541868a1761e25e2b8a160042ea996f743805"
+  },
+  "continua/N-2000000000000/workload-C/receipt.json.gz": {
+   "amend-2-main": "3e7e8a2e65309591e2db95a6b756055ab4c59e70e48ba2c5e970c5d266bd4be4",
+   "amend-2-rerun": "44e0054d29a83ee52eed6f9857c7d4fdc8b6d7e2e3b1f835ea7fbacf93a7027d"
+  },
+  "continua/N-2000000000000/workload-C/stdout.txt": {
+   "amend-2-main": "a4c3dd0e77240a7c852e0cf884020ec66ba68a3b21a2b94ed1f60ec297a849d9",
+   "amend-2-rerun": "36de71aa4a62b2bffaec2b6d8113897c992a16fec49aac14eb6e2a630783fc70"
+  },
+  "continua/N-2000000000000/workload-C/workload.json": {
+   "amend-2-main": "f796852de4102474441c31f838b9ebbe194a59eaa6f0a8191871dee0eba24565",
+   "amend-2-rerun": "f796852de4102474441c31f838b9ebbe194a59eaa6f0a8191871dee0eba24565"
+  },
+  "continua/N-2000000000000/workload-E/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-E/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-E/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-E/configs.tsv": {
+   "amend-2-main": "a3f8eda69040262869bcddd308aa1227f22fb81b81960e476ecaac6fa676a86e",
+   "amend-2-rerun": "a3f8eda69040262869bcddd308aa1227f22fb81b81960e476ecaac6fa676a86e"
+  },
+  "continua/N-2000000000000/workload-E/receipt.json.gz": {
+   "amend-2-main": "beff7e14ace38d4b2c952e7349e96608694bf774e9251d1f5568f117f5c9a3f0",
+   "amend-2-rerun": "08d79bf81e666f0cdc0050bfd4eb81f4675c0abe35e4b748961b699e3c279d8b"
+  },
+  "continua/N-2000000000000/workload-E/stdout.txt": {
+   "amend-2-main": "7a5eadeb31a7ccea097cd7e7b49ac3ace7c62457edbbd78b7e88580daad842be",
+   "amend-2-rerun": "8b42e4082eb5b1bb86853b1892570ce79424f8b4f01dc742af5424b044e8acec"
+  },
+  "continua/N-2000000000000/workload-E/workload.json": {
+   "amend-2-main": "241adc684923eef03f253d98b879915af948a9fba6c8fa3b6440fa0012c27137",
+   "amend-2-rerun": "241adc684923eef03f253d98b879915af948a9fba6c8fa3b6440fa0012c27137"
+  },
+  "continua/N-2000000000000/workload-F/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-F/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-F/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-F/configs.tsv": {
+   "amend-2-main": "0413a9b83ccaecc8bacca1f2eb49583a7e950301e9dcaa8aacc580de9468fe41",
+   "amend-2-rerun": "0413a9b83ccaecc8bacca1f2eb49583a7e950301e9dcaa8aacc580de9468fe41"
+  },
+  "continua/N-2000000000000/workload-F/receipt.json.gz": {
+   "amend-2-main": "a42762059bc5719c547a1162a4b76b21e6f20a8e0049aaee6a1a58efef5577c2",
+   "amend-2-rerun": "361d250c0f192ce7c18010bb3b1e6df37c47e6a35b2f3b7f7e252e37a5f84e6c"
+  },
+  "continua/N-2000000000000/workload-F/stdout.txt": {
+   "amend-2-main": "fc69a19262392ed4a750698fd857729c99d960ab6c97314947c9d1ace1a66813",
+   "amend-2-rerun": "45cebf1277fd122853e66db760be087fdc3d533c03054b1d400c2367e10a9157"
+  },
+  "continua/N-2000000000000/workload-F/workload.json": {
+   "amend-2-main": "62e8f3906238487363d8ea2f938ef86e88c44a66037c6a75c8ebfeb7f18c48a3",
+   "amend-2-rerun": "62e8f3906238487363d8ea2f938ef86e88c44a66037c6a75c8ebfeb7f18c48a3"
+  },
+  "continua/N-2000000000000/workload-G/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-G/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-G/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-G/configs.tsv": {
+   "amend-2-main": "87f32ae02d1244c559c86f711a7b9a212ceb1990ac8d2e2736b827dfe5f2c8c1",
+   "amend-2-rerun": "87f32ae02d1244c559c86f711a7b9a212ceb1990ac8d2e2736b827dfe5f2c8c1"
+  },
+  "continua/N-2000000000000/workload-G/receipt.json.gz": {
+   "amend-2-main": "95ddf7ac776781d5702050e413dc384208c8327b99d7605d8b61469fddd482fe",
+   "amend-2-rerun": "e90a37ef1e771e52c5f6dc370735c10e1ffbda2ef81fb12398b94a7dc0f3ee69"
+  },
+  "continua/N-2000000000000/workload-G/stdout.txt": {
+   "amend-2-main": "a529a9789f1942e9029b2abf9a66659708a72b16f72fff8d45d6110d94d4e686",
+   "amend-2-rerun": "6321613d54a00ce19f93229866e617cd5df4a2b96bb570c52ce5723a8e4fdf3e"
+  },
+  "continua/N-2000000000000/workload-G/workload.json": {
+   "amend-2-main": "0721803aee5f9a3e6cd2ff593bc9a504ccd8eaea1e4c9f552f662d772346df8a",
+   "amend-2-rerun": "0721803aee5f9a3e6cd2ff593bc9a504ccd8eaea1e4c9f552f662d772346df8a"
+  },
+  "continua/N-2000000000000/workload-H/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-H/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-H/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-H/configs.tsv": {
+   "amend-2-main": "0d92300c11444956f9e6ddcaaa1e159ff558bf66d3ae10292e4dc863647b27a0",
+   "amend-2-rerun": "0d92300c11444956f9e6ddcaaa1e159ff558bf66d3ae10292e4dc863647b27a0"
+  },
+  "continua/N-2000000000000/workload-H/receipt.json.gz": {
+   "amend-2-main": "ff21f1d6f0fb8a4472acf047eccbb53627ca08339b46ae9c12ffefecc66c990a",
+   "amend-2-rerun": "eaaf4ac2b258db5970dc50ff9cac4a4bdce540a1fbff50042dfc432d20fac928"
+  },
+  "continua/N-2000000000000/workload-H/stdout.txt": {
+   "amend-2-main": "e3f75a17a574811574a0b626cb4623960c793c8ee028360c9f257df3c75faa0f",
+   "amend-2-rerun": "5f855647100650f557b02d7de891b85e4d2629fd281c4dad2bffbafc2f32090b"
+  },
+  "continua/N-2000000000000/workload-H/workload.json": {
+   "amend-2-main": "be5e90594723b3d5e7529fea2f471db4c3001581944ea88043eb7cc20a07e778",
+   "amend-2-rerun": "be5e90594723b3d5e7529fea2f471db4c3001581944ea88043eb7cc20a07e778"
+  },
+  "continua/N-2000000000000/workload-I/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-I/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-I/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-I/configs.tsv": {
+   "amend-2-main": "f03a539959d134ccf79644c2c7462a71d9617a5aa9a8d7b1d46959dce259eb19",
+   "amend-2-rerun": "f03a539959d134ccf79644c2c7462a71d9617a5aa9a8d7b1d46959dce259eb19"
+  },
+  "continua/N-2000000000000/workload-I/receipt.json.gz": {
+   "amend-2-main": "e78f6c73d859ce6ecb9889558531550b27118e9c875eb14b754498fc886ace8a",
+   "amend-2-rerun": "ac2f4b07424c29d896979e77967f69dcb4aa6f855542d9268fa8dd0c7fedc2b4"
+  },
+  "continua/N-2000000000000/workload-I/stdout.txt": {
+   "amend-2-main": "9872786d741cde89b8eef93631671bdfd4b11f7ee3fb26aee56bc890a4f2a370",
+   "amend-2-rerun": "9a78530c8b3f7dad66483aff802aa60c6fd7beb11a444aab8377e19a4194e9c8"
+  },
+  "continua/N-2000000000000/workload-I/workload.json": {
+   "amend-2-main": "968f0ffbf9c597701162879d830ba0297397b347c433bc74e07e041499b11eaf",
+   "amend-2-rerun": "968f0ffbf9c597701162879d830ba0297397b347c433bc74e07e041499b11eaf"
+  },
+  "continua/N-2000000000000/workload-J/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-2000000000000/workload-J/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-J/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-2000000000000/workload-J/configs.tsv": {
+   "amend-2-main": "0b03644f69382e967b70980dfe114a9ed2b752050fff4b1c53f3e6c716b03927",
+   "amend-2-rerun": "0b03644f69382e967b70980dfe114a9ed2b752050fff4b1c53f3e6c716b03927"
+  },
+  "continua/N-2000000000000/workload-J/receipt.json.gz": {
+   "amend-2-main": "5ffd48f8eb77a368305f686305506a1f296c7cce3e744a0174b3c477c363b43d",
+   "amend-2-rerun": "ce3ed4aca830f126a27594e61fbd44265f81b427c934532dfc9bfca1ed3d685e"
+  },
+  "continua/N-2000000000000/workload-J/stdout.txt": {
+   "amend-2-main": "75c6a112c6b3e1ccad11582acc6bb602c87f7a7643d9d910365322ae08608063",
+   "amend-2-rerun": "9e21fb72415a016ac9d994d04557a5d520b3a560ab451c07db83240091195236"
+  },
+  "continua/N-2000000000000/workload-J/workload.json": {
+   "amend-2-main": "aa9fa9a9a6ba2d3f433644015b2ebfd9dd5db9d10945379400690baa964a35e0",
+   "amend-2-rerun": "aa9fa9a9a6ba2d3f433644015b2ebfd9dd5db9d10945379400690baa964a35e0"
+  },
+  "continua/N-500000000000/workload-A/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-A/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-A/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-A/configs.tsv": {
+   "amend-2-main": "e1f3a094d97878371d4a2e67b5f94f52369ac22e05c75df3fb0de966c34a1979",
+   "amend-2-rerun": "e1f3a094d97878371d4a2e67b5f94f52369ac22e05c75df3fb0de966c34a1979"
+  },
+  "continua/N-500000000000/workload-A/receipt.json.gz": {
+   "amend-2-main": "10240d29d584bcb2d3fe9d85787be49b3f089c3674f1da2af725997d1a1954e0",
+   "amend-2-rerun": "af78330282146dd5ebdab40e349ef53eebb45d6c1ebf988a51fd9f51e9b6bda5"
+  },
+  "continua/N-500000000000/workload-A/stdout.txt": {
+   "amend-2-main": "062c5d3d9fe7c56bc99bd028253125b4bd87667c83099f4998d603b51eff14a3",
+   "amend-2-rerun": "87ec097b65d373fe0ec18a1344f84eff0e0f61c536662cea9b0f1597996b3344"
+  },
+  "continua/N-500000000000/workload-A/workload.json": {
+   "amend-2-main": "a6a76653a51af702dfe01b717913ff3bad209409ff6ba4de5030fb78099ae49b",
+   "amend-2-rerun": "a6a76653a51af702dfe01b717913ff3bad209409ff6ba4de5030fb78099ae49b"
+  },
+  "continua/N-500000000000/workload-B/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-B/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-B/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-B/configs.tsv": {
+   "amend-2-main": "daa38e4b7e018297ab12d2c5a5feadf80b4fcb0713db98ce8d926839063d37f2",
+   "amend-2-rerun": "daa38e4b7e018297ab12d2c5a5feadf80b4fcb0713db98ce8d926839063d37f2"
+  },
+  "continua/N-500000000000/workload-B/receipt.json.gz": {
+   "amend-2-main": "739add77d263170ce5ffacaa70515bd8dd54a786703624ae6377f7f3efbc15c5",
+   "amend-2-rerun": "14691690c8059559d34424bc7a680f19910ec33f1b62308e03185bf69b8b736d"
+  },
+  "continua/N-500000000000/workload-B/stdout.txt": {
+   "amend-2-main": "bf170132e94a1c50db1bcb42a8795a50c04427912e43de0a7a6e87bd2a118027",
+   "amend-2-rerun": "0f89e772b4ce1934922dbaa397958973b86b53866075ccf211effcf00bdf5e5e"
+  },
+  "continua/N-500000000000/workload-B/workload.json": {
+   "amend-2-main": "67a4d6da5be58a736242f660411f81ad7d03067f20e54a04fa696214f54e6614",
+   "amend-2-rerun": "67a4d6da5be58a736242f660411f81ad7d03067f20e54a04fa696214f54e6614"
+  },
+  "continua/N-500000000000/workload-C/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-C/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-C/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-C/configs.tsv": {
+   "amend-2-main": "08329d2aca8e8e23033d016424455396a62461a44c3744d1fcd841023a118307",
+   "amend-2-rerun": "08329d2aca8e8e23033d016424455396a62461a44c3744d1fcd841023a118307"
+  },
+  "continua/N-500000000000/workload-C/receipt.json.gz": {
+   "amend-2-main": "3bdccaa3f966e67c9610f17e93a57242d5474217199a00e37e647741a332451d",
+   "amend-2-rerun": "264e62d1f8db2469a11707e0a1200b6aadc42197f6b797ed3f85e27421bdd004"
+  },
+  "continua/N-500000000000/workload-C/stdout.txt": {
+   "amend-2-main": "a3e7ec9fbaba526f32909fe0708e9204e9398708fe47e188b7c018135d860ba1",
+   "amend-2-rerun": "6855bec2970a52d2871af7fde957dc56712e69a43eb79c614823865f73ca983b"
+  },
+  "continua/N-500000000000/workload-C/workload.json": {
+   "amend-2-main": "e022dc2a3af6fb1236d29c2187e46d23fb7aa72b34f9da35056d5b5b3c30d6a9",
+   "amend-2-rerun": "e022dc2a3af6fb1236d29c2187e46d23fb7aa72b34f9da35056d5b5b3c30d6a9"
+  },
+  "continua/N-500000000000/workload-E/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-E/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-E/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-E/configs.tsv": {
+   "amend-2-main": "58e6d1e108acf072261eda21636803d5e4bb6f676362345d368b653af90da198",
+   "amend-2-rerun": "58e6d1e108acf072261eda21636803d5e4bb6f676362345d368b653af90da198"
+  },
+  "continua/N-500000000000/workload-E/receipt.json.gz": {
+   "amend-2-main": "92666dc3b6e368ebc88a237eb6d7fc7862b37461d0a7ec58b88fc6deeb5de894",
+   "amend-2-rerun": "c83d76f0af21bd7898c3f2e94e741f8066ce71e86a8683e19009f3e2d62fa268"
+  },
+  "continua/N-500000000000/workload-E/stdout.txt": {
+   "amend-2-main": "979e58112d2730052ab9f0f3a0bdde5ed5b3ffe68252ac164832bfdfec77e275",
+   "amend-2-rerun": "58118369ba20700c7373fd4a7715a44a28218d97b70d632495db834124e5b588"
+  },
+  "continua/N-500000000000/workload-E/workload.json": {
+   "amend-2-main": "6f3e523f6eafc4756d242cdf10546ca3997f05f38ea5d1b1c73a374b3f427828",
+   "amend-2-rerun": "6f3e523f6eafc4756d242cdf10546ca3997f05f38ea5d1b1c73a374b3f427828"
+  },
+  "continua/N-500000000000/workload-F/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-F/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-F/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-F/configs.tsv": {
+   "amend-2-main": "054580f3d06c5a65d75c98e812200f21297a43f5659fc7b0dfc1875b38ad5bbd",
+   "amend-2-rerun": "054580f3d06c5a65d75c98e812200f21297a43f5659fc7b0dfc1875b38ad5bbd"
+  },
+  "continua/N-500000000000/workload-F/receipt.json.gz": {
+   "amend-2-main": "1b6104eee2036b621b7c9399219434eb956ff097a29b5829746d7b287df5a418",
+   "amend-2-rerun": "048ea008e33db91190fe5ca67df893ac1cd424b0a0ed6cefb87cbe95beea39b7"
+  },
+  "continua/N-500000000000/workload-F/stdout.txt": {
+   "amend-2-main": "370a11d989e02de4c293f5fcf43a44dbde06615fcdf7c550618efe4e1424a480",
+   "amend-2-rerun": "61560fde6099d03e7b4a804a937b3c03c458239ab41132239afc436a59595df4"
+  },
+  "continua/N-500000000000/workload-F/workload.json": {
+   "amend-2-main": "8d555df838ce9ed41f116e7366845f9b96ee2dc1428df81ca2a9a4fe8fa8c750",
+   "amend-2-rerun": "8d555df838ce9ed41f116e7366845f9b96ee2dc1428df81ca2a9a4fe8fa8c750"
+  },
+  "continua/N-500000000000/workload-G/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-G/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-G/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-G/configs.tsv": {
+   "amend-2-main": "7f91f22a2f18d77bae3da85321e4ef78ae0b2adddf7772cb95052b17c69ec779",
+   "amend-2-rerun": "7f91f22a2f18d77bae3da85321e4ef78ae0b2adddf7772cb95052b17c69ec779"
+  },
+  "continua/N-500000000000/workload-G/receipt.json.gz": {
+   "amend-2-main": "712a5f658dd48114c01a6b42531b630d11e27bb62d9ab84e2e18875529bd0947",
+   "amend-2-rerun": "e5f10a53966347925b0161c0efc5e9fc01cd221f8294a892a43b465e6b2db8c6"
+  },
+  "continua/N-500000000000/workload-G/stdout.txt": {
+   "amend-2-main": "0ef827e1f9fbbd861c14a5efec84700e91749f41bb956cdf3fd156b859486c4f",
+   "amend-2-rerun": "ce71ed59947cdc95e68c3bd88b7b797313f5c635066f7e84df7925507906e0f1"
+  },
+  "continua/N-500000000000/workload-G/workload.json": {
+   "amend-2-main": "17dbb7f61cf90deb8fddfe7947097fea751e154ee611ff7d9257e06ed6336ff8",
+   "amend-2-rerun": "17dbb7f61cf90deb8fddfe7947097fea751e154ee611ff7d9257e06ed6336ff8"
+  },
+  "continua/N-500000000000/workload-H/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-H/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-H/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-H/configs.tsv": {
+   "amend-2-main": "57a757b584a21821b9d343c627fd383032b79d4e8670ca42377ff350bbaf55f1",
+   "amend-2-rerun": "57a757b584a21821b9d343c627fd383032b79d4e8670ca42377ff350bbaf55f1"
+  },
+  "continua/N-500000000000/workload-H/receipt.json.gz": {
+   "amend-2-main": "4d3b96b22e1aef6deacfdfa7780468151d95182453727910bbd00af03f87ce01",
+   "amend-2-rerun": "ff5c7139d9ba09d9552f28417e66fe014fd7eb30d84fe97707a8afdb76f7f191"
+  },
+  "continua/N-500000000000/workload-H/stdout.txt": {
+   "amend-2-main": "b9e611432b7a731b4cf9b67137be0c08069108bad32d7d6d8fbb5b8039e1cd3c",
+   "amend-2-rerun": "2e9a5fc3089e79e874c854aac05bbfa0cc5eb904176a379746557460f7767eb0"
+  },
+  "continua/N-500000000000/workload-H/workload.json": {
+   "amend-2-main": "cd0356c3caf913d02fcd0f47d379c57c8e1d538db01ae24704fd443ab81ea149",
+   "amend-2-rerun": "cd0356c3caf913d02fcd0f47d379c57c8e1d538db01ae24704fd443ab81ea149"
+  },
+  "continua/N-500000000000/workload-I/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-I/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-I/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-I/configs.tsv": {
+   "amend-2-main": "e48ce39e73f7e7f24799b3fb0cea7f246b1e245ca0140ce165c3a6230567688a",
+   "amend-2-rerun": "e48ce39e73f7e7f24799b3fb0cea7f246b1e245ca0140ce165c3a6230567688a"
+  },
+  "continua/N-500000000000/workload-I/receipt.json.gz": {
+   "amend-2-main": "30045c51814c51c57fe10dd394ecf8c66be890364416ce3ebc45dda3b5f23c53",
+   "amend-2-rerun": "2456ce498a67c1c71e1f1410e284916522736081ae8f913225d9c5ec6b856297"
+  },
+  "continua/N-500000000000/workload-I/stdout.txt": {
+   "amend-2-main": "ba1d2afcdb35b42d7f0485b5128427725f06d906a03901275390389ce9138649",
+   "amend-2-rerun": "df79d65e2b4bf45ccebf915d4cef308c55a6f324182de01396ced30b3330dd66"
+  },
+  "continua/N-500000000000/workload-I/workload.json": {
+   "amend-2-main": "7b5747edafba0f99ba3286ba0876a59a148bf2908d2a067308376aa2ee608f46",
+   "amend-2-rerun": "7b5747edafba0f99ba3286ba0876a59a148bf2908d2a067308376aa2ee608f46"
+  },
+  "continua/N-500000000000/workload-J/AWS_VM_library.txt.kept": {
+   "amend-2-main": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024",
+   "amend-2-rerun": "be295ca3105063d59269cad25645917b13c546d4a6ca2b352e1a8b9ef4296024"
+  },
+  "continua/N-500000000000/workload-J/AZURE_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-J/GCP_VM_library.txt.kept": {
+   "amend-2-main": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b",
+   "amend-2-rerun": "24907d7f6ccd4ecd674b65bf96c9f87ca5dd2ce731d368151ad82e17632b632b"
+  },
+  "continua/N-500000000000/workload-J/configs.tsv": {
+   "amend-2-main": "c305cbff21a4e3d0dd62ae8bc0e282c1ecfcaf1bccc6e3a67a2ac67b4e4b070f",
+   "amend-2-rerun": "c305cbff21a4e3d0dd62ae8bc0e282c1ecfcaf1bccc6e3a67a2ac67b4e4b070f"
+  },
+  "continua/N-500000000000/workload-J/receipt.json.gz": {
+   "amend-2-main": "e3041d86e5e543440721675075d91b6c3bef17dec36a23f0492df84acf47bf93",
+   "amend-2-rerun": "12a84eda413339bb9d089070fcdd19c9e60e60a5a5564f33d04d475bc4c3e148"
+  },
+  "continua/N-500000000000/workload-J/stdout.txt": {
+   "amend-2-main": "6f4d4204abf753f7625c6ff7e20ff9955c06497d0d7fb24132e09265935ecbad",
+   "amend-2-rerun": "646bb33a0ff59934c62f68253b224e134d50a2de0a33acfcbf7f250d6d3f4687"
+  },
+  "continua/N-500000000000/workload-J/workload.json": {
+   "amend-2-main": "d12876369937b60a1bfc5c73b0115431b67505be174760d6f20d9a0ceb684687",
+   "amend-2-rerun": "d12876369937b60a1bfc5c73b0115431b67505be174760d6f20d9a0ceb684687"
+  },
+  "parts/global-multiplier.json": {
+   "amend-2-main": "76c791811253e6403adb45491c719ca7def6c2dee87c6f6d63a6bfa41533aa06",
+   "amend-2-rerun": "76c791811253e6403adb45491c719ca7def6c2dee87c6f6d63a6bfa41533aa06"
+  },
+  "parts/latency-cost-of-slack.json": {
+   "amend-2-main": "15cfe1f4e1b5065b27928e6758ec1e0c1b184c3d611df8ae0b6d64dda1053eca",
+   "amend-2-rerun": "15cfe1f4e1b5065b27928e6758ec1e0c1b184c3d611df8ae0b6d64dda1053eca"
+  },
+  "parts/n-sensitivity.json": {
+   "amend-2-main": "391e8a5ed9d075a3ed1d73c27575202b98e96ff2465918700ca16e161468990c",
+   "amend-2-rerun": "391e8a5ed9d075a3ed1d73c27575202b98e96ff2465918700ca16e161468990c"
+  },
+  "parts/slack-0.0000-seed-0.json": {
+   "amend-2-main": "fb3d488ac72e7b2d44e7ffa1959f9f9b878016fb904725504bcf1bc419187be5",
+   "amend-2-rerun": "fb3d488ac72e7b2d44e7ffa1959f9f9b878016fb904725504bcf1bc419187be5"
+  },
+  "parts/slack-0.0000-seed-1.json": {
+   "amend-2-main": "b5df3ff6cdaa4b6d493c443bee062f69face8e2084048defa43a112820a75068",
+   "amend-2-rerun": "b5df3ff6cdaa4b6d493c443bee062f69face8e2084048defa43a112820a75068"
+  },
+  "parts/slack-0.0000-seed-2.json": {
+   "amend-2-main": "cc4fc6ae281c574004a0cb6ab3c39d65fbeef0e01824dbd5667fc9a61f91ef17",
+   "amend-2-rerun": "cc4fc6ae281c574004a0cb6ab3c39d65fbeef0e01824dbd5667fc9a61f91ef17"
+  },
+  "parts/slack-0.0000-seed-3.json": {
+   "amend-2-main": "722f4c63fe878c2301a0f987651cd70cb54daa6caf1ad9f1382e36c4fb504668",
+   "amend-2-rerun": "722f4c63fe878c2301a0f987651cd70cb54daa6caf1ad9f1382e36c4fb504668"
+  },
+  "parts/slack-0.0000-seed-4.json": {
+   "amend-2-main": "73ad1e9051494988af4bb52f9e4b0af258ce9a3c0f5d30e52eb37c9e4632ac2d",
+   "amend-2-rerun": "73ad1e9051494988af4bb52f9e4b0af258ce9a3c0f5d30e52eb37c9e4632ac2d"
+  },
+  "parts/slack-0.0200-seed-0.json": {
+   "amend-2-main": "6096f147429227d03931d3f364f6b6645ef5b448f181b7ccd5553449d69a7261",
+   "amend-2-rerun": "6096f147429227d03931d3f364f6b6645ef5b448f181b7ccd5553449d69a7261"
+  },
+  "parts/slack-0.0200-seed-1.json": {
+   "amend-2-main": "1932895690738002ce01a170f44b966cf89cc55be1449d5e09be18443962453d",
+   "amend-2-rerun": "1932895690738002ce01a170f44b966cf89cc55be1449d5e09be18443962453d"
+  },
+  "parts/slack-0.0200-seed-2.json": {
+   "amend-2-main": "e3ca2f66f00c12cda60e9109b412e0b97fc7cbf5f9a2da271c3f1bc415e978b2",
+   "amend-2-rerun": "e3ca2f66f00c12cda60e9109b412e0b97fc7cbf5f9a2da271c3f1bc415e978b2"
+  },
+  "parts/slack-0.0200-seed-3.json": {
+   "amend-2-main": "02c870bd4682dc183b82fb94e3c805bc4ba86c4865518f749a59b869d12be620",
+   "amend-2-rerun": "02c870bd4682dc183b82fb94e3c805bc4ba86c4865518f749a59b869d12be620"
+  },
+  "parts/slack-0.0200-seed-4.json": {
+   "amend-2-main": "bff207f80bac92051de98d4921a785d174f53041896a52f7b27820aaa16f30c1",
+   "amend-2-rerun": "bff207f80bac92051de98d4921a785d174f53041896a52f7b27820aaa16f30c1"
+  },
+  "parts/slack-0.0500-seed-0.json": {
+   "amend-2-main": "5212d38af8a0896f3e8fd72777416aa27feadd7b6781438df0ae327ad99ef681",
+   "amend-2-rerun": "5212d38af8a0896f3e8fd72777416aa27feadd7b6781438df0ae327ad99ef681"
+  },
+  "parts/slack-0.0500-seed-1.json": {
+   "amend-2-main": "2221f146f0d480ebbb0920077827bea5453c69f9c8b137b894046e309702589a",
+   "amend-2-rerun": "2221f146f0d480ebbb0920077827bea5453c69f9c8b137b894046e309702589a"
+  },
+  "parts/slack-0.0500-seed-2.json": {
+   "amend-2-main": "8d3bfd296da811985ed7ab6995c1c34f0753d10e8da0948a9e53e14614c7c19f",
+   "amend-2-rerun": "8d3bfd296da811985ed7ab6995c1c34f0753d10e8da0948a9e53e14614c7c19f"
+  },
+  "parts/slack-0.0500-seed-3.json": {
+   "amend-2-main": "82fad151ea38bde6eb59977ebeb235c98ab6383cbdfd4cc6a0a329c4c560dfb4",
+   "amend-2-rerun": "82fad151ea38bde6eb59977ebeb235c98ab6383cbdfd4cc6a0a329c4c560dfb4"
+  },
+  "parts/slack-0.0500-seed-4.json": {
+   "amend-2-main": "9ddd27f0c3222593cc2123211c9510371ec48f00c122517bb6bfd56f5bb3f020",
+   "amend-2-rerun": "9ddd27f0c3222593cc2123211c9510371ec48f00c122517bb6bfd56f5bb3f020"
+  },
+  "parts/slack-0.1000-seed-0.json": {
+   "amend-2-main": "341e5d49ed26ee8fd993bc4cea344780aa5bc22b29016a1a6b40cb7cd588e621",
+   "amend-2-rerun": "341e5d49ed26ee8fd993bc4cea344780aa5bc22b29016a1a6b40cb7cd588e621"
+  },
+  "parts/slack-0.1000-seed-1.json": {
+   "amend-2-main": "b4f0b4c5162da4728b8e1be06f9991b7fd70c8f8491278bc94b552e78bfa58eb",
+   "amend-2-rerun": "b4f0b4c5162da4728b8e1be06f9991b7fd70c8f8491278bc94b552e78bfa58eb"
+  },
+  "parts/slack-0.1000-seed-2.json": {
+   "amend-2-main": "073c8f8c5f23bcf1385a63a0fbc295ed060f21bc312d2cc63083843680e0b93c",
+   "amend-2-rerun": "073c8f8c5f23bcf1385a63a0fbc295ed060f21bc312d2cc63083843680e0b93c"
+  },
+  "parts/slack-0.1000-seed-3.json": {
+   "amend-2-main": "701329ec7a0fe6409b69dce76c4af976db2af4ba0052b0a26ea59de323e097a3",
+   "amend-2-rerun": "701329ec7a0fe6409b69dce76c4af976db2af4ba0052b0a26ea59de323e097a3"
+  },
+  "parts/slack-0.1000-seed-4.json": {
+   "amend-2-main": "a828d5de6be70d4a62e3e19cfec0f4ca079e70e5dc75f7b7a2689932af7bf3cc",
+   "amend-2-rerun": "a828d5de6be70d4a62e3e19cfec0f4ca079e70e5dc75f7b7a2689932af7bf3cc"
+  },
+  "parts/slack-0.1304-seed-0.json": {
+   "amend-2-main": "be8de9d29da65ff879ab8d1726ae43e0f26de592dc9b34aa8016f4ae92ceb251",
+   "amend-2-rerun": "be8de9d29da65ff879ab8d1726ae43e0f26de592dc9b34aa8016f4ae92ceb251"
+  },
+  "parts/slack-0.1304-seed-1.json": {
+   "amend-2-main": "e5a6185da06fcd5ba17230608923f1bdef62415c64c0743a871e92af89757611",
+   "amend-2-rerun": "e5a6185da06fcd5ba17230608923f1bdef62415c64c0743a871e92af89757611"
+  },
+  "parts/slack-0.1304-seed-2.json": {
+   "amend-2-main": "78b261c98fc157b77aa88ec7c932dd398b1cdce710098432ecce6d29906efe60",
+   "amend-2-rerun": "78b261c98fc157b77aa88ec7c932dd398b1cdce710098432ecce6d29906efe60"
+  },
+  "parts/slack-0.1304-seed-3.json": {
+   "amend-2-main": "cd1aee76b444da6837c4cb53d8b73a02053dcf31215c334eed194090f1d4e34a",
+   "amend-2-rerun": "cd1aee76b444da6837c4cb53d8b73a02053dcf31215c334eed194090f1d4e34a"
+  },
+  "parts/slack-0.1304-seed-4.json": {
+   "amend-2-main": "0615843fc6cf529675c4af21eb61b88fc1795263ababd211f318a1f0a5fc8c4f",
+   "amend-2-rerun": "0615843fc6cf529675c4af21eb61b88fc1795263ababd211f318a1f0a5fc8c4f"
+  },
+  "parts/slice-D.json": {
+   "amend-2-main": "ff423e413bd30937a6f9e9aa783b12178b3530031c58760ce57091c8a80dc7fb",
+   "amend-2-rerun": "ff423e413bd30937a6f9e9aa783b12178b3530031c58760ce57091c8a80dc7fb"
+  },
+  "progress.jsonl": {
+   "amend-2-main": "901f0ae449e052ee4aae1fe47071b76126a847acb6ee08db987805bbd62fa4c8",
+   "amend-2-rerun": "a271e087e737cd5a6f39995609afa468ff8645b5cd8c138cf5012a48c5ab16c8"
+  },
+  "summary.json": {
+   "amend-2-main": "29ec8cb0e259bb03f62a9842189ac761d1ffdce026a2cf4836b905db5c186c82",
+   "amend-2-rerun": "df6407638c4796d3ae57c98cbb3e13ee0fa01b0cb25ab54046e64c3a61f2d869"
+  }
+ },
+ "matched": true,
+ "differences": []
+}

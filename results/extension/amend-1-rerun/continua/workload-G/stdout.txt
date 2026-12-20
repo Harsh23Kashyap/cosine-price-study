@@ -1,0 +1,73 @@
+
+
+*********************** CLOUD PROVIDER: AWS ***********************  
+VM r5d.large	 16.000000 GB	2 vCPUs	$0.091000/hour
+VM r5d.xlarge	 32.000000 GB	4 vCPUs	$0.182000/hour
+VM r5d.2xlarge	 64.000000 GB	8 vCPUs	$0.364000/hour
+VM r5d.4xlarge	 128.000000 GB	16 vCPUs	$0.727000/hour
+VM r5d.12xlarge	 384.000000 GB	48 vCPUs	$2.181000/hour
+VM r5d.24xlarge	 768.000000 GB	96 vCPUs	$4.362000/hour
+
+
+
+*********************** CLOUD PROVIDER: GCP ***********************  
+VM n1-highmem-2	 13.000000 GB	2 vCPUs	$0.074500/hour
+VM n1-highmem-4	 26.000000 GB	4 vCPUs	$0.149100/hour
+VM n1-highmem-8	 52.000000 GB	8 vCPUs	$0.298100/hour
+VM n1-highmem-16	 104.000000 GB	16 vCPUs	$0.596200/hour
+VM n1-highmem-32	 208.000000 GB	32 vCPUs	$1.192400/hour
+VM n1-highmem-64	 416.000000 GB	64 vCPUs	$2.384900/hour
+VM n1-highmem-96	 624.000000 GB	96 vCPUs	$3.577300/hour
+
+
+
+*********************** CLOUD PROVIDER: AZURE ***********************  
+VM E2 v3	 16.000000 GB	2 vCPUs	$0.078200/hour
+VM E4 v3	 32.000000 GB	4 vCPUs	$0.156400/hour
+VM E8 v3	 64.000000 GB	8 vCPUs	$0.312800/hour
+VM E16 v3	 128.000000 GB	16 vCPUs	$0.625600/hour
+VM E20 v3	 160.000000 GB	20 vCPUs	$0.740900/hour
+VM E32 v3	 256.000000 GB	32 vCPUs	$1.251200/hour
+VM E64 v3	 512.000000 GB	64 vCPUs	$2.502400/hour
+
+Compression type: NONE
+get overhead: 1.000000, put overhead: 1.000000 space_reduction_ratio: 0.000000
+
+
+Compression type: SNAPPY
+get overhead: 0.530000, put overhead: 8.210000 space_reduction_ratio: 0.680000
+
+
+Compression type: ZLIB
+get overhead: 25.450000, put overhead: 31.260000 space_reduction_ratio: 0.830000
+
+
+0.675290 proportion of code is parallelizable.
+
+Getting combinations for AWS.
+Getting combinations for GCP.
+Getting combinations for AZURE.
+Into buildContinuum()
+
+Continuum built in 10.129873 second.
+5000.000000	0.000000 (SLA)	123.265099	AZURE	[looking_for=5000 cost=4988.586000 vm=21xE8 v3] B-Tree 
+10000.000000	0.000000 (SLA)	75.588568	AZURE	[looking_for=10000 cost=9861.114000 vm=21xE16 v3] B-Tree 
+15000.000000	0.000000 (SLA)	5.402177	AWS	[looking_for=15000 cost=14927.348955 vm=23xr5d.xlarge] B-Tree 
+20000.000000	0.000000 (SLA)	1.545609	AWS	[looking_for=20000 cost=19775.828955 vm=30xr5d.2xlarge] B-Tree 
+25000.000000	0.000000 (SLA)	1.137363	AWS	[looking_for=25000 cost=24999.428955 vm=25xr5d.4xlarge] B-Tree 
+30000.000000	0.000000 (SLA)	0.947506	AWS	[looking_for=30000 cost=29709.387224 vm=30xr5d.4xlarge] B-Tree 
+35000.000000	0.000000 (SLA)	0.947506	AWS	[looking_for=35000 cost=34860.555224 vm=30xr5d.4xlarge] B-Tree 
+40000.000000	0.000000 (SLA)	0.947506	AWS	[looking_for=40000 cost=39897.066000 vm=30xr5d.4xlarge] B-Tree 
+45000.000000	0.000000 (SLA)	0.784419	AWS	[looking_for=45000 cost=44890.148955 vm=21xr5d.12xlarge] B-Tree 
+50000.000000	0.000000 (SLA)	0.686366	AWS	[looking_for=50000 cost=49601.108955 vm=24xr5d.12xlarge] B-Tree 
+55000.000000	0.000000 (SLA)	0.610103	AWS	[looking_for=55000 cost=54608.139224 vm=27xr5d.12xlarge] B-Tree 
+60000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=60000 cost=59759.523224 vm=30xr5d.12xlarge] B-Tree 
+65000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=65000 cost=64910.907224 vm=30xr5d.12xlarge] B-Tree 
+70000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=70000 cost=69203.043224 vm=30xr5d.12xlarge] B-Tree 
+75000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=75000 cost=74726.228955 vm=30xr5d.12xlarge] B-Tree 
+80000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=80000 cost=79505.667224 vm=30xr5d.12xlarge] B-Tree 
+85000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=85000 cost=84656.979224 vm=30xr5d.12xlarge] B-Tree 
+90000.000000	0.000000 (SLA)	0.549093	AWS	[looking_for=90000 cost=89808.291224 vm=30xr5d.12xlarge] B-Tree 
+95000.000000	0.000000 (SLA)	0.518642	AWS	[looking_for=95000 cost=94959.603224 vm=26xr5d.24xlarge] B-Tree 
+100000.000000	0.000000 (SLA)	0.481596	AWS	[looking_for=100000 cost=99851.348955 vm=28xr5d.24xlarge] B-Tree 
+105000.000000	0.000000 (SLA)	0.464989	AWS	[looking_for=105000 cost=102991.988955 vm=29xr5d.24xlarge] B-Tree 

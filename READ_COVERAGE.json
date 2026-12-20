@@ -1,0 +1,78 @@
+{
+  "paper": {
+    "title": "Cosine: A Cloud-Cost Optimized Self-Designing Key-Value Storage Engine",
+    "version": "DOI 10.14778/3485450.3485461 (PVLDB 15(1): 112-126, 2022)",
+    "url": "https://www.vldb.org/pvldb/vol15/p112-chatterjee.pdf",
+    "pdf_sha256": "c4a8def566ecbd21a484e6e58a60a4fe038044b63347b8402806f5436551c5c6"
+  },
+  "pages_total": 15,
+  "pages_read": 15,
+  "figures_total": 6,
+  "figures_inspected": [
+    "Figure 1 (page 112, image)",
+    "Figure 2 (page 113, image)",
+    "Table 1 (page 114, image)",
+    "Table 2 (page 115, image)",
+    "Algorithm 1 (page 117, image)",
+    "Algorithm 2 (page 119, image)",
+    "Algorithm 3 (page 120, image)",
+    "Figure 3 (page 121, image)",
+    "Figure 4 (page 121, image)",
+    "Figure 5 (page 122, image)",
+    "Figure 6 (page 123, image)"
+  ],
+  "technical_report": {
+    "title": "Technical Report for Cosine",
+    "url": "http://daslab.seas.harvard.edu/cosine/appendix.pdf",
+    "pdf_sha256": "34ee99984b760023581e8bb89ff5f9c2205e795da3073051d673d78e699f4792",
+    "pages_total": 21,
+    "pages_read": 21,
+    "figures_inspected_as_image": ["Figure 8 (report page 12)", "Figure 11 (report page 15)", "Figure 12 (report page 15)"],
+    "figures_read_as_text": ["Figures 1 to 7, 9, 10", "Tables 1 and 2", "Algorithms 1 to 5"]
+  },
+  "code": {
+    "repo": "https://github.com/cloud-demo-2021/CosineCodeBase",
+    "commit": "f8e48b90a62f42e75f108e4a6297fa0533e73d10",
+    "license": "none (no LICENSE file in the tree); kept in private/ only",
+    "files_read": [
+      {"path": "README.md", "lines": 8},
+      {"path": "cosine_models/README.md", "lines": 23},
+      {"path": "cosine_models/Makefile", "lines": 33},
+      {"path": "cosine_models/src/Makefile", "lines": 32},
+      {"path": "cosine_models/src/index.c", "lines": 387},
+      {"path": "cosine_models/src/include/index.h", "lines": 24},
+      {"path": "cosine_models/src/include/environment_variable.h", "lines": 61},
+      {"path": "cosine_models/src/workload.c", "lines": 120},
+      {"path": "cosine_models/src/include/workload.h", "lines": 80},
+      {"path": "cosine_models/src/VM_library.c", "lines": 218},
+      {"path": "cosine_models/src/include/VM_library.h", "lines": 24},
+      {"path": "cosine_models/src/continuum.c", "lines": 674},
+      {"path": "cosine_models/src/include/continuum.h", "lines": 59},
+      {"path": "cosine_models/src/include/design_space_navigation.h", "lines": 27},
+      {"path": "cosine_models/src/design_space_navigation.c (lines 177-720: navigateDesignSpaceForContinuumSingleMachine)", "lines": 544},
+      {"path": "cosine_models/src/experiments.c", "lines": 236},
+      {"path": "cosine_models/src/parallelism.c", "lines": 60},
+      {"path": "cosine_models/src/include/parallelism.h", "lines": 25},
+      {"path": "cosine_models/runCosineCLA.sh", "lines": 100},
+      {"path": "hybrid_de/README.md", "lines": 19}
+    ]
+  },
+  "excluded": [
+    {"path": "cosine_models/src/design_space_navigation.c lines 1-176 and 721-1359", "reason": "navigateDesignSpace1 (normal mode, not used by the continuum) and the baseline-system cost functions (RocksDB, WiredTiger, FASTER); read later only if a baseline curve is reproduced"},
+    {"path": "cosine_models/src/read_cost.c, update_cost.c, long_scan_cost.c, short_scan_cost.c", "reason": "closed-form I/O formulas; the derivations were read in report Section 2 and the code is used as a black box for the continuum; over the 3,000-line budget"},
+    {"path": "cosine_models/src/design_template.c, parameter_computation.c, compare_designs.c", "reason": "design list helpers and level/memory derivations (getNoOfLevels, getY); over the line budget"},
+    {"path": "cosine_models/src/SLA_factors.c, compression_library.c, VM_migration.c", "reason": "SLA and compression are off by default (enable_SLA = 0, using_compression = 0) and the extension does not use them"},
+    {"path": "cosine_models/compute-cost-models/*.c, runCosineCLAWithData.sh, runBaselinesUnoptimized.sh", "reason": "stand-alone cost formula tools and baseline scripts outside the continuum path"},
+    {"path": "hybrid_de/ (Rust engine, 3,428 lines of .rs plus benchmark scripts)", "reason": "materialized engine for real-hardware runs; the reproduction and extension are model-side only"},
+    {"path": "https://github.com/cloud-demo-2021/cloud-demo-2021.github.io (commit beff27f984313fb7f8bfc3e95ff46d1190e5dd2b)", "reason": "interactive demo front end; cloned for reference only, not read"}
+  ],
+  "open_questions": [
+    "Which workload, data size and machine cap produced each Figure 5 panel? The code default is 10^12 entries of 128 bytes and 10^10 queries; the paper's experiment text says 100M records of 1024 bytes.",
+    "The printed design label is the class name only; matching the (T,K,Z),(M,n),(VM,provider) tuples of Figure 5 needs the full node printout.",
+    "AWS has 6 VM types in VM_library.c; the paper says 7 per provider and report Table 2 lists r5d.metal as the seventh.",
+    "GCP storage price is $0.17 per GB-month in continuum.c and $0.24 in the paper text.",
+    "VM combinations in the released code are homogeneous (1 to 30 machines of one type), not the mixed combinations of report Algorithm 5.",
+    "The combination buffer in getAllVMCombinations is sized for 6 VM types, written with 7 for GCP and Azure, and not zero-initialized; outputs may depend on the allocator.",
+    "The 15% budget figure appears to come from the 6-data-center Azure price spread in the Figure 4C experiment ($11.4 to $159.87 per month, 3 VMs); there is no released cost-overrun data to re-score."
+  ]
+}

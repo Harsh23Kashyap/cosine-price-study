@@ -1,0 +1,14 @@
+{
+ "fetched": "2026-12-09",
+ "aws_url_pattern": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/<region>/Linux/index.json",
+ "azure_url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview (filter: serviceName, priceType Consumption, armSkuName Standard_E*_v3)",
+ "raw_sha256": {
+  "aws-ec2-ondemand-use1.json": "6c44c0c8f5b4bd2950f52472bd5264248bff8b641cb08e0713c365bfd7c838ad",
+  "aws-ec2-ondemand-USEastOhio.json": "2814b622ec433e07565f586fed6f91481d83b084d2358c46f7b0b802ad3df3d3",
+  "aws-ec2-ondemand-USWestNCalifornia.json": "c889e673ac31daff5cc67a1b5e47a1622fe4afcf89d7b4958a19b06edbfb2a58",
+  "aws-ec2-ondemand-USWestOregon.json": "d667dc325f0aefb8d3b88a7a05c995989c26b821c4f15bb9b57c9b51918d7d92",
+  "azure-ev3-allregions-consumption.json": "4706d33cf444bc30bbdb9bb08d41cb45f9b55d110087066fbcd88300c3e8e761"
+ },
+ "csv_sha256": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+ "rows": 94
+}

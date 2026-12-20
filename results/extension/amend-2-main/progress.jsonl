@@ -1,0 +1,49 @@
+{"stage": "start", "resume": false, "draws": 10000, "seeds": [0, 1, 2, 3, 4], "seal_amendment_2": "c62206a34bb842d1684db0f432dd441f610b6e50354a76460d42a1d8bc823fb3"}
+{"part": "slack-0.0000-seed-0", "status": "done", "seconds": 7.7}
+{"part": "slack-0.0000-seed-1", "status": "done", "seconds": 7.4}
+{"part": "slack-0.0000-seed-2", "status": "done", "seconds": 7.7}
+{"part": "slack-0.0000-seed-3", "status": "done", "seconds": 7.6}
+{"part": "slack-0.0000-seed-4", "status": "done", "seconds": 7.5}
+{"part": "slack-0.0200-seed-0", "status": "done", "seconds": 8.4}
+{"part": "slack-0.0200-seed-1", "status": "done", "seconds": 7.5}
+{"part": "slack-0.0200-seed-2", "status": "done", "seconds": 7.5}
+{"part": "slack-0.0200-seed-3", "status": "done", "seconds": 7.7}
+{"part": "slack-0.0200-seed-4", "status": "done", "seconds": 7.8}
+{"part": "slack-0.0500-seed-0", "status": "done", "seconds": 9.3}
+{"part": "slack-0.0500-seed-1", "status": "done", "seconds": 9.5}
+{"part": "slack-0.0500-seed-2", "status": "done", "seconds": 9.5}
+{"part": "slack-0.0500-seed-3", "status": "done", "seconds": 7.9}
+{"part": "slack-0.0500-seed-4", "status": "done", "seconds": 7.5}
+{"part": "slack-0.1000-seed-0", "status": "done", "seconds": 7.7}
+{"part": "slack-0.1000-seed-1", "status": "done", "seconds": 8.5}
+{"part": "slack-0.1000-seed-2", "status": "done", "seconds": 8.2}
+{"part": "slack-0.1000-seed-3", "status": "done", "seconds": 7.6}
+{"part": "slack-0.1000-seed-4", "status": "done", "seconds": 7.6}
+{"part": "slack-0.1304-seed-0", "status": "done", "seconds": 7.7}
+{"part": "slack-0.1304-seed-1", "status": "done", "seconds": 7.8}
+{"part": "slack-0.1304-seed-2", "status": "done", "seconds": 7.9}
+{"part": "slack-0.1304-seed-3", "status": "done", "seconds": 8.2}
+{"part": "slack-0.1304-seed-4", "status": "done", "seconds": 8.4}
+{"part": "global-multiplier", "status": "done", "seconds": 7.7}
+{"part": "latency-cost-of-slack", "status": "done", "seconds": 0.0}
+{"part": "slice-D", "status": "done", "seconds": 4.3}
+{"N": 500000000000, "workload": "A", "returncode": 0, "seconds": 20.502}
+{"N": 500000000000, "workload": "B", "returncode": 0, "seconds": 11.809}
+{"N": 500000000000, "workload": "C", "returncode": 0, "seconds": 12.615}
+{"N": 500000000000, "workload": "E", "returncode": 0, "seconds": 21.629}
+{"N": 500000000000, "workload": "F", "returncode": 0, "seconds": 23.861}
+{"N": 500000000000, "workload": "G", "returncode": 0, "seconds": 11.416}
+{"N": 500000000000, "workload": "H", "returncode": 0, "seconds": 13.174}
+{"N": 500000000000, "workload": "I", "returncode": 0, "seconds": 32.085}
+{"N": 500000000000, "workload": "J", "returncode": 0, "seconds": 33.411}
+{"N": 2000000000000, "workload": "A", "returncode": 0, "seconds": 25.71}
+{"N": 2000000000000, "workload": "B", "returncode": 0, "seconds": 13.955}
+{"N": 2000000000000, "workload": "C", "returncode": 0, "seconds": 14.12}
+{"N": 2000000000000, "workload": "E", "returncode": 0, "seconds": 26.427}
+{"N": 2000000000000, "workload": "F", "returncode": 0, "seconds": 24.896}
+{"N": 2000000000000, "workload": "G", "returncode": 0, "seconds": 14.058}
+{"N": 2000000000000, "workload": "H", "returncode": 0, "seconds": 14.233}
+{"N": 2000000000000, "workload": "I", "returncode": 0, "seconds": 40.488}
+{"N": 2000000000000, "workload": "J", "returncode": 0, "seconds": 2190.013}
+{"part": "n-sensitivity", "status": "done", "seconds": 2560.7}
+{"stage": "done", "seconds": 2773.0}

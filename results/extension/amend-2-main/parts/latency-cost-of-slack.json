@@ -1,0 +1,312 @@
+{
+ "0.0000": {
+  "cells": 180,
+  "cells_with_increase_above_5pct": 0,
+  "median_rel_latency_increase": 0.0,
+  "p90_rel_latency_increase": 0.0,
+  "per_workload": {
+   "A": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "B": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "C": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "E": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "F": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "G": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "H": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "I": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   },
+   "J": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 0,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0
+   }
+  }
+ },
+ "0.0200": {
+  "cells": 180,
+  "cells_with_increase_above_5pct": 35,
+  "median_rel_latency_increase": 0.0,
+  "p90_rel_latency_increase": 0.07528739162734088,
+  "per_workload": {
+   "A": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 5,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0236888882156846
+   },
+   "B": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 10,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.09232690805458696
+   },
+   "C": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 2,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.014716590880383951
+   },
+   "E": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 3,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0206052223816403
+   },
+   "F": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 5,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0236888882156846
+   },
+   "G": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 3,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.02325064002856112
+   },
+   "H": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 2,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.02325509543730212
+   },
+   "I": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 3,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.02207785902777205
+   },
+   "J": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 2,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.018723607658946973
+   }
+  }
+ },
+ "0.0500": {
+  "cells": 180,
+  "cells_with_increase_above_5pct": 84,
+  "median_rel_latency_increase": 0.02740974350504155,
+  "p90_rel_latency_increase": 0.24950713654511353,
+  "per_workload": {
+   "A": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 9,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.8358040713563684
+   },
+   "B": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 17,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.21150139200674212
+   },
+   "C": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 5,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.1157006731100478
+   },
+   "E": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 7,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.050660727254761194
+   },
+   "F": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 9,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.8358040713563684
+   },
+   "G": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 11,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.06195469354665697
+   },
+   "H": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 10,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.061959479548813534
+   },
+   "I": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 9,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 2.2954801414178614
+   },
+   "J": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 7,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.04955323247622051
+   }
+  }
+ },
+ "0.1000": {
+  "cells": 180,
+  "cells_with_increase_above_5pct": 98,
+  "median_rel_latency_increase": 0.071596327105105,
+  "p90_rel_latency_increase": 0.6019144905459004,
+  "per_workload": {
+   "A": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 1.1561188579994275
+   },
+   "B": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 18,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.45764417865664814
+   },
+   "C": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 6,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.1903907503896535
+   },
+   "E": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 8,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.0973417537069359
+   },
+   "F": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 1.1561188579994275
+   },
+   "G": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.1281594767045096
+   },
+   "H": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.12817412209048218
+   },
+   "I": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 10,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 2.804016862640073
+   },
+   "J": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 8,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.09702885352385854
+   }
+  }
+ },
+ "0.1304": {
+  "cells": 180,
+  "cells_with_increase_above_5pct": 105,
+  "median_rel_latency_increase": 0.11497943894626206,
+  "p90_rel_latency_increase": 0.7928206225222094,
+  "per_workload": {
+   "A": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 1.1945167324693255
+   },
+   "B": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 19,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.6248962199170845
+   },
+   "C": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 7,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.30858449477851163
+   },
+   "E": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 9,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.15083803340499516
+   },
+   "F": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 12,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 1.1945167324693255
+   },
+   "G": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 13,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.1958716423757007
+   },
+   "H": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 13,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.19588746522959094
+   },
+   "I": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 11,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 2.846771396915893
+   },
+   "J": {
+    "cells": 20,
+    "cells_with_increase_above_5pct": 9,
+    "cells_without_slack_choice": 0,
+    "mean_rel_latency_increase": 0.15043748086244202
+   }
+  }
+ }
+}

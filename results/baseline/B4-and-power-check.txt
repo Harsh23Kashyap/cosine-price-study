@@ -1,0 +1,7 @@
+configs 600 worst dump-cost rebuild rel err 2.2082347161356087e-16
+B4 budget rows compared 21 mismatches 0
+dev D material rate pooled 0.6067 changed 0.7227 overrun 0.3810
+per-budget material rates [0.712, 0.557, 0.576, 0.412, 0.616, 0.204, 0.821, 0.854, 0.875, 0.712, 0.874, 0.408, 0.077, 0.112, 0.357, 0.842, 0.858, 0.736, 0.874, 0.656]
+SD over 20 budgets 0.2628; conservative 9-cluster 95% half-width 1.96*SD/3 = 0.1717
+budget headroom of 2021 choice (fraction of budget unused): [0.0023, 0.0282, 0.0048, 0.0112, 0.0, 0.0794, 0.0145, 0.0026, 0.0333, 0.008, 0.0125, 0.0163, 0.092, 0.1568, 0.0037, 0.0267, 0.01, 0.0301, 0.0151, 0.0015]
+per-draw material rate 2.5/50/97.5 pct [0.35, 0.6, 0.8]

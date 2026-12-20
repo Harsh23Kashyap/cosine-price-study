@@ -1,0 +1,95 @@
+scenario,provider,vm,hourly_usd
+aws-us-east-1,AWS,r5d.12xlarge,3.456
+aws-us-east-1,AWS,r5d.24xlarge,6.912
+aws-us-east-1,AWS,r5d.2xlarge,0.576
+aws-us-east-1,AWS,r5d.4xlarge,1.152
+aws-us-east-1,AWS,r5d.large,0.144
+aws-us-east-1,AWS,r5d.xlarge,0.288
+aws-us-east-2,AWS,r5d.12xlarge,3.456
+aws-us-east-2,AWS,r5d.24xlarge,6.912
+aws-us-east-2,AWS,r5d.2xlarge,0.576
+aws-us-east-2,AWS,r5d.4xlarge,1.152
+aws-us-east-2,AWS,r5d.large,0.144
+aws-us-east-2,AWS,r5d.xlarge,0.288
+aws-us-west-1,AWS,r5d.12xlarge,3.888
+aws-us-west-1,AWS,r5d.24xlarge,7.776
+aws-us-west-1,AWS,r5d.2xlarge,0.648
+aws-us-west-1,AWS,r5d.4xlarge,1.296
+aws-us-west-1,AWS,r5d.large,0.162
+aws-us-west-1,AWS,r5d.xlarge,0.324
+aws-us-west-2,AWS,r5d.12xlarge,3.456
+aws-us-west-2,AWS,r5d.24xlarge,6.912
+aws-us-west-2,AWS,r5d.2xlarge,0.576
+aws-us-west-2,AWS,r5d.4xlarge,1.152
+aws-us-west-2,AWS,r5d.large,0.144
+aws-us-west-2,AWS,r5d.xlarge,0.288
+azure-centralus,AZURE,E16 v3,1.167
+azure-centralus,AZURE,E2 v3,0.146
+azure-centralus,AZURE,E20 v3,1.46
+azure-centralus,AZURE,E32 v3,2.334
+azure-centralus,AZURE,E4 v3,0.292
+azure-centralus,AZURE,E64 v3,4.2
+azure-centralus,AZURE,E8 v3,0.583
+azure-eastus,AZURE,E16 v3,1.008
+azure-eastus,AZURE,E2 v3,0.126
+azure-eastus,AZURE,E20 v3,1.26
+azure-eastus,AZURE,E32 v3,2.016
+azure-eastus,AZURE,E4 v3,0.252
+azure-eastus,AZURE,E64 v3,3.629
+azure-eastus,AZURE,E8 v3,0.504
+azure-eastus2,AZURE,E16 v3,1.064
+azure-eastus2,AZURE,E2 v3,0.133
+azure-eastus2,AZURE,E20 v3,1.46
+azure-eastus2,AZURE,E32 v3,2.128
+azure-eastus2,AZURE,E4 v3,0.266
+azure-eastus2,AZURE,E64 v3,3.629
+azure-eastus2,AZURE,E8 v3,0.532
+azure-eastus3,AZURE,E16 v3,1.008
+azure-eastus3,AZURE,E2 v3,0.126
+azure-eastus3,AZURE,E20 v3,1.26
+azure-eastus3,AZURE,E32 v3,2.016
+azure-eastus3,AZURE,E4 v3,0.252
+azure-eastus3,AZURE,E64 v3,3.629
+azure-eastus3,AZURE,E8 v3,0.504
+azure-northcentralus,AZURE,E16 v3,1.008
+azure-northcentralus,AZURE,E2 v3,0.126
+azure-northcentralus,AZURE,E20 v3,1.26
+azure-northcentralus,AZURE,E32 v3,2.016
+azure-northcentralus,AZURE,E4 v3,0.252
+azure-northcentralus,AZURE,E64 v3,3.629
+azure-northcentralus,AZURE,E8 v3,0.504
+azure-southcentralus,AZURE,E16 v3,1.166
+azure-southcentralus,AZURE,E2 v3,0.146
+azure-southcentralus,AZURE,E20 v3,1.46
+azure-southcentralus,AZURE,E32 v3,2.333
+azure-southcentralus,AZURE,E4 v3,0.292
+azure-southcentralus,AZURE,E64 v3,4.199
+azure-southcentralus,AZURE,E8 v3,0.583
+azure-westcentralus,AZURE,E16 v3,1.166
+azure-westcentralus,AZURE,E2 v3,0.146
+azure-westcentralus,AZURE,E20 v3,1.46
+azure-westcentralus,AZURE,E32 v3,2.333
+azure-westcentralus,AZURE,E4 v3,0.292
+azure-westcentralus,AZURE,E64 v3,4.199
+azure-westcentralus,AZURE,E8 v3,0.583
+azure-westus,AZURE,E16 v3,1.12
+azure-westus,AZURE,E2 v3,0.148
+azure-westus,AZURE,E20 v3,1.48
+azure-westus,AZURE,E32 v3,2.24
+azure-westus,AZURE,E4 v3,0.296
+azure-westus,AZURE,E64 v3,4.032
+azure-westus,AZURE,E8 v3,0.56
+azure-westus2,AZURE,E16 v3,1.008
+azure-westus2,AZURE,E2 v3,0.126
+azure-westus2,AZURE,E20 v3,1.26
+azure-westus2,AZURE,E32 v3,2.016
+azure-westus2,AZURE,E4 v3,0.252
+azure-westus2,AZURE,E64 v3,3.629
+azure-westus2,AZURE,E8 v3,0.504
+azure-westus3,AZURE,E16 v3,1.008
+azure-westus3,AZURE,E2 v3,0.126
+azure-westus3,AZURE,E20 v3,1.26
+azure-westus3,AZURE,E32 v3,2.016
+azure-westus3,AZURE,E4 v3,0.252
+azure-westus3,AZURE,E64 v3,3.629
+azure-westus3,AZURE,E8 v3,0.504

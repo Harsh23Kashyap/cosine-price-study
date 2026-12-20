@@ -1,0 +1,5788 @@
+{
+ "label": "second implementation",
+ "amendment": "AMENDMENT-2.md",
+ "run": "results/extension/amend-2-main",
+ "summary_sha256": "29ec8cb0e259bb03f62a9842189ac761d1ffdce026a2cf4836b905db5c186c82",
+ "method": "own selector (running minimum of cost along the latency order), reused dump and rate parser of validate/validate_extension.py, no producer import",
+ "checks": [
+  {
+   "name": "seal results/freeze.json intact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal results/freeze-amendment-1.json intact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal results/freeze-amendment-2.json intact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "input dump A: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "550bbeee73cfe93d9ac2ce3f14fe46ba9aacc74b0dc31a091d6a4e428e89cadf"
+  },
+  {
+   "name": "input dump A: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump A: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump B: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "dc6cc8626b77403185594a1e8c2e90140f7c15656c295b9f4565a06e84e9e9a1"
+  },
+  {
+   "name": "input dump B: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump B: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump C: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "bed721e53397daf470b3be48befa2ed7f7870c4448713d92706c22ea5ca48cd6"
+  },
+  {
+   "name": "input dump C: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump C: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump E: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "3d2217a4ef31e19260cd3dd058e40d5215787794538fa309eb69bfdc4facea10"
+  },
+  {
+   "name": "input dump E: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump E: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump F: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "2399d9cae1dedafc40992b19a15fe5c72d069dd5756ecae913ce2ea53e27de93"
+  },
+  {
+   "name": "input dump F: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump F: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump G: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "df08a14edbe555419d903cdeea19f4aaa47a6a04fc4eaf93290cee94ad305b38"
+  },
+  {
+   "name": "input dump G: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump G: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump H: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "d5cbb32a029cc0f24997d55ded0fa6797e7700e3e7945d7e84a2476858e98ac1"
+  },
+  {
+   "name": "input dump H: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump H: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump I: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "7879dececc5fead7fb1268a0ce85c17efd46df511081c9929668f23af1ede687"
+  },
+  {
+   "name": "input dump I: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump I: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump J: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "9cf51eaa261205f62febf5ddb0670114e87be8d9d4c31fd990193e1db79bc678"
+  },
+  {
+   "name": "input dump J: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump J: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input dump D: hash equals amend-1-main record and this run's record",
+   "ok": true,
+   "detail": "90fa534892308b9919adf5d799da94868b5966b69451204a320dcd5bcffcadee"
+  },
+  {
+   "name": "input dump D: cost rebuild error under 1e-6",
+   "ok": true,
+   "detail": "2.2082347161356087e-16"
+  },
+  {
+   "name": "input dump D: (provider, VM, count) unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run settings: draws, streams, spread, slacks, thresholds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000: block present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000: slack value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: mean",
+   "ok": true,
+   "detail": "0.24167611111111112 vs 0.24167611111111112"
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.20304004166666667, 0.28401916666666666] vs [0.20208823611111112, 0.2834069444444445]"
+  },
+  {
+   "name": "slack 0.0000 cap_exceeded: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced: mean",
+   "ok": true,
+   "detail": "0.17337944444444442 vs 0.17337944444444442"
+  },
+  {
+   "name": "slack 0.0000 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13396811111111115, 0.22138066666666664] vs [0.13393777777777777, 0.22116]"
+  },
+  {
+   "name": "slack 0.0000 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 changed: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 changed: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 changed: mean",
+   "ok": true,
+   "detail": "0.4756338888888889 vs 0.4756338888888889"
+  },
+  {
+   "name": "slack 0.0000 changed: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 changed: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 changed: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.40075266666666665, 0.5559879166666666] vs [0.40073165277777784, 0.5546015277777777]"
+  },
+  {
+   "name": "slack 0.0000 changed: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.029089444444444446 vs 0.029089444444444446"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.011909194444444443, 0.05136648611111111] vs [0.01185495833333333, 0.052385777777777774]"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.1741561111111111 vs 0.1741561111111111"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13892580555555556, 0.21805379166666664] vs [0.13943238888888887, 0.2189361111111111]"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.24167611111111112 vs 0.24167611111111112"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.20175387500000003, 0.28328056944444446] vs [0.20190055555555556, 0.2833033611111111]"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material: mean",
+   "ok": true,
+   "detail": "0.34753555555555554 vs 0.34753555555555554"
+  },
+  {
+   "name": "slack 0.0000 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.27453316666666666, 0.44164697222222216] vs [0.2732938888888889, 0.4408978055555555]"
+  },
+  {
+   "name": "slack 0.0000 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0000 material_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 material_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.05: mean",
+   "ok": true,
+   "detail": "0.34753555555555554 vs 0.34753555555555554"
+  },
+  {
+   "name": "slack 0.0000 material_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.27499290277777777, 0.43687627777777777] vs [0.2735271805555556, 0.4412285]"
+  },
+  {
+   "name": "slack 0.0000 material_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 material_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 material_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.10: mean",
+   "ok": true,
+   "detail": "0.22122666666666665 vs 0.22122666666666665"
+  },
+  {
+   "name": "slack 0.0000 material_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.15160408333333333, 0.32154440277777774] vs [0.15058490277777778, 0.31894861111111106]"
+  },
+  {
+   "name": "slack 0.0000 material_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 material_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 material_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.15: mean",
+   "ok": true,
+   "detail": "0.10814000000000001 vs 0.10814000000000001"
+  },
+  {
+   "name": "slack 0.0000 material_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0461585, 0.19535748611111098] vs [0.04548566666666667, 0.1938063611111111]"
+  },
+  {
+   "name": "slack 0.0000 material_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: mean",
+   "ok": true,
+   "detail": "0.17337944444444442 vs 0.17337944444444442"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13423166666666667, 0.2211074583333333] vs [0.13403716666666668, 0.21907356944444442]"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: mean",
+   "ok": true,
+   "detail": "0.11476888888888889 vs 0.11476888888888889"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.08071822222222222, 0.1643027777777778] vs [0.08088444444444445, 0.16404115277777775]"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: mean",
+   "ok": true,
+   "detail": "0.06292444444444444 vs 0.06292444444444444"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.028567222222222226, 0.10937004166666664] vs [0.029257513888888892, 0.10904333333333333]"
+  },
+  {
+   "name": "slack 0.0000 cap_forced_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: mean",
+   "ok": true,
+   "detail": "0.1741561111111111 vs 0.1741561111111111"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13970623611111113, 0.21815451388888887] vs [0.1392775, 0.21865474999999993]"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: mean",
+   "ok": true,
+   "detail": "0.10645777777777778 vs 0.10645777777777778"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.07004797222222223, 0.1573211111111111] vs [0.06991249999999999, 0.15732500000000002]"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: mean",
+   "ok": true,
+   "detail": "0.04521555555555555 vs 0.04521555555555555"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.015824875, 0.0875111111111111] vs [0.015377777777777777, 0.08656633333333309]"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.1724235714285714 vs 0.1724235714285714"
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12332785714285714, 0.23496785714285712] vs [0.12261991071428574, 0.23314428571428572]"
+  },
+  {
+   "name": "slack 0.0000 cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.033885 vs 0.033885"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.011746642857142858, 0.06157619642857143] vs [0.01132, 0.06157571428571429]"
+  },
+  {
+   "name": "slack 0.0000 equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.17594285714285712 vs 0.17594285714285712"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13147785714285712, 0.23217928571428573] vs [0.13147785714285715, 0.23093000000000002]"
+  },
+  {
+   "name": "slack 0.0000 feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.23824642857142858 vs 0.23824642857142858"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.18828357142857147, 0.29242142857142855] vs [0.18984142857142858, 0.29198044642857135]"
+  },
+  {
+   "name": "slack 0.0000 hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material without G and H: mean",
+   "ok": true,
+   "detail": "0.3483664285714285 vs 0.3483664285714285"
+  },
+  {
+   "name": "slack 0.0000 material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2541492857142857, 0.4660349999999999] vs [0.255632125, 0.4629485714285714]"
+  },
+  {
+   "name": "slack 0.0000 material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0000 no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0000: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slack 0.0000: changed = changed over cap + changed within cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000: material = cap-forced + feasible regret (counts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000: means for all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0000: stream spread in pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latency cost 0.0000: cells, count above 5%, median, 90th percentile",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "latency cost 0.0000: per workload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200: block present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200: slack value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: mean",
+   "ok": true,
+   "detail": "0.23152055555555556 vs 0.23152055555555556"
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.19145777777777778, 0.27686055555555555] vs [0.19036672222222223, 0.27721098611111117]"
+  },
+  {
+   "name": "slack 0.0200 cap_exceeded: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced: mean",
+   "ok": true,
+   "detail": "0.1684138888888889 vs 0.1684138888888889"
+  },
+  {
+   "name": "slack 0.0200 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13454908333333335, 0.2103012222222222] vs [0.13514944444444443, 0.20958212499999995]"
+  },
+  {
+   "name": "slack 0.0200 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 changed: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 changed: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 changed: mean",
+   "ok": true,
+   "detail": "0.5012805555555556 vs 0.5012805555555556"
+  },
+  {
+   "name": "slack 0.0200 changed: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 changed: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 changed: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.4251673611111111, 0.5844551666666666] vs [0.4277448611111111, 0.5870211111111111]"
+  },
+  {
+   "name": "slack 0.0200 changed: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.026457777777777778 vs 0.026457777777777778"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.009205333333333333, 0.051503041666666666] vs [0.009187180555555556, 0.051819444444444446]"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.17495222222222223 vs 0.17495222222222223"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13513333333333333, 0.22602497222222223] vs [0.135096625, 0.22662825]"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.1625188888888889 vs 0.1625188888888889"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1280740277777778, 0.19985433333333325] vs [0.12811344444444445, 0.20092983333333334]"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material: mean",
+   "ok": true,
+   "detail": "0.3433661111111111 vs 0.3433661111111111"
+  },
+  {
+   "name": "slack 0.0200 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2692280833333333, 0.43681833333333336] vs [0.2711119444444445, 0.4345772222222222]"
+  },
+  {
+   "name": "slack 0.0200 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0200 material_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 material_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.05: mean",
+   "ok": true,
+   "detail": "0.3433661111111111 vs 0.3433661111111111"
+  },
+  {
+   "name": "slack 0.0200 material_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2684456527777778, 0.4353916666666666] vs [0.27022373611111106, 0.4354967222222222]"
+  },
+  {
+   "name": "slack 0.0200 material_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 material_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 material_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.10: mean",
+   "ok": true,
+   "detail": "0.20553333333333335 vs 0.20553333333333335"
+  },
+  {
+   "name": "slack 0.0200 material_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13703629166666667, 0.3036941805555556] vs [0.1361898611111111, 0.30318311111111107]"
+  },
+  {
+   "name": "slack 0.0200 material_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 material_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 material_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.15: mean",
+   "ok": true,
+   "detail": "0.10089833333333334 vs 0.10089833333333334"
+  },
+  {
+   "name": "slack 0.0200 material_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.03775361111111111, 0.19255388888888889] vs [0.03854108333333333, 0.19251722222222223]"
+  },
+  {
+   "name": "slack 0.0200 material_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: mean",
+   "ok": true,
+   "detail": "0.1684138888888889 vs 0.1684138888888889"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13455225, 0.21052938888888886] vs [0.1349974166666667, 0.20941731944444442]"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: mean",
+   "ok": true,
+   "detail": "0.10215888888888888 vs 0.10215888888888888"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.070820875, 0.14438675] vs [0.07068444444444444, 0.14417]"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: mean",
+   "ok": true,
+   "detail": "0.057882777777777776 vs 0.057882777777777776"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.02627918055555556, 0.10069222222222222] vs [0.02628, 0.09947]"
+  },
+  {
+   "name": "slack 0.0200 cap_forced_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: mean",
+   "ok": true,
+   "detail": "0.17495222222222223 vs 0.17495222222222223"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13514306944444446, 0.2266147638888889] vs [0.13497120833333331, 0.22805219444444438]"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: mean",
+   "ok": true,
+   "detail": "0.10337444444444445 vs 0.10337444444444445"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.06524269444444444, 0.1587189861111111] vs [0.06540177777777777, 0.15875988888888884]"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: mean",
+   "ok": true,
+   "detail": "0.04301555555555556 vs 0.04301555555555556"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.010810555555555554, 0.09247555555555556] vs [0.010758027777777778, 0.0923543472222222]"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.16999142857142857 vs 0.16999142857142857"
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12792676785714285, 0.22363642857142854] vs [0.12793000000000002, 0.22210714285714284]"
+  },
+  {
+   "name": "slack 0.0200 cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.03055571428571428 vs 0.03055571428571428"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.008197142857142858, 0.06266857142857143] vs [0.008312857142857144, 0.061466607142857135]"
+  },
+  {
+   "name": "slack 0.0200 equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.17848785714285717 vs 0.17848785714285717"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1273919642857143, 0.24277785714285713] vs [0.1260564285714286, 0.24401500000000004]"
+  },
+  {
+   "name": "slack 0.0200 feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.15877214285714286 vs 0.15877214285714286"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.11827071428571427, 0.2082185714285714] vs [0.11647733928571428, 0.20838785714285718]"
+  },
+  {
+   "name": "slack 0.0200 hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material without G and H: mean",
+   "ok": true,
+   "detail": "0.34847928571428566 vs 0.34847928571428566"
+  },
+  {
+   "name": "slack 0.0200 material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.25215373214285713, 0.4649335714285714] vs [0.25216357142857143, 0.4679714285714286]"
+  },
+  {
+   "name": "slack 0.0200 material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0200 no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0200: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slack 0.0200: changed = changed over cap + changed within cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200: material = cap-forced + feasible regret (counts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200: means for all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0200: stream spread in pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latency cost 0.0200: cells, count above 5%, median, 90th percentile",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "latency cost 0.0200: per workload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500: block present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500: slack value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: mean",
+   "ok": true,
+   "detail": "0.20388833333333334 vs 0.20388833333333334"
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1657917777777778, 0.24582777777777778] vs [0.16717983333333333, 0.24456631944444446]"
+  },
+  {
+   "name": "slack 0.0500 cap_exceeded: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced: mean",
+   "ok": true,
+   "detail": "0.13540388888888888 vs 0.13540388888888888"
+  },
+  {
+   "name": "slack 0.0500 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.09660715277777779, 0.17947358333333335] vs [0.09544955555555555, 0.17875427777777778]"
+  },
+  {
+   "name": "slack 0.0500 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 changed: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 changed: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 changed: mean",
+   "ok": true,
+   "detail": "0.4619 vs 0.4619"
+  },
+  {
+   "name": "slack 0.0500 changed: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 changed: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 changed: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.3827198888888889, 0.5520562361111111] vs [0.384155, 0.5509109027777778]"
+  },
+  {
+   "name": "slack 0.0500 changed: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.02887666666666667 vs 0.02887666666666667"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.009991541666666668, 0.05154461111111111] vs [0.01037388888888889, 0.05236852777777778]"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.19299944444444445 vs 0.19299944444444445"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.15014340277777777, 0.2469066666666667] vs [0.15048940277777775, 0.24641337500000005]"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.06983833333333332 vs 0.06983833333333332"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.05072633333333334, 0.09117579166666664] vs [0.050787027777777785, 0.09067555555555556]"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material: mean",
+   "ok": true,
+   "detail": "0.3284033333333334 vs 0.3284033333333334"
+  },
+  {
+   "name": "slack 0.0500 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2479074583333333, 0.42094631944444444] vs [0.25066409722222227, 0.4204638055555555]"
+  },
+  {
+   "name": "slack 0.0500 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0500 material_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 material_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.05: mean",
+   "ok": true,
+   "detail": "0.3284033333333334 vs 0.3284033333333334"
+  },
+  {
+   "name": "slack 0.0500 material_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2473374722222222, 0.4256245138888889] vs [0.24805722222222226, 0.42261870833333337]"
+  },
+  {
+   "name": "slack 0.0500 material_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 material_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 material_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.10: mean",
+   "ok": true,
+   "detail": "0.19685833333333333 vs 0.19685833333333333"
+  },
+  {
+   "name": "slack 0.0500 material_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12144333333333335, 0.2978044861111111] vs [0.1223866666666667, 0.3009344444444444]"
+  },
+  {
+   "name": "slack 0.0500 material_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 material_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 material_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.15: mean",
+   "ok": true,
+   "detail": "0.10132555555555554 vs 0.10132555555555554"
+  },
+  {
+   "name": "slack 0.0500 material_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.038808499999999996, 0.19282725] vs [0.03874931944444445, 0.19293705555555557]"
+  },
+  {
+   "name": "slack 0.0500 material_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: mean",
+   "ok": true,
+   "detail": "0.13540388888888888 vs 0.13540388888888888"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.09601493055555556, 0.17838281944444442] vs [0.09637166666666667, 0.17932222222222222]"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: mean",
+   "ok": true,
+   "detail": "0.08039 vs 0.08039"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.046307375, 0.13019768055555553] vs [0.04644768055555556, 0.12827734722222217]"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: mean",
+   "ok": true,
+   "detail": "0.04660611111111111 vs 0.04660611111111111"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.015473236111111113, 0.09200308333333333] vs [0.015699444444444446, 0.09169959722222223]"
+  },
+  {
+   "name": "slack 0.0500 cap_forced_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: mean",
+   "ok": true,
+   "detail": "0.19299944444444445 vs 0.19299944444444445"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1502927361111111, 0.24524366666666664] vs [0.15054654166666667, 0.24284123611111114]"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: mean",
+   "ok": true,
+   "detail": "0.11646833333333333 vs 0.11646833333333333"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.073650375, 0.17356277777777776] vs [0.07382669444444445, 0.17270606944444442]"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: mean",
+   "ok": true,
+   "detail": "0.054719444444444446 vs 0.054719444444444446"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.022227944444444446, 0.10256829166666662] vs [0.022169847222222223, 0.10276272222222221]"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.12572714285714284 vs 0.12572714285714284"
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.08289428571428571, 0.18094571428571427] vs [0.08196642857142858, 0.18173285714285714]"
+  },
+  {
+   "name": "slack 0.0500 cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.034300000000000004 vs 0.034300000000000004"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.010880714285714285, 0.062775] vs [0.010866428571428572, 0.0626691964285714]"
+  },
+  {
+   "name": "slack 0.0500 equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.1907514285714286 vs 0.1907514285714286"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1363542857142857, 0.2597385714285714] vs [0.136354125, 0.2590405714285714]"
+  },
+  {
+   "name": "slack 0.0500 feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.06953785714285714 vs 0.06953785714285714"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.045661428571428575, 0.09625642857142858] vs [0.044829999999999995, 0.09613571428571428]"
+  },
+  {
+   "name": "slack 0.0500 hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.0500 material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material without G and H: mean",
+   "ok": true,
+   "detail": "0.31647857142857144 vs 0.31647857142857144"
+  },
+  {
+   "name": "slack 0.0500 material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.22070314285714285, 0.43699142857142853] vs [0.22150214285714284, 0.4369742857142857]"
+  },
+  {
+   "name": "slack 0.0500 material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.0500 no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.0500: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slack 0.0500: changed = changed over cap + changed within cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500: material = cap-forced + feasible regret (counts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500: means for all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.0500: stream spread in pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latency cost 0.0500: cells, count above 5%, median, 90th percentile",
+   "ok": true,
+   "detail": "0.02740974350504155 vs 0.02740974350504155"
+  },
+  {
+   "name": "latency cost 0.0500: per workload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000: block present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000: slack value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: mean",
+   "ok": true,
+   "detail": "0.19843555555555556 vs 0.19843555555555556"
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.15931409722222223, 0.2419834722222222] vs [0.15964044444444445, 0.23972374999999996]"
+  },
+  {
+   "name": "slack 0.1000 cap_exceeded: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced: mean",
+   "ok": true,
+   "detail": "0.1422688888888889 vs 0.1422688888888889"
+  },
+  {
+   "name": "slack 0.1000 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.10877659722222223, 0.1821586111111111] vs [0.10976763888888888, 0.1825861111111111]"
+  },
+  {
+   "name": "slack 0.1000 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 changed: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 changed: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 changed: mean",
+   "ok": true,
+   "detail": "0.4562527777777778 vs 0.4562527777777778"
+  },
+  {
+   "name": "slack 0.1000 changed: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 changed: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 changed: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.3822666666666667, 0.5399444444444444] vs [0.38041445833333337, 0.5397366666666668]"
+  },
+  {
+   "name": "slack 0.1000 changed: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.03261555555555555 vs 0.03261555555555555"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.013900680555555555, 0.053273583333333326] vs [0.013627513888888889, 0.053344625]"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.1815361111111111 vs 0.1815361111111111"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.14113, 0.22843880555555557] vs [0.14198320833333336, 0.2286722222222222]"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.003395 vs 0.003395"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0012416666666666665, 0.005992222222222222] vs [0.0012416666666666667, 0.006011666666666667]"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1000 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material: mean",
+   "ok": true,
+   "detail": "0.32380499999999995 vs 0.32380499999999995"
+  },
+  {
+   "name": "slack 0.1000 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.25042287500000004, 0.41020766666666664] vs [0.2500540972222222, 0.4099648888888889]"
+  },
+  {
+   "name": "slack 0.1000 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1000 material_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 material_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.05: mean",
+   "ok": true,
+   "detail": "0.32380499999999995 vs 0.32380499999999995"
+  },
+  {
+   "name": "slack 0.1000 material_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.25322661111111106, 0.4117212638888889] vs [0.2499427361111111, 0.41174237499999994]"
+  },
+  {
+   "name": "slack 0.1000 material_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 material_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 material_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.10: mean",
+   "ok": true,
+   "detail": "0.18369 vs 0.18369"
+  },
+  {
+   "name": "slack 0.1000 material_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.11779056944444444, 0.27952148611111094] vs [0.11899162499999999, 0.2785019583333333]"
+  },
+  {
+   "name": "slack 0.1000 material_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 material_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 material_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.15: mean",
+   "ok": true,
+   "detail": "0.09721055555555555 vs 0.09721055555555555"
+  },
+  {
+   "name": "slack 0.1000 material_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.032565666666666666, 0.1876160972222222] vs [0.032390194444444444, 0.1889314722222222]"
+  },
+  {
+   "name": "slack 0.1000 material_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: mean",
+   "ok": true,
+   "detail": "0.1422688888888889 vs 0.1422688888888889"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.10958652777777778, 0.18215166666666668] vs [0.10874916666666667, 0.1831789861111111]"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: mean",
+   "ok": true,
+   "detail": "0.07491333333333333 vs 0.07491333333333333"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.04535372222222222, 0.11946652777777778] vs [0.045521930555555555, 0.12014812500000001]"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: mean",
+   "ok": true,
+   "detail": "0.043969999999999995 vs 0.043969999999999995"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.015838236111111112, 0.0845503611111111] vs [0.01620375, 0.08399620833333332]"
+  },
+  {
+   "name": "slack 0.1000 cap_forced_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: mean",
+   "ok": true,
+   "detail": "0.1815361111111111 vs 0.1815361111111111"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.14153840277777777, 0.22929788888888886] vs [0.1419406666666667, 0.23013734722222223]"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: mean",
+   "ok": true,
+   "detail": "0.10877666666666666 vs 0.10877666666666666"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.07339991666666666, 0.15987334722222218] vs [0.07322572222222222, 0.15931404166666657]"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: mean",
+   "ok": true,
+   "detail": "0.053240555555555555 vs 0.053240555555555555"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.016553333333333333, 0.10546169444444443] vs [0.016601458333333333, 0.10466166666666665]"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.13973928571428573 vs 0.13973928571428573"
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.09811357142857144, 0.190695] vs [0.09794499999999999, 0.19364357142857141]"
+  },
+  {
+   "name": "slack 0.1000 cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.03736642857142857 vs 0.03736642857142857"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.014679285714285714, 0.06363071428571429] vs [0.014612142857142857, 0.06321142857142857]"
+  },
+  {
+   "name": "slack 0.1000 equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.1792042857142857 vs 0.1792042857142857"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12809571428571428, 0.23868] vs [0.12926785714285713, 0.23980850000000004]"
+  },
+  {
+   "name": "slack 0.1000 feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.003837142857142857 vs 0.003837142857142857"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0010285714285714286, 0.006897857142857143] vs [0.0013264285714285715, 0.00716]"
+  },
+  {
+   "name": "slack 0.1000 hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1000 material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material without G and H: mean",
+   "ok": true,
+   "detail": "0.31894357142857144 vs 0.31894357142857144"
+  },
+  {
+   "name": "slack 0.1000 material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.22660258928571428, 0.4353364285714285] vs [0.22658658928571432, 0.4280374464285714]"
+  },
+  {
+   "name": "slack 0.1000 material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1000 no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1000: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slack 0.1000: changed = changed over cap + changed within cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000: material = cap-forced + feasible regret (counts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000: means for all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1000: stream spread in pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latency cost 0.1000: cells, count above 5%, median, 90th percentile",
+   "ok": true,
+   "detail": "0.071596327105105 vs 0.071596327105105"
+  },
+  {
+   "name": "latency cost 0.1000: per workload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304: block present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304: slack value",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: mean",
+   "ok": true,
+   "detail": "0.18783611111111112 vs 0.18783611111111112"
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.15682695833333332, 0.2256867777777778] vs [0.15630608333333335, 0.22536527777777776]"
+  },
+  {
+   "name": "slack 0.1304 cap_exceeded: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced: mean",
+   "ok": true,
+   "detail": "0.14792166666666667 vs 0.14792166666666667"
+  },
+  {
+   "name": "slack 0.1304 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.116515, 0.18580480555555554] vs [0.11558874999999999, 0.185165]"
+  },
+  {
+   "name": "slack 0.1304 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 changed: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 changed: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 changed: mean",
+   "ok": true,
+   "detail": "0.4150594444444444 vs 0.4150594444444444"
+  },
+  {
+   "name": "slack 0.1304 changed: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 changed: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 changed: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.34200275, 0.4981390277777778] vs [0.3418888888888889, 0.4972173611111111]"
+  },
+  {
+   "name": "slack 0.1304 changed: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.029787777777777785 vs 0.029787777777777785"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.011021652777777778, 0.05383180555555556] vs [0.010983263888888888, 0.05380518055555556]"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.17634222222222226 vs 0.17634222222222226"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13741930555555554, 0.22381330555555548] vs [0.13675170833333333, 0.2245351111111111]"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1304 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material: mean",
+   "ok": true,
+   "detail": "0.3242638888888889 vs 0.3242638888888889"
+  },
+  {
+   "name": "slack 0.1304 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.25341777777777774, 0.40708844444444436] vs [0.25344222222222224, 0.40955883333333326]"
+  },
+  {
+   "name": "slack 0.1304 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1304 material_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 material_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.05: mean",
+   "ok": true,
+   "detail": "0.3242638888888889 vs 0.3242638888888889"
+  },
+  {
+   "name": "slack 0.1304 material_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2530730972222222, 0.4074083333333333] vs [0.2527952222222222, 0.4095425277777778]"
+  },
+  {
+   "name": "slack 0.1304 material_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 material_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 material_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.10: mean",
+   "ok": true,
+   "detail": "0.19084 vs 0.19084"
+  },
+  {
+   "name": "slack 0.1304 material_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12547166666666668, 0.28568988888888885] vs [0.12487645833333333, 0.2827983333333333]"
+  },
+  {
+   "name": "slack 0.1304 material_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 material_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 material_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.15: mean",
+   "ok": true,
+   "detail": "0.10024388888888887 vs 0.10024388888888887"
+  },
+  {
+   "name": "slack 0.1304 material_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.03681026388888889, 0.19379487499999998] vs [0.03699229166666667, 0.19370224999999994]"
+  },
+  {
+   "name": "slack 0.1304 material_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: mean",
+   "ok": true,
+   "detail": "0.14792166666666667 vs 0.14792166666666667"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.11623, 0.1857978611111111] vs [0.11506426388888889, 0.18549919444444446]"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: mean",
+   "ok": true,
+   "detail": "0.0874172222222222 vs 0.0874172222222222"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.05652719444444444, 0.1297661111111111] vs [0.057271777777777776, 0.12862779166666669]"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: mean",
+   "ok": true,
+   "detail": "0.05087555555555555 vs 0.05087555555555555"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.017765555555555555, 0.09590311111111109] vs [0.018038388888888892, 0.09475874999999999]"
+  },
+  {
+   "name": "slack 0.1304 cap_forced_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: mean",
+   "ok": true,
+   "detail": "0.17634222222222226 vs 0.17634222222222226"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13807776388888887, 0.22403947222222217] vs [0.13675115277777777, 0.22403561111111112]"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.05: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: mean",
+   "ok": true,
+   "detail": "0.10342277777777778 vs 0.10342277777777778"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.06775555555555555, 0.15511611111111112] vs [0.06810777777777778, 0.15515694444444442]"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.10: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: mean",
+   "ok": true,
+   "detail": "0.049368333333333334 vs 0.049368333333333334"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.017977180555555555, 0.10011777777777778] vs [0.01785611111111111, 0.09998093055555556]"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret_0.15: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.147155 vs 0.147155"
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.10610571428571428, 0.19663071428571427] vs [0.10654428571428573, 0.19422285714285717]"
+  },
+  {
+   "name": "slack 0.1304 cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.03658071428571429 vs 0.03658071428571429"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.014442857142857144, 0.06485285714285714] vs [0.01440142857142857, 0.0655]"
+  },
+  {
+   "name": "slack 0.1304 equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.17238357142857144 vs 0.17238357142857144"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12407, 0.232258625] vs [0.12389428571428572, 0.23205499999999998]"
+  },
+  {
+   "name": "slack 0.1304 feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1304 hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1304 material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material without G and H: mean",
+   "ok": true,
+   "detail": "0.3195385714285714 vs 0.3195385714285714"
+  },
+  {
+   "name": "slack 0.1304 material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.22846603571428573, 0.4260607142857143] vs [0.2284507142857143, 0.4261107142857144]"
+  },
+  {
+   "name": "slack 0.1304 material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "slack 0.1304 no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "slack 0.1304: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slack 0.1304: changed = changed over cap + changed within cap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304: material = cap-forced + feasible regret (counts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304: means for all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slack 0.1304: stream spread in pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latency cost 0.1304: cells, count above 5%, median, 90th percentile",
+   "ok": true,
+   "detail": "0.11497943894626206 vs 0.11497943894626206"
+  },
+  {
+   "name": "latency cost 0.1304: per workload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: slack 0 material equals the main-1 primary at all 5 streams",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: slack 0 thresholds 10% and 15% equal amend-1-main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: cap-forced + feasible regret = material at slack 0 (cohort mean)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global control: stream 3015",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced: mean",
+   "ok": true,
+   "detail": "0.179585 vs 0.179585"
+  },
+  {
+   "name": "global cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13628166666666666, 0.23317601388888887] vs [0.1362815, 0.23341686111111115]"
+  },
+  {
+   "name": "global cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "global cap_forced without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global cap_forced without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced without G and H: mean",
+   "ok": true,
+   "detail": "0.17856571428571427 vs 0.17856571428571427"
+  },
+  {
+   "name": "global cap_forced without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global cap_forced without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12346762499999998, 0.24817714285714285] vs [0.12405642857142855, 0.24723285714285712]"
+  },
+  {
+   "name": "global cap_forced without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "independent minus global cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global cap_forced: mean",
+   "ok": true,
+   "detail": "-0.006205555555555557 vs -0.006205555555555557"
+  },
+  {
+   "name": "independent minus global cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[-0.013417930555555558, 0.0009399999999999964] vs [-0.01326768055555556, 0.0009049999999999968]"
+  },
+  {
+   "name": "global equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "global equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "global equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "global equal_spend_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global equal_spend_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "global equal_spend_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global equal_spend_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "global equal_spend_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "independent minus global equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.029089444444444446 vs 0.029089444444444446"
+  },
+  {
+   "name": "independent minus global equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.011538319444444445, 0.051506111111111114] vs [0.011548680555555557, 0.05243219444444444]"
+  },
+  {
+   "name": "global feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret: mean",
+   "ok": true,
+   "detail": "0.16323055555555555 vs 0.16323055555555555"
+  },
+  {
+   "name": "global feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12947309722222222, 0.20753833333333332] vs [0.1291075277777778, 0.2063212361111111]"
+  },
+  {
+   "name": "global feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "global feasible_regret without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global feasible_regret without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret without G and H: mean",
+   "ok": true,
+   "detail": "0.16326214285714283 vs 0.16326214285714283"
+  },
+  {
+   "name": "global feasible_regret without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global feasible_regret without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.11973714285714286, 0.21822999999999998] vs [0.12021412499999999, 0.2199135714285714]"
+  },
+  {
+   "name": "global feasible_regret without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "independent minus global feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global feasible_regret: mean",
+   "ok": true,
+   "detail": "0.010925555555555555 vs 0.010925555555555555"
+  },
+  {
+   "name": "independent minus global feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.007353805555555555, 0.014390555555555549] vs [0.00735936111111111, 0.014394999999999998]"
+  },
+  {
+   "name": "global hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun: mean",
+   "ok": true,
+   "detail": "0.24342833333333333 vs 0.24342833333333333"
+  },
+  {
+   "name": "global hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.20316356944444444, 0.2868027777777778] vs [0.20362594444444446, 0.28655009722222224]"
+  },
+  {
+   "name": "global hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "global hard_overrun without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global hard_overrun without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun without G and H: mean",
+   "ok": true,
+   "detail": "0.24053999999999998 vs 0.24053999999999998"
+  },
+  {
+   "name": "global hard_overrun without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global hard_overrun without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.18950714285714287, 0.29627] vs [0.18941000000000002, 0.29571214285714287]"
+  },
+  {
+   "name": "global hard_overrun without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "independent minus global hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global hard_overrun: mean",
+   "ok": true,
+   "detail": "-0.0017522222222222167 vs -0.0017522222222222167"
+  },
+  {
+   "name": "independent minus global hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[-0.004055583333333336, 6.111111111111695e-05] vs [-0.004009999999999998, 7.668055555556419e-05]"
+  },
+  {
+   "name": "global material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material: mean",
+   "ok": true,
+   "detail": "0.3428155555555555 vs 0.3428155555555555"
+  },
+  {
+   "name": "global material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2645855555555555, 0.44081484722222225] vs [0.26683444444444443, 0.44100613888888873]"
+  },
+  {
+   "name": "global material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "global material without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global material without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material without G and H: mean",
+   "ok": true,
+   "detail": "0.3418278571428571 vs 0.3418278571428571"
+  },
+  {
+   "name": "global material without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global material without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.24390928571428572, 0.46670357142857144] vs [0.24641285714285716, 0.46936928571428566]"
+  },
+  {
+   "name": "global material without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "independent minus global material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global material: mean",
+   "ok": true,
+   "detail": "0.0047199999999999985 vs 0.0047199999999999985"
+  },
+  {
+   "name": "independent minus global material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[-0.002325708333333343, 0.012174444444444444] vs [-0.0024579027777777867, 0.011928375000000012]"
+  },
+  {
+   "name": "global no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "global no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "global no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "global no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "global no_feasible_new without G and H: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'I', 'J']"
+  },
+  {
+   "name": "global no_feasible_new without G and H: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new without G and H: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "global no_feasible_new without G and H: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new without G and H: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "global no_feasible_new without G and H: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "global no_feasible_new without G and H: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "independent minus global no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "independent minus global no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "independent minus global no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent minus global no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "global control: pooled counts exact",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "slice D 0.0000: counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0000: gain medians",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0000: rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0200: counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0200: gain medians",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0200: rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0500: counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0500: gain medians",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.0500: rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1000: counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1000: gain medians",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1000: rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1304: counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1304: gain medians",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "slice D 0.1304: rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N check: the two tested N",
+   "ok": true,
+   "detail": "['2000000000000', '500000000000']"
+  },
+  {
+   "name": "N 2000000000000: dumps, sizes and cost rebuild",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000: valid 2021 cells and floor",
+   "ok": true,
+   "detail": "180"
+  },
+  {
+   "name": "N 2000000000000: per-workload counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 cap_forced: mean",
+   "ok": true,
+   "detail": "0.149005 vs 0.149005"
+  },
+  {
+   "name": "N 2000000000000 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.12954068055555557, 0.16559956944444443] vs [0.1288776111111111, 0.1659211111111111]"
+  },
+  {
+   "name": "N 2000000000000 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.02075888888888889 vs 0.02075888888888889"
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.012256111111111113, 0.03152876388888889] vs [0.012244972222222221, 0.031189597222222212]"
+  },
+  {
+   "name": "N 2000000000000 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.1603461111111111 vs 0.1603461111111111"
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.13992, 0.1789762361111111] vs [0.13977741666666668, 0.17836056944444445]"
+  },
+  {
+   "name": "N 2000000000000 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.21376833333333334 vs 0.21376833333333334"
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1906375416666667, 0.23406559722222225] vs [0.19091611111111115, 0.23434504166666667]"
+  },
+  {
+   "name": "N 2000000000000 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 2000000000000 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 material: mean",
+   "ok": true,
+   "detail": "0.30935111111111113 vs 0.30935111111111113"
+  },
+  {
+   "name": "N 2000000000000 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.26935277777777783, 0.345851486111111] vs [0.2696004027777778, 0.3460893472222221]"
+  },
+  {
+   "name": "N 2000000000000 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "N 2000000000000 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "N 500000000000: dumps, sizes and cost rebuild",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000: valid 2021 cells and floor",
+   "ok": true,
+   "detail": "180"
+  },
+  {
+   "name": "N 500000000000: per-workload counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 cap_forced: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 cap_forced: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 cap_forced: mean",
+   "ok": true,
+   "detail": "0.1568027777777778 vs 0.1568027777777778"
+  },
+  {
+   "name": "N 500000000000 cap_forced: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 cap_forced: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 cap_forced: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.1285221944444445, 0.1927714722222222] vs [0.127694125, 0.19255038888888887]"
+  },
+  {
+   "name": "N 500000000000 cap_forced: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: mean",
+   "ok": true,
+   "detail": "0.006492777777777778 vs 0.006492777777777778"
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0021221944444444443, 0.011885111111111108] vs [0.002117777777777778, 0.011780124999999999]"
+  },
+  {
+   "name": "N 500000000000 equal_spend_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  },
+  {
+   "name": "N 500000000000 feasible_regret: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 feasible_regret: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 feasible_regret: mean",
+   "ok": true,
+   "detail": "0.1678772222222222 vs 0.1678772222222222"
+  },
+  {
+   "name": "N 500000000000 feasible_regret: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 feasible_regret: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 feasible_regret: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.14001884722222221, 0.2024419166666667] vs [0.1379964861111111, 0.2013778194444444]"
+  },
+  {
+   "name": "N 500000000000 feasible_regret: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 500000000000 hard_overrun: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 hard_overrun: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 hard_overrun: mean",
+   "ok": true,
+   "detail": "0.23310555555555557 vs 0.23310555555555557"
+  },
+  {
+   "name": "N 500000000000 hard_overrun: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 hard_overrun: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 hard_overrun: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.20472633333333332, 0.2620272777777778] vs [0.2046552222222222, 0.26199038888888887]"
+  },
+  {
+   "name": "N 500000000000 hard_overrun: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 500000000000 material: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 material: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 material: mean",
+   "ok": true,
+   "detail": "0.32468 vs 0.32468"
+  },
+  {
+   "name": "N 500000000000 material: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 material: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 material: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.2688418333333334, 0.3928857083333333] vs [0.2677760138888889, 0.3940760694444444]"
+  },
+  {
+   "name": "N 500000000000 material: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen practical-sensitivity criterion"
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: workload membership",
+   "ok": true,
+   "detail": "['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: per-workload rates exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: mean",
+   "ok": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: n_workloads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: leave-one-out means",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: interval within 0.01 of a second resampling stream and contains the mean",
+   "ok": true,
+   "detail": "[0.0, 0.0] vs [0.0, 0.0]"
+  },
+  {
+   "name": "N 500000000000 no_feasible_new: verdict follows the frozen rule",
+   "ok": true,
+   "detail": "meets the frozen stability criterion"
+  }
+ ],
+ "checks_passed": 1115,
+ "checks_total": 1115,
+ "corruption_tests": [
+  {
+   "name": "reorder: rows of the workload A dump reversed",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "input dump A: hash equals amend-1-main record and this run's record"
+   ],
+   "recomputed_rates_differ": []
+  },
+  {
+   "name": "reorder: feasible-regret rates of workloads A and B swapped",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 feasible_regret: per-workload rates exact"
+   ]
+  },
+  {
+   "name": "reorder: stream 0 and stream 4 material means swapped",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000: means for all 5 streams",
+    "identity: slack 0 material equals the main-1 primary at all 5 streams"
+   ]
+  },
+  {
+   "name": "score change: latency of the workload B $50K choice raised by 30% in the dump",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "input dump B: hash equals amend-1-main record and this run's record",
+    "slack 0.0000 cap_exceeded: per-workload rates exact",
+    "slack 0.0000 cap_exceeded: mean",
+    "slack 0.0000 cap_exceeded: leave-one-out means",
+    "slack 0.0000 cap_forced: per-workload rates exact"
+   ],
+   "recomputed_rates_differ": [
+    "slack 0.0000 cap_exceeded: per-workload rates exact",
+    "slack 0.0000 cap_forced: per-workload rates exact",
+    "slack 0.0000 changed: per-workload rates exact",
+    "slack 0.0000 equal_spend_regret: per-workload rates exact",
+    "slack 0.0000 feasible_regret: per-workload rates exact"
+   ]
+  },
+  {
+   "name": "score change: cap-forced cohort mean raised by 0.1 pp",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 cap_forced: mean",
+    "identity: cap-forced + feasible regret = material at slack 0 (cohort mean)"
+   ]
+  },
+  {
+   "name": "score change: equal-spend regret lower bound raised by 2 pp",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 equal_spend_regret: interval within 0.01 of a second resampling stream and contains the mean"
+   ]
+  },
+  {
+   "name": "score change: hard overrun at m 13.04% set to 1% for workload C",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.1304 hard_overrun: per-workload rates exact"
+   ]
+  },
+  {
+   "name": "score change: global-control material rate halved",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "global material: mean"
+   ]
+  },
+  {
+   "name": "score change: latency cost of slack at m 10% set to 5%",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "latency cost 0.1000: cells, count above 5%, median, 90th percentile"
+   ]
+  },
+  {
+   "name": "score change: one feasible-regret pair added to the pooled count (split no longer sums)",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000: pooled counts exact"
+   ]
+  },
+  {
+   "name": "membership change: workload E dropped from the material rate",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 material: workload membership"
+   ]
+  },
+  {
+   "name": "membership change: G put back into the without-G-and-H rate",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 material without G and H: workload membership"
+   ]
+  },
+  {
+   "name": "membership change: last configuration of the workload C dump removed",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "input dump C: hash equals amend-1-main record and this run's record"
+   ],
+   "recomputed_rates_differ": []
+  },
+  {
+   "name": "membership change: one valid 2021 cell removed from the N check",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "N 2000000000000: valid 2021 cells and floor"
+   ]
+  },
+  {
+   "name": "membership change: an N-check dump replaced",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "N 2000000000000: dumps, sizes and cost rebuild"
+   ]
+  },
+  {
+   "name": "label flip: equal-spend regret verdict set to stability",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 equal_spend_regret: verdict follows the frozen rule"
+   ]
+  },
+  {
+   "name": "label flip: cap-forced and feasible-regret blocks exchanged",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "slack 0.0000 cap_forced: per-workload rates exact",
+    "slack 0.0000 cap_forced: mean",
+    "slack 0.0000 cap_forced: leave-one-out means",
+    "slack 0.0000 feasible_regret: per-workload rates exact",
+    "slack 0.0000 feasible_regret: mean"
+   ]
+  },
+  {
+   "name": "label flip: design class of one configuration in the workload F dump flipped",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "input dump F: hash equals amend-1-main record and this run's record"
+   ],
+   "recomputed_rates_differ": []
+  },
+  {
+   "name": "label flip: identity flag with main-1 set to false",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "identity: slack 0 material equals the main-1 primary at all 5 streams"
+   ]
+  },
+  {
+   "name": "seal: AMENDMENT-2.md hash altered in the amendment-2 seal",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "seal results/freeze-amendment-2.json intact"
+   ]
+  }
+ ],
+ "recomputed_slack_0_cohort_stream_0": {
+  "material": 0.34753555555555554,
+  "cap_forced": 0.17337944444444442,
+  "feasible_regret": 0.1741561111111111,
+  "equal_spend_regret": 0.029089444444444446,
+  "no_feasible_new": 0.0
+ },
+ "recomputed_pooled_counts_slack_0": {
+  "cap_forced_count": 312083,
+  "changed_cap_exceeded_count": 435017,
+  "changed_count": 856141,
+  "changed_within_cap_count": 421124,
+  "equal_spend_regret_count": 52361,
+  "feasible_regret_count": 313481,
+  "material_count": 625564,
+  "no_feasible_new_count": 0,
+  "pairs": 1800000
+ },
+ "interval_tolerance": "workload-resampling intervals compared within 0.01 of a second resampling stream (PCG64([20261219, k])); the producer's k per measure family is not stated",
+ "passed": true
+}

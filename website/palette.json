@@ -1,0 +1,160 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on ground",
+   "fg": "#121510",
+   "bg": "#f9fbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on ground",
+   "fg": "#585c54",
+   "bg": "#f9fbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light ink on surface",
+   "fg": "#121510",
+   "bg": "#eef1ea",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on surface",
+   "fg": "#585c54",
+   "bg": "#eef1ea",
+   "kind": "text"
+  },
+  {
+   "name": "light primary label on lichen",
+   "fg": "#121510",
+   "bg": "#8fbb4d",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring on ground",
+   "fg": "#4c6c0e",
+   "bg": "#f9fbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on surface",
+   "fg": "#4c6c0e",
+   "bg": "#eef1ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light LSM cell letter",
+   "fg": "#f9fbf8",
+   "bg": "#8a5d0c",
+   "kind": "text"
+  },
+  {
+   "name": "light B-tree cell letter",
+   "fg": "#f9fbf8",
+   "bg": "#1d6599",
+   "kind": "text"
+  },
+  {
+   "name": "light LSH cell letter",
+   "fg": "#f9fbf8",
+   "bg": "#4c6c0e",
+   "kind": "text"
+  },
+  {
+   "name": "light LSM cell on surface",
+   "fg": "#8a5d0c",
+   "bg": "#eef1ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light B-tree cell on surface",
+   "fg": "#1d6599",
+   "bg": "#eef1ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light LSH cell on surface",
+   "fg": "#4c6c0e",
+   "bg": "#eef1ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on the lit frame",
+   "fg": "#121510",
+   "bg": "#cdd6c6",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on ground",
+   "fg": "#e3e2da",
+   "bg": "#161c1a",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on ground",
+   "fg": "#a2a69e",
+   "bg": "#161c1a",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on surface",
+   "fg": "#e3e2da",
+   "bg": "#1f2725",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on surface",
+   "fg": "#a2a69e",
+   "bg": "#1f2725",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary label on lichen",
+   "fg": "#161c1a",
+   "bg": "#8fbb4d",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring on ground",
+   "fg": "#8fbb4d",
+   "bg": "#161c1a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on surface",
+   "fg": "#8fbb4d",
+   "bg": "#1f2725",
+   "kind": "ui"
+  },
+  {
+   "name": "dark LSM cell letter",
+   "fg": "#161c1a",
+   "bg": "#d6a04e",
+   "kind": "text"
+  },
+  {
+   "name": "dark B-tree cell letter",
+   "fg": "#161c1a",
+   "bg": "#71b2e8",
+   "kind": "text"
+  },
+  {
+   "name": "dark LSH cell letter",
+   "fg": "#161c1a",
+   "bg": "#8fbb4d",
+   "kind": "text"
+  },
+  {
+   "name": "dark LSM cell on surface",
+   "fg": "#d6a04e",
+   "bg": "#1f2725",
+   "kind": "ui"
+  },
+  {
+   "name": "dark LSH cell on surface",
+   "fg": "#8fbb4d",
+   "bg": "#1f2725",
+   "kind": "ui"
+  }
+ ]
+}

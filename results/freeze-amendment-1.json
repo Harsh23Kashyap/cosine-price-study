@@ -1,0 +1,18 @@
+{
+ "label": "amendment-1",
+ "sealed_at": "2026-12-15T07:15:03+0530",
+ "files": {
+  "AMENDMENT-1.md": "5632e1d6de237764de9e8711ba8ce0b44e2a04506ddd02f6d5d52f136415b6d5",
+  "data/prices-2026.csv": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+  "data/prices-2026.manifest.json": "26fd2832d09249ce5916cad6c11e546b46bed1b3f67485c7096022bae2ff0ccf",
+  "environment/pyproject.toml": "4d136c2ad82a1773130bd1c512be63f117fb7c17e83cfd4eb3b4295daecbc8c4",
+  "environment/uv.lock": "b73325d5a4c72f802ce4e95e3b962fc3d2b0194cb2ba1a0d5951ea21328f197b",
+  "private/notes/cosine-dump.patch": "d15e706e8449f17cdd39ce1767cbe15ed8d96feee7c15dfb1cd34d705befc28f",
+  "private/upstream/cosine_dump/build/a.out": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32",
+  "scripts/run_amendment_1.py": "ffe5675cf7eedad50623e69713e7ebd7ac5a31810d8e1bdf92d76ccf3ea7d593",
+  "scripts/run_extension.py": "66fef22b070a8c924e7322ef6feb974b66db356e2f75653a4550a2705bc59b8f",
+  "src/cosine_run.py": "d25d278d200611987d5692a0900ed6793653e897a66adc793df14f41b9c0ebcd",
+  "src/prices.py": "b2279e5289f5aabf38c2849a5813db7baf223c46b634aeccc49fe3d5b9b081b1",
+  "src/reprice.py": "5bbaedcaaa9a903dcef61980350549df7c022bab97290cf0967881a9cd642b52"
+ }
+}

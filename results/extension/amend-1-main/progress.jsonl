@@ -1,0 +1,19 @@
+{"workload": "D", "status": "dumped", "configs": 600, "seconds": 21.647, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "A", "status": "dumped", "configs": 600, "seconds": 21.537, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "B", "status": "dumped", "configs": 600, "seconds": 11.821, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "C", "status": "dumped", "configs": 600, "seconds": 12.027, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "E", "status": "dumped", "configs": 600, "seconds": 23.99, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "F", "status": "dumped", "configs": 600, "seconds": 21.684, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "G", "status": "dumped", "configs": 600, "seconds": 12.004, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "H", "status": "dumped", "configs": 600, "seconds": 12.091, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "I", "status": "dumped", "configs": 600, "seconds": 34.537, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"workload": "J", "status": "dumped", "configs": 600, "seconds": 34.341, "cost_rebuild_rel_err": 2.2082347161356087e-16}
+{"part": "thresholds", "seed": 0, "means": {"0.05": 0.34753555555555554, "0.10": 0.22122666666666665, "0.15": 0.10814000000000001}}
+{"part": "thresholds", "seed": 1, "means": {"0.05": 0.34780388888888886, "0.10": 0.22140500000000002, "0.15": 0.108475}}
+{"part": "thresholds", "seed": 2, "means": {"0.05": 0.34803666666666666, "0.10": 0.22188, "0.15": 0.10885944444444445}}
+{"part": "thresholds", "seed": 3, "means": {"0.05": 0.3479877777777778, "0.10": 0.22196166666666667, "0.15": 0.10831222222222221}}
+{"part": "thresholds", "seed": 4, "means": {"0.05": 0.34762222222222217, "0.10": 0.221295, "0.15": 0.10833}}
+{"part": "thresholds dose-response done"}
+{"part": "thresholds regional and on-demand done"}
+{"part": "development slice D done"}
+{"stage": "done", "seconds": 279.4}

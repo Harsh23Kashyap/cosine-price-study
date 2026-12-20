@@ -1,0 +1,4442 @@
+{
+ "all_dumps_byte_equal": true,
+ "all_printed_rows_equal": true,
+ "all_vm_combination_files_equal": true,
+ "any_cohort_choice_changed": false,
+ "builds": {
+  "pristine-q": {
+   "binary": "private/upstream/cosine_pristine_q/build/a.out",
+   "binary_sha256": "72928e27ba8c9cc83f14b4b62edddca50be9aad3153fc632119f36e095aabb3c",
+   "changed_files_vs_released": [
+    "src/include/environment_variable.h"
+   ],
+   "diff_lines": [
+    "-static char execution_mode = 'C'; //'C' for continuum, 'N' for normal, 'P' for command line arguments, 'Q' for continuum with command line arguments ",
+    "+static char execution_mode = 'Q'; //'C' for continuum, 'N' for normal, 'P' for command line arguments, 'Q' for continuum with command line arguments "
+   ],
+   "tree": "private/upstream/cosine_pristine_q"
+  },
+  "pristine-q-dump": {
+   "binary": "private/upstream/cosine_pristine_q_dump/build/a.out",
+   "binary_sha256": "14e1d7e2528dcf28784a6849fa685ffef4fed683e8136782cec8bbee028147a8",
+   "changed_files_vs_released": [
+    "src/continuum.c",
+    "src/include/environment_variable.h"
+   ],
+   "diff_lines": [
+    "+    if(getenv(\"COSINE_DUMP\"))",
+    "+    {",
+    "+        FILE* dump = fopen(getenv(\"COSINE_DUMP\"), \"a\");",
+    "+        fprintf(dump, \"%d\\t\", provider_id);",
+    "+        for(int i = 0;i<VM_libraries[provider_id].no_of_instances;i++) fprintf(dump, \"%d%s\", VM_arr[i], i+1<VM_libraries[provider_id].no_of_instances ? \",\" : \"\\t\");",
+    "+        fprintf(dump, \"%.6f\\t%.17g\\t%.17g\\t%.17g\\t%.17g\", mem_sum/(1024.0*1024*1024), newnode->storage_cost, newnode->cost, newnode->latency, newnode->total_IO);",
+    "+        for(int i = 0;i<VM_libraries[provider_id].no_of_instances;i++)",
+    "+        {",
+    "+            if(VM_arr[i] != 0)",
+    "+            {",
+    "+                if(newnode->VM_design_arr[i] != NULL)",
+    "+                    fprintf(dump, \"\\t%s\\t%d\\t%d\\t%d\\t%.6f\", newnode->VM_design_arr[i]->msg, newnode->VM_design_arr[i]->T, newnode->VM_design_arr[i]->K, newnode->VM_design_arr[i]->Z, newnode->VM_design_arr[i]->M_B/(1024.0*1024*1024));",
+    "+                else",
+    "+                    fprintf(dump, \"\\tInMemory\\t0\\t0\\t0\\t0\");",
+    "+            }",
+    "+        }",
+    "+        fprintf(dump, \"\\n\");",
+    "+        fclose(dump);",
+    "+    }",
+    "-static char execution_mode = 'C'; //'C' for continuum, 'N' for normal, 'P' for command line arguments, 'Q' for continuum with command line arguments ",
+    "+static char execution_mode = 'Q'; //'C' for continuum, 'N' for normal, 'P' for command line arguments, 'Q' for continuum with command line arguments "
+   ],
+   "tree": "private/upstream/cosine_pristine_q_dump"
+  }
+ },
+ "comparisons": [
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/amend-1-main/continua/workload-D",
+   "workload": "D"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-A",
+   "workload": "A"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-B",
+   "workload": "B"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-C",
+   "workload": "C"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-E",
+   "workload": "E"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-F",
+   "workload": "F"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-G",
+   "workload": "G"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-H",
+   "workload": "H"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-I",
+   "workload": "I"
+  },
+  {
+   "pristine-q": {
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "pristine-q-dump": {
+    "dump_bytes_equal": true,
+    "dump_rows": 600,
+    "header_lines_equal": true,
+    "printed_row_differences": 0,
+    "printed_rows_sealed": 21,
+    "printed_rows_variant": 21,
+    "vm_combination_files_equal": {
+     "AWS_VM_library.txt.kept": true,
+     "AZURE_VM_library.txt.kept": true,
+     "GCP_VM_library.txt.kept": true
+    }
+   },
+   "sealed_dir": "results/extension/main-1/continua/workload-J",
+   "workload": "J"
+  }
+ ],
+ "instrumented_binary_sha256": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32",
+ "label": "authored diagnostic",
+ "reselect": [
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "2.250108",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSM",
+      "latency_h": "2.250108",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "1.343864",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "LSM",
+      "latency_h": "1.343864",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.451399",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.451399",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.120314",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.120314",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.101137",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.101137",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.075747",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.075747",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.039738",
+      "provider": "AZURE",
+      "vm": "19xE64 v3"
+     },
+     "cost_dump": 34491.882,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 522,
+     "printed_cost_over_dump_cost": 1.0106886955023215,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.039738",
+      "provider": "AZURE",
+      "vm": "19xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.023247",
+      "provider": "AZURE",
+      "vm": "22xE64 v3"
+     },
+     "cost_dump": 39897.066,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 543,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.023247",
+      "provider": "AZURE",
+      "vm": "22xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.018396",
+      "provider": "AZURE",
+      "vm": "24xE64 v3"
+     },
+     "cost_dump": 43500.522000000004,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 557,
+     "printed_cost_over_dump_cost": 1.0319450639006122,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.018396",
+      "provider": "AZURE",
+      "vm": "24xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.011978",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.011978",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.005649",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.005649",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.003390",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.003328",
+      "provider": "AWS",
+      "vm": "20xr5d.24xlarge"
+     },
+     "cost_dump": 74726.22895507813,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 119,
+     "printed_cost_over_dump_cost": 0.9999999999989545,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.003328",
+      "provider": "AWS",
+      "vm": "20xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.002509",
+      "provider": "AWS",
+      "vm": "21xr5d.24xlarge"
+     },
+     "cost_dump": 77866.86895507813,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 125,
+     "printed_cost_over_dump_cost": 1.021046155969971,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.002509",
+      "provider": "AWS",
+      "vm": "21xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001783",
+      "provider": "AWS",
+      "vm": "23xr5d.24xlarge"
+     },
+     "cost_dump": 84148.14895507813,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 137,
+     "printed_cost_over_dump_cost": 1.0060468385251529,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001783",
+      "provider": "AWS",
+      "vm": "23xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001470",
+      "provider": "AWS",
+      "vm": "24xr5d.24xlarge"
+     },
+     "cost_dump": 87288.78895507813,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 143,
+     "printed_cost_over_dump_cost": 1.0288639847004695,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001470",
+      "provider": "AWS",
+      "vm": "24xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001169",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001169",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000910",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000910",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "D"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.311465",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.311465",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.189711",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.189711",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.127230",
+      "provider": "AZURE",
+      "vm": "27xE20 v3"
+     },
+     "cost_dump": 14662.145999999999,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 576,
+     "printed_cost_over_dump_cost": 1.0180875947490906,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.127230",
+      "provider": "AZURE",
+      "vm": "27xE20 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.106920",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.106920",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.078679",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.078679",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.0888554110193267,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.2776468225546886,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.462236022249612,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000644",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "cost_dump": 44890.148955078126,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 124,
+     "printed_cost_over_dump_cost": 0.9999999999982595,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000644",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000514",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000514",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000422",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000422",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000351",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000351",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000312",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000312",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "A"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "2.595597",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSM",
+      "latency_h": "2.595597",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.375424",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "cost_dump": 7015.530000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 595,
+     "printed_cost_over_dump_cost": 1.4056121205382912,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.375424",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.450787",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.450787",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.120020",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.120020",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.100890",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.100890",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.075542",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.075542",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.031188",
+      "provider": "AZURE",
+      "vm": "19xE64 v3"
+     },
+     "cost_dump": 34491.882,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 522,
+     "printed_cost_over_dump_cost": 1.0106886955023215,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.031188",
+      "provider": "AZURE",
+      "vm": "19xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.015863",
+      "provider": "AZURE",
+      "vm": "22xE64 v3"
+     },
+     "cost_dump": 39897.066,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 543,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.015863",
+      "provider": "AZURE",
+      "vm": "22xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.011627",
+      "provider": "AZURE",
+      "vm": "24xE64 v3"
+     },
+     "cost_dump": 43500.522000000004,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 557,
+     "printed_cost_over_dump_cost": 1.0319450639006122,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.011627",
+      "provider": "AZURE",
+      "vm": "24xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.008265",
+      "provider": "AZURE",
+      "vm": "27xE64 v3"
+     },
+     "cost_dump": 48905.706,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 578,
+     "printed_cost_over_dump_cost": 1.0142192601206903,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.008265",
+      "provider": "AZURE",
+      "vm": "27xE64 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.005535",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.005535",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.003288",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.003288",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.002746",
+      "provider": "GCP",
+      "vm": "26xn1-highmem-64"
+     },
+     "cost_dump": 64910.907223632814,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 360,
+     "printed_cost_over_dump_cost": 1.0000000000056568,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.002746",
+      "provider": "GCP",
+      "vm": "26xn1-highmem-64"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001927",
+      "provider": "GCP",
+      "vm": "28xn1-highmem-64"
+     },
+     "cost_dump": 68345.16322363282,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 374,
+     "printed_cost_over_dump_cost": 1.0125521684330476,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001927",
+      "provider": "GCP",
+      "vm": "28xn1-highmem-64"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001464",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-64"
+     },
+     "cost_dump": 71779.41922363281,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 388,
+     "printed_cost_over_dump_cost": 1.041053685906628,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001464",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-64"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001464",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-64"
+     },
+     "cost_dump": 71779.41922363281,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 388,
+     "printed_cost_over_dump_cost": 1.1076387644806047,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001464",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-64"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001285",
+      "provider": "GCP",
+      "vm": "25xn1-highmem-96"
+     },
+     "cost_dump": 84656.9792236328,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 354,
+     "printed_cost_over_dump_cost": 1.0000000000043374,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001285",
+      "provider": "GCP",
+      "vm": "25xn1-highmem-96"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.001026",
+      "provider": "GCP",
+      "vm": "27xn1-highmem-96"
+     },
+     "cost_dump": 89808.29122363281,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 368,
+     "printed_cost_over_dump_cost": 1.0000000000040885,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.001026",
+      "provider": "GCP",
+      "vm": "27xn1-highmem-96"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000892",
+      "provider": "GCP",
+      "vm": "29xn1-highmem-96"
+     },
+     "cost_dump": 94959.60322363282,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 382,
+     "printed_cost_over_dump_cost": 1.0000000000038667,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000892",
+      "provider": "GCP",
+      "vm": "29xn1-highmem-96"
+     },
+     "storage_cost": 20265.579223632812
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000790",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-96"
+     },
+     "cost_dump": 97535.2592236328,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 389,
+     "printed_cost_over_dump_cost": 1.023746179072091,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000790",
+      "provider": "GCP",
+      "vm": "30xn1-highmem-96"
+     },
+     "storage_cost": 20265.579223632812
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "B"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.442855",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.442855",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.206666",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "cost_dump": 7015.530000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 595,
+     "printed_cost_over_dump_cost": 1.4056121205382912,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.206666",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.006670",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.006670",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.003628",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.003628",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.003462",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.003462",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.2623030595336246,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.444675454954967,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.6254753260442976,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.7960595058753321,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.002885",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001328",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001328",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.608856829361856,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.691735424676289,
+     "python": {
+      "design": "LSM",
+      "latency_h": "0.001195",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "C"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "25.146511",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "25.146511",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "17.007384",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "cost_dump": 7015.530000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 595,
+     "printed_cost_over_dump_cost": 1.4056121205382912,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "17.007384",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.676906",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.676906",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.614964",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.614964",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.516946",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.516946",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.2623030595336246,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.444675454954967,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.6254753260442976,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.422673",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.377753",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.377753",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.335780",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.335780",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.608856829361856,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.302202",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.291519",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.291519",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "E"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.311465",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.311465",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.189711",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.189711",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.127230",
+      "provider": "AZURE",
+      "vm": "27xE20 v3"
+     },
+     "cost_dump": 14662.145999999999,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 576,
+     "printed_cost_over_dump_cost": 1.0180875947490906,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.127230",
+      "provider": "AZURE",
+      "vm": "27xE20 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.106920",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.106920",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.078679",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.078679",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.0888554110193267,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.2776468225546886,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.462236022249612,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.010917",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000644",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "cost_dump": 44890.148955078126,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 124,
+     "printed_cost_over_dump_cost": 0.9999999999982595,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000644",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000514",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000514",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000422",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000422",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000360",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000351",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000351",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000312",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000312",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "F"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "123.265099",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "123.265099",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "75.588568",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "75.588568",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "5.402177",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "5.402177",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.545609",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.545609",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.137363",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.137363",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.2623030595336246,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.444675454954967,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.947506",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.784419",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "cost_dump": 44890.148955078126,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 124,
+     "printed_cost_over_dump_cost": 0.9999999999982595,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.784419",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.686366",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.686366",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.610103",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.610103",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.549093",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.518642",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.518642",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.481596",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.481596",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "G"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "36.660932",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "36.660932",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "22.480929",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "22.480929",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "2.901271",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "2.901271",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.005067",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.005067",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.739596",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.739596",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.2623030595336246,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.444675454954967,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.616033",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.510000",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "cost_dump": 44890.148955078126,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 124,
+     "printed_cost_over_dump_cost": 0.9999999999982595,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.510000",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.446250",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.446250",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.396667",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.396667",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.357000",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.337202",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.337202",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.313116",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.313116",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "H"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "LSM",
+      "latency_h": "2.037721",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "LSM",
+      "latency_h": "2.037721",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.150364",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "cost_dump": 9718.122000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 533,
+     "printed_cost_over_dump_cost": 1.0147139539923453,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.150364",
+      "provider": "AZURE",
+      "vm": "21xE16 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.424187",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.424187",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.111316",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.111316",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.085039",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.085039",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.0888554110193267,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.2776468225546886,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "cost_dump": 27284.97,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 598,
+     "printed_cost_over_dump_cost": 1.462236022249612,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.007452",
+      "provider": "AZURE",
+      "vm": "30xE32 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000163",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "cost_dump": 44890.148955078126,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 124,
+     "printed_cost_over_dump_cost": 0.9999999999982595,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000163",
+      "provider": "AWS",
+      "vm": "21xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000143",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000143",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000127",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000127",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000114",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000112",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "cost_dump": 93570.06895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 155,
+     "printed_cost_over_dump_cost": 1.0148502003305029,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000112",
+      "provider": "AWS",
+      "vm": "26xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "LSH",
+      "latency_h": "0.000104",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "LSH",
+      "latency_h": "0.000104",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "I"
+  },
+  {
+   "cells": [
+    {
+     "budget": 5000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "24.677110",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "cost_dump": 4988.586,
+     "cost_printed_by_c": 4988.586,
+     "dump_row": 532,
+     "printed_cost_over_dump_cost": 1.0,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "24.677110",
+      "provider": "AZURE",
+      "vm": "21xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 10000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "16.774134",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "cost_dump": 7015.530000000001,
+     "cost_printed_by_c": 9861.114,
+     "dump_row": 595,
+     "printed_cost_over_dump_cost": 1.4056121205382912,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "16.774134",
+      "provider": "AZURE",
+      "vm": "30xE8 v3"
+     },
+     "storage_cost": 259.05
+    },
+    {
+     "budget": 15000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "1.658042",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "cost_dump": 14927.348955078125,
+     "cost_printed_by_c": 14927.348955,
+     "dump_row": 133,
+     "printed_cost_over_dump_cost": 0.9999999999947663,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "1.658042",
+      "provider": "AWS",
+      "vm": "23xr5d.xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 20000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.607939",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "cost_dump": 19775.828955078123,
+     "cost_printed_by_c": 19775.828955,
+     "dump_row": 176,
+     "printed_cost_over_dump_cost": 0.9999999999960496,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.607939",
+      "provider": "AWS",
+      "vm": "30xr5d.2xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 25000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.502984",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "cost_dump": 24999.428955078125,
+     "cost_printed_by_c": 24999.428955,
+     "dump_row": 147,
+     "printed_cost_over_dump_cost": 0.9999999999968749,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.502984",
+      "provider": "AWS",
+      "vm": "25xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 30000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 29709.387224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.0757789182860082,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 35000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 34860.555224,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.2623030595336246,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 40000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 39897.066,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.444675454954967,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 45000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "cost_dump": 27616.628955078122,
+     "cost_printed_by_c": 44890.148955,
+     "dump_row": 177,
+     "printed_cost_over_dump_cost": 1.6254753260442976,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.419153",
+      "provider": "AWS",
+      "vm": "30xr5d.4xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 50000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.374594",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "cost_dump": 49601.108955078125,
+     "cost_printed_by_c": 49601.108955,
+     "dump_row": 142,
+     "printed_cost_over_dump_cost": 0.999999999998425,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.374594",
+      "provider": "AWS",
+      "vm": "24xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 55000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.332972",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "cost_dump": 54312.068955078124,
+     "cost_printed_by_c": 54608.139224,
+     "dump_row": 160,
+     "printed_cost_over_dump_cost": 1.0054512795151802,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.332972",
+      "provider": "AWS",
+      "vm": "27xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 60000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 59759.523224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.012478083249208,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 65000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 64910.907224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.0997556101941683,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 70000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 69203.043224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.1724752939512777,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 75000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 74726.228955,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.2660520864131428,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 80000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 79505.667224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.347027908115509,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 85000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 84656.979224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.4343042151976244,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 90000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 89808.291224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.5215805222797403,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 95000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "cost_dump": 59023.02895507812,
+     "cost_printed_by_c": 94959.603224,
+     "dump_row": 178,
+     "printed_cost_over_dump_cost": 1.608856829361856,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.299675",
+      "provider": "AWS",
+      "vm": "30xr5d.12xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    },
+    {
+     "budget": 100000.0,
+     "c": {
+      "design": "B-Tree",
+      "latency_h": "0.289077",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "cost_dump": 99851.34895507812,
+     "cost_printed_by_c": 99851.348955,
+     "dump_row": 167,
+     "printed_cost_over_dump_cost": 0.9999999999992175,
+     "python": {
+      "design": "B-Tree",
+      "latency_h": "0.289077",
+      "provider": "AWS",
+      "vm": "28xr5d.24xlarge"
+     },
+     "storage_cost": 11913.428955078125
+    }
+   ],
+   "cells_compared": 20,
+   "configs": 600,
+   "equal_latency_ties_among_feasible": 0,
+   "mismatches": [],
+   "provider_vm_count_unique": true,
+   "workload": "J"
+  }
+ ],
+ "reselect_cells_compared": 200,
+ "reselect_keys_unique": true,
+ "reselect_mismatches": 0,
+ "reselect_ties": 0
+}

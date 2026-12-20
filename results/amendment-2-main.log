@@ -1,0 +1,72 @@
+{
+ "slack_0": {
+  "material": [
+   0.34753555555555554,
+   [
+    0.27453316666666666,
+    0.44164697222222216
+   ],
+   "meets the frozen practical-sensitivity criterion"
+  ],
+  "cap_forced": [
+   0.17337944444444442,
+   [
+    0.13396811111111115,
+    0.22138066666666664
+   ],
+   "meets the frozen practical-sensitivity criterion"
+  ],
+  "feasible_regret": [
+   0.1741561111111111,
+   [
+    0.13892580555555556,
+    0.21805379166666664
+   ],
+   "meets the frozen practical-sensitivity criterion"
+  ],
+  "hard_overrun": [
+   0.24167611111111112,
+   [
+    0.20175387500000003,
+    0.28328056944444446
+   ],
+   "meets the frozen practical-sensitivity criterion"
+  ],
+  "no_feasible_new": [
+   0.0,
+   [
+    0.0,
+    0.0
+   ],
+   "meets the frozen stability criterion"
+  ],
+  "equal_spend_regret": [
+   0.029089444444444446,
+   [
+    0.011909194444444443,
+    0.05136648611111111
+   ],
+   "inconclusive"
+  ]
+ },
+ "identity_main_1": true,
+ "identity_amendment_1": true
+}
+     2773.50 real       499.44 user        11.34 sys
+            91815936  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               26493  page reclaims
+                 450  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 182  voluntary context switches
+              628893  involuntary context switches
+       1397086864882  instructions retired
+        415375845625  cycles elapsed
+            70238688  peak memory footprint

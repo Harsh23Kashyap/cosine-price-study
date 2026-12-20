@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/cosine-comparison-A-20000-aws-us-west-1+azure-eastus.json"
+exit 0
+export check PASS (A, 20000, aws-us-west-1+azure-eastus)
+

@@ -1,0 +1,1302 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "run_id": "rerun-1",
+ "inputs": {
+  "results/extension/rerun-1/summary.json": "8821e928feda810ec04eed44700b333d7b21c8115b6d367744bcc8a14ed5baeb",
+  "results/extension/rerun-1/progress.jsonl": "ce3a23ff786e426531c24f0a5bc78dc9718b927c8ba7a9077a0d5dd67f4b76bb",
+  "results/extension/rerun-1/continua/workload-A/configs.tsv": "550bbeee73cfe93d9ac2ce3f14fe46ba9aacc74b0dc31a091d6a4e428e89cadf",
+  "results/extension/rerun-1/continua/workload-A/stdout.txt": "4e8bb2b6e15a46860e87d969f0a29499bfff340cb0c77176dbda1a7f86b09e63",
+  "results/extension/rerun-1/continua/workload-A/workload.json": "ebc9452356ed12f8e22dd1e2c12006ae0c1a889621a95a8571a64da16adf770b",
+  "results/extension/rerun-1/continua/workload-A/receipt.json.gz": "c28d9c5507bbd2922c9453befb043593da796e1f13cf1b32b9c8283f26430c63",
+  "results/extension/rerun-1/continua/workload-B/configs.tsv": "dc6cc8626b77403185594a1e8c2e90140f7c15656c295b9f4565a06e84e9e9a1",
+  "results/extension/rerun-1/continua/workload-B/stdout.txt": "adfe70661e80feedbd1a6e7d5133c5cfb2fe112ce6fa2dff0b036d5bbc38495c",
+  "results/extension/rerun-1/continua/workload-B/workload.json": "085c5e6289ee7def7d5a850bb0734d061d8b9202a125c862896eaa1f4ca2d2d3",
+  "results/extension/rerun-1/continua/workload-B/receipt.json.gz": "aafcd74968aac5728f23cdedd05ca130ab3981775ad71b25e3c662fbc7807037",
+  "results/extension/rerun-1/continua/workload-C/configs.tsv": "bed721e53397daf470b3be48befa2ed7f7870c4448713d92706c22ea5ca48cd6",
+  "results/extension/rerun-1/continua/workload-C/stdout.txt": "9652810f28498c5249e403624e38d5e888474c14f2c1ca1a854a4071e1bcec6c",
+  "results/extension/rerun-1/continua/workload-C/workload.json": "1c3e0df96aed647900abea0ff8b5be3d4dc4d42e66eafd420eb31334f6ecaedd",
+  "results/extension/rerun-1/continua/workload-C/receipt.json.gz": "55786604e7dd7e29a57b577b95211bc7499c061b86b12f7e089df6ad9c1cd3b9",
+  "results/extension/rerun-1/continua/workload-E/configs.tsv": "3d2217a4ef31e19260cd3dd058e40d5215787794538fa309eb69bfdc4facea10",
+  "results/extension/rerun-1/continua/workload-E/stdout.txt": "0498c8ff36e7d2c22d891017f9522a3bb9ba2d8a8407552d4e4f37705d3f047a",
+  "results/extension/rerun-1/continua/workload-E/workload.json": "560cd5b67568c5fdbf23fc372ad56b5f45fba603c23fead00508648f5f7cf041",
+  "results/extension/rerun-1/continua/workload-E/receipt.json.gz": "63ff2d93e38dbfef28e1b1ef0bf4f1b1757661901a1af65f1ac705cffc7e777d",
+  "results/extension/rerun-1/continua/workload-F/configs.tsv": "2399d9cae1dedafc40992b19a15fe5c72d069dd5756ecae913ce2ea53e27de93",
+  "results/extension/rerun-1/continua/workload-F/stdout.txt": "0d06a4c1095bef4b21617813f91951e862c1ce02f5dc10185493ae88ba9d1aa4",
+  "results/extension/rerun-1/continua/workload-F/workload.json": "3644b35de0b7b30710cd0b9996942d08c95f082b9b1f7db718a12a31e0a72880",
+  "results/extension/rerun-1/continua/workload-F/receipt.json.gz": "34bd66fd5294e7b6f85cf12e759fc1b3905cf466d8f0267195b2257c23344c28",
+  "results/extension/rerun-1/continua/workload-G/configs.tsv": "df08a14edbe555419d903cdeea19f4aaa47a6a04fc4eaf93290cee94ad305b38",
+  "results/extension/rerun-1/continua/workload-G/stdout.txt": "f37f32344d733d4f3a0cd0b1a103cf4f2885f327eb9320a5e421d282c293bb78",
+  "results/extension/rerun-1/continua/workload-G/workload.json": "13f54bd307fa04ca0b83fc1635e0e66b86e58f4f77426eef0c0a5d6e4f1b90cf",
+  "results/extension/rerun-1/continua/workload-G/receipt.json.gz": "24bf941a6fe0581f5b82e746c14486d1ea714cb261894b910fcf83cf1cf04d2b",
+  "results/extension/rerun-1/continua/workload-H/configs.tsv": "d5cbb32a029cc0f24997d55ded0fa6797e7700e3e7945d7e84a2476858e98ac1",
+  "results/extension/rerun-1/continua/workload-H/stdout.txt": "6540e18802d9f02a313512deacaa15f809caeb5e3984106d27f696da6182706d",
+  "results/extension/rerun-1/continua/workload-H/workload.json": "67b07041442900d99dfd45cbb9a28a1936eba790b10a3155c97158c432682551",
+  "results/extension/rerun-1/continua/workload-H/receipt.json.gz": "433c111a06396aa9be4523e120725ba4a6096367be3573a6c7203acee046b228",
+  "results/extension/rerun-1/continua/workload-I/configs.tsv": "7879dececc5fead7fb1268a0ce85c17efd46df511081c9929668f23af1ede687",
+  "results/extension/rerun-1/continua/workload-I/stdout.txt": "1cf512bcc217aca6e91858ee3dceecea2bf3a7f0fc312ca9a10c90b493396c90",
+  "results/extension/rerun-1/continua/workload-I/workload.json": "219a78f0911862d0d4a69c3aa7b40fb4671fe103c87d3796f775b8f058dd11d5",
+  "results/extension/rerun-1/continua/workload-I/receipt.json.gz": "e577ca2bfcdffa1ab97cc5a22d4059f5b48868dcf50a0898ffe17b4ef902b287",
+  "results/extension/rerun-1/continua/workload-J/configs.tsv": "9cf51eaa261205f62febf5ddb0670114e87be8d9d4c31fd990193e1db79bc678",
+  "results/extension/rerun-1/continua/workload-J/stdout.txt": "98e225ff7d911bd28baf983119c582ef4d53dd1bf95f0e1d563799ba4103abb3",
+  "results/extension/rerun-1/continua/workload-J/workload.json": "58a550918827e13233655f36cd7adf6c3fc4fd3b6e1467b47ddd1e58caab8b9b",
+  "results/extension/rerun-1/continua/workload-J/receipt.json.gz": "0a7d7c4f587ff6dd64e4a1c28e2e2bb39da1f57cf4953225725fba3c55565f06",
+  "data/prices-2026.csv": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+  "results/freeze.json": "1b1bba68e6dd292c4c4fbb2d89c671777e7de33040619f0ef1ca7b652a09f995"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": "fa308db00d1a32116830a3e0f0e9d4ac4949f035729dec7848bae22f9b4b20a6 vs sealed fa308db00d1a32116830a3e0f0e9d4ac4949f035729dec7848bae22f9b4b20a6"
+  },
+  {
+   "name": "seal hash data/prices-2026.csv",
+   "ok": true,
+   "detail": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99 vs sealed 6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99"
+  },
+  {
+   "name": "seal hash data/prices-2026.manifest.json",
+   "ok": true,
+   "detail": "26fd2832d09249ce5916cad6c11e546b46bed1b3f67485c7096022bae2ff0ccf vs sealed 26fd2832d09249ce5916cad6c11e546b46bed1b3f67485c7096022bae2ff0ccf"
+  },
+  {
+   "name": "seal hash environment/pyproject.toml",
+   "ok": true,
+   "detail": "4d136c2ad82a1773130bd1c512be63f117fb7c17e83cfd4eb3b4295daecbc8c4 vs sealed 4d136c2ad82a1773130bd1c512be63f117fb7c17e83cfd4eb3b4295daecbc8c4"
+  },
+  {
+   "name": "seal hash environment/uv.lock",
+   "ok": true,
+   "detail": "b73325d5a4c72f802ce4e95e3b962fc3d2b0194cb2ba1a0d5951ea21328f197b vs sealed b73325d5a4c72f802ce4e95e3b962fc3d2b0194cb2ba1a0d5951ea21328f197b"
+  },
+  {
+   "name": "seal hash private/notes/cosine-dump.patch",
+   "ok": true,
+   "detail": "d15e706e8449f17cdd39ce1767cbe15ed8d96feee7c15dfb1cd34d705befc28f vs sealed d15e706e8449f17cdd39ce1767cbe15ed8d96feee7c15dfb1cd34d705befc28f"
+  },
+  {
+   "name": "seal hash private/upstream/cosine_dump/build/a.out",
+   "ok": true,
+   "detail": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32 vs sealed 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32"
+  },
+  {
+   "name": "seal hash scripts/build_env.sh",
+   "ok": true,
+   "detail": "f1418d99687ceae9b844302d6c0b7bf15ad80240d5ae04031f2b35aa648967c3 vs sealed f1418d99687ceae9b844302d6c0b7bf15ad80240d5ae04031f2b35aa648967c3"
+  },
+  {
+   "name": "seal hash scripts/run_extension.py",
+   "ok": true,
+   "detail": "66fef22b070a8c924e7322ef6feb974b66db356e2f75653a4550a2705bc59b8f vs sealed 66fef22b070a8c924e7322ef6feb974b66db356e2f75653a4550a2705bc59b8f"
+  },
+  {
+   "name": "seal hash src/cosine_run.py",
+   "ok": true,
+   "detail": "d25d278d200611987d5692a0900ed6793653e897a66adc793df14f41b9c0ebcd vs sealed d25d278d200611987d5692a0900ed6793653e897a66adc793df14f41b9c0ebcd"
+  },
+  {
+   "name": "seal hash src/prices.py",
+   "ok": true,
+   "detail": "b2279e5289f5aabf38c2849a5813db7baf223c46b634aeccc49fe3d5b9b081b1 vs sealed b2279e5289f5aabf38c2849a5813db7baf223c46b634aeccc49fe3d5b9b081b1"
+  },
+  {
+   "name": "seal hash src/reprice.py",
+   "ok": true,
+   "detail": "5bbaedcaaa9a903dcef61980350549df7c022bab97290cf0967881a9cd642b52 vs sealed 5bbaedcaaa9a903dcef61980350549df7c022bab97290cf0967881a9cd642b52"
+  },
+  {
+   "name": "seal hash tests/test_reprice.py",
+   "ok": true,
+   "detail": "914ec34d58098395fca21ce37abdb77fe6ed3bc9aa95b86372d5c7925ac19f3b vs sealed 914ec34d58098395fca21ce37abdb77fe6ed3bc9aa95b86372d5c7925ac19f3b"
+  },
+  {
+   "name": "cohort membership",
+   "ok": true,
+   "detail": "workload dirs ['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']; protocol cohort ['A', 'B', 'C', 'E', 'F', 'G', 'H', 'I', 'J']"
+  },
+  {
+   "name": "development slice D kept out of the sealed run",
+   "ok": true,
+   "detail": "no workload-D directory"
+  },
+  {
+   "name": "A: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "A: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "A: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [10, 0, 20, 70, 0, 0], skew 0, N 1000000000000"
+  },
+  {
+   "name": "A: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "A: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "A: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "A: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "A: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "B: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "B: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "B: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [70, 25, 0, 5, 0, 0], skew 0, N 1000000000000"
+  },
+  {
+   "name": "B: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "B: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "B: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "B: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "B: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "C: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "C: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "C: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [0, 70, 0, 30, 0, 0], skew 0, N 1000000000000"
+  },
+  {
+   "name": "C: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "C: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "C: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "C: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "C: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "E: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "E: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "E: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [10, 25, 5, 30, 10, 20], skew 0, N 1000000000000"
+  },
+  {
+   "name": "E: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "E: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "E: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "E: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "E: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "F: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "F: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "F: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [10, 0, 70, 20, 0, 0], skew 0, N 1000000000000"
+  },
+  {
+   "name": "F: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "F: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "F: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "F: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "F: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "G: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "G: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "G: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [0, 0, 0, 30, 70, 0], skew 0, N 1000000000000"
+  },
+  {
+   "name": "G: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "G: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "G: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "G: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "G: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "H: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "H: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "H: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [0, 0, 0, 30, 20, 50], skew 0, N 1000000000000"
+  },
+  {
+   "name": "H: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "H: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "H: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "H: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "H: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "I: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "I: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "I: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [25, 25, 25, 25, 0, 0], skew 1, N 1000000000000"
+  },
+  {
+   "name": "I: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "I: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "I: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "I: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "I: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "J: binary hash",
+   "ok": true,
+   "detail": "workload.json 9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32, receipt ['9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32']"
+  },
+  {
+   "name": "J: receipt return code 0 and stdout equals stdout.txt",
+   "ok": true,
+   "detail": "returncode 0"
+  },
+  {
+   "name": "J: workload settings match PROTOCOL.md",
+   "ok": true,
+   "detail": "mix [10, 25, 5, 30, 10, 20], skew 1, N 1000000000000"
+  },
+  {
+   "name": "J: printed VM table (6, 7, 7 types; report Table 2 endpoints)",
+   "ok": true,
+   "detail": "sizes [6, 7, 7]"
+  },
+  {
+   "name": "J: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+   "ok": true,
+   "detail": "rows 600, unique keys 600, count range 1 to 30"
+  },
+  {
+   "name": "J: no exact latency ties (tie-break rule is vacuous)",
+   "ok": true,
+   "detail": "0 tied rows"
+  },
+  {
+   "name": "J: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+   "ok": true,
+   "detail": "max rel err 2.21e-16; progress says 2.2082347161356087e-16"
+  },
+  {
+   "name": "J: 2021 re-selection equals the C code's printed choice at 20 budgets",
+   "ok": true,
+   "detail": "mismatches []"
+  },
+  {
+   "name": "summary budgets are $5,000 to $100,000 in $5,000 steps",
+   "ok": true,
+   "detail": "[5000.0, 10000.0, 15000.0]"
+  },
+  {
+   "name": "summary settings (10,000 draws, seeds 0 to 4, 5% threshold)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "valid 2021 cells recomputed (180 of 180, floor 100)",
+   "ok": true,
+   "detail": "reported 180, ours 180"
+  },
+  {
+   "name": "primary seeds present",
+   "ok": true,
+   "detail": "['0', '1', '2', '3', '4']"
+  },
+  {
+   "name": "primary seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.347536, ci [0.27517400000000003, 0.44070836111111106]"
+  },
+  {
+   "name": "primary seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2734 to 0.4433"
+  },
+  {
+   "name": "primary seed 0: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "changed seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.475634, ci [0.4009244444444444, 0.5549143055555554]"
+  },
+  {
+   "name": "changed seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.4015 to 0.5564"
+  },
+  {
+   "name": "changed seed 0: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "provider_switch seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.034886, ci [0.006021111111111112, 0.073525]"
+  },
+  {
+   "name": "provider_switch seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0060 to 0.0736"
+  },
+  {
+   "name": "provider_switch seed 0: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "class_switch seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.010443, ci [0.0025388888888888887, 0.018377777777777778]"
+  },
+  {
+   "name": "class_switch seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0025 to 0.0184"
+  },
+  {
+   "name": "class_switch seed 0: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "overrun seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.241676, ci [0.2026211111111111, 0.28306194444444444]"
+  },
+  {
+   "name": "overrun seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2024 to 0.2844"
+  },
+  {
+   "name": "overrun seed 0: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "seed 0: material and provider switch are subsets of changed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0: per-workload rates are counts over 20 x 10,000 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary seed 1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.347804, ci [0.2738511111111111, 0.4391358194444444]"
+  },
+  {
+   "name": "primary seed 1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2736 to 0.4439"
+  },
+  {
+   "name": "primary seed 1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "changed seed 1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.475952, ci [0.4017484444444444, 0.5586244027777778]"
+  },
+  {
+   "name": "changed seed 1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.4017 to 0.5566"
+  },
+  {
+   "name": "changed seed 1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "provider_switch seed 1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.035196, ci [0.006017222222222222, 0.07283666666666667]"
+  },
+  {
+   "name": "provider_switch seed 1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0060 to 0.0745"
+  },
+  {
+   "name": "provider_switch seed 1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "class_switch seed 1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.010509, ci [0.0025188888888888887, 0.018467222222222225]"
+  },
+  {
+   "name": "class_switch seed 1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0025 to 0.0185"
+  },
+  {
+   "name": "class_switch seed 1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "overrun seed 1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.241652, ci [0.20192106944444446, 0.28477004166666664]"
+  },
+  {
+   "name": "overrun seed 1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2017 to 0.2853"
+  },
+  {
+   "name": "overrun seed 1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "seed 1: material and provider switch are subsets of changed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: per-workload rates are counts over 20 x 10,000 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary seed 2: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.348037, ci [0.27497554166666666, 0.43965240277777773]"
+  },
+  {
+   "name": "primary seed 2: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2739 to 0.4447"
+  },
+  {
+   "name": "primary seed 2: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "changed seed 2: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.476701, ci [0.40178362500000003, 0.55591]"
+  },
+  {
+   "name": "changed seed 2: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.4019 to 0.5579"
+  },
+  {
+   "name": "changed seed 2: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "provider_switch seed 2: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.035598, ci [0.006111111111111111, 0.07361000000000001]"
+  },
+  {
+   "name": "provider_switch seed 2: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0061 to 0.0752"
+  },
+  {
+   "name": "provider_switch seed 2: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "class_switch seed 2: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.010595, ci [0.0025555555555555557, 0.01866722222222222]"
+  },
+  {
+   "name": "class_switch seed 2: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0026 to 0.0187"
+  },
+  {
+   "name": "class_switch seed 2: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "overrun seed 2: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.241489, ci [0.20193834722222223, 0.2832944444444444]"
+  },
+  {
+   "name": "overrun seed 2: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2016 to 0.2849"
+  },
+  {
+   "name": "overrun seed 2: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "seed 2: material and provider switch are subsets of changed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: per-workload rates are counts over 20 x 10,000 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary seed 3: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.347988, ci [0.27381725, 0.44191044444444444]"
+  },
+  {
+   "name": "primary seed 3: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2738 to 0.4441"
+  },
+  {
+   "name": "primary seed 3: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "changed seed 3: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.476129, ci [0.40202831944444445, 0.5565044444444445]"
+  },
+  {
+   "name": "changed seed 3: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.4015 to 0.5572"
+  },
+  {
+   "name": "changed seed 3: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "provider_switch seed 3: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.035029, ci [0.006018333333333333, 0.07378833333333332]"
+  },
+  {
+   "name": "provider_switch seed 3: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0060 to 0.0739"
+  },
+  {
+   "name": "provider_switch seed 3: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "class_switch seed 3: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.010553, ci [0.0025472222222222224, 0.01856286111111111]"
+  },
+  {
+   "name": "class_switch seed 3: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0025 to 0.0186"
+  },
+  {
+   "name": "class_switch seed 3: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "overrun seed 3: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.241427, ci [0.20163166666666665, 0.2832050694444444]"
+  },
+  {
+   "name": "overrun seed 3: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2014 to 0.2852"
+  },
+  {
+   "name": "overrun seed 3: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "seed 3: material and provider switch are subsets of changed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: per-workload rates are counts over 20 x 10,000 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary seed 4: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.347622, ci [0.27289920833333337, 0.43772252777777776]"
+  },
+  {
+   "name": "primary seed 4: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2737 to 0.4442"
+  },
+  {
+   "name": "primary seed 4: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "changed seed 4: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.475785, ci [0.40108525, 0.5567316805555556]"
+  },
+  {
+   "name": "changed seed 4: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.4012 to 0.5568"
+  },
+  {
+   "name": "changed seed 4: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "provider_switch seed 4: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.034786, ci [0.006020555555555555, 0.07333277777777777]"
+  },
+  {
+   "name": "provider_switch seed 4: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0060 to 0.0734"
+  },
+  {
+   "name": "provider_switch seed 4: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "class_switch seed 4: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.010379, ci [0.0025233333333333336, 0.018487777777777777]"
+  },
+  {
+   "name": "class_switch seed 4: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0025 to 0.0183"
+  },
+  {
+   "name": "class_switch seed 4: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "overrun seed 4: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.241291, ci [0.2012305, 0.28365670833333334]"
+  },
+  {
+   "name": "overrun seed 4: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2014 to 0.2847"
+  },
+  {
+   "name": "overrun seed 4: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "seed 4: material and provider switch are subsets of changed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4: per-workload rates are counts over 20 x 10,000 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed spread recomputed and within 1 percentage point",
+   "ok": true,
+   "detail": "0.0501 pp"
+  },
+  {
+   "name": "verdict follows the protocol rule",
+   "ok": true,
+   "detail": "rule gives 'contradicts the report sentence', summary says 'contradicts the report sentence'"
+  },
+  {
+   "name": "independent stream agrees with the primary rate (Monte Carlo tolerance)",
+   "ok": true,
+   "detail": "independent 0.3477 vs 0.3475, tol 0.0021"
+  },
+  {
+   "name": "overrun size (n, median, max) recomputed",
+   "ok": true,
+   "detail": "ours {'n': 435017, 'median': 0.043002203245055375, 'max': 0.14606009543720921}"
+  },
+  {
+   "name": "re-run latency gain (n, median, p95) recomputed",
+   "ok": true,
+   "detail": "ours {'n': 421124, 'median': 0.08972603691318502, 'p95': 0.4292805410209257}"
+  },
+  {
+   "name": "dose-response independent: spreads present",
+   "ok": true,
+   "detail": "['0.02', '0.05', '0.1', '0.15']"
+  },
+  {
+   "name": "dose independent s=0.02: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.041904, ci [0.017703888888888894, 0.07617770833333333]"
+  },
+  {
+   "name": "dose independent s=0.02: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0178 to 0.0772"
+  },
+  {
+   "name": "dose independent s=0.02: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00133; failing []"
+  },
+  {
+   "name": "dose independent s=0.05: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.095526, ci [0.04178998611111112, 0.17109723611111113]"
+  },
+  {
+   "name": "dose independent s=0.05: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0422 to 0.1735"
+  },
+  {
+   "name": "dose independent s=0.05: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00125; failing []"
+  },
+  {
+   "name": "dose independent s=0.1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.250159, ci [0.18487147222222222, 0.33977894444444445]"
+  },
+  {
+   "name": "dose independent s=0.1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.1853 to 0.3418"
+  },
+  {
+   "name": "dose independent s=0.1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00278; failing []"
+  },
+  {
+   "name": "dose independent s=0.15: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.348129, ci [0.2739428472222223, 0.4422179861111111]"
+  },
+  {
+   "name": "dose independent s=0.15: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2738 to 0.4445"
+  },
+  {
+   "name": "dose independent s=0.15: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00194; failing []"
+  },
+  {
+   "name": "dose-response provider_level: spreads present",
+   "ok": true,
+   "detail": "['0.02', '0.05', '0.1', '0.15']"
+  },
+  {
+   "name": "dose provider_level s=0.02: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.041486, ci [0.01745888888888889, 0.0758761111111111]"
+  },
+  {
+   "name": "dose provider_level s=0.02: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0175 to 0.0767"
+  },
+  {
+   "name": "dose provider_level s=0.02: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00146; failing []"
+  },
+  {
+   "name": "dose provider_level s=0.05: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.095013, ci [0.04105904166666667, 0.17076263888888887]"
+  },
+  {
+   "name": "dose provider_level s=0.05: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.0407 to 0.1738"
+  },
+  {
+   "name": "dose provider_level s=0.05: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00177; failing []"
+  },
+  {
+   "name": "dose provider_level s=0.1: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.247777, ci [0.17943095833333333, 0.33708413888888883]"
+  },
+  {
+   "name": "dose provider_level s=0.1: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.1801 to 0.3419"
+  },
+  {
+   "name": "dose provider_level s=0.1: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00508; failing []"
+  },
+  {
+   "name": "dose provider_level s=0.15: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.343585, ci [0.26596009722222225, 0.4392461111111111]"
+  },
+  {
+   "name": "dose provider_level s=0.15: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.2669 to 0.4416"
+  },
+  {
+   "name": "dose provider_level s=0.15: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0.00293; failing []"
+  },
+  {
+   "name": "regional: 40 scenarios (4 AWS x 10 Azure regions)",
+   "ok": true,
+   "detail": "40"
+  },
+  {
+   "name": "regional: per-scenario means recomputed (rounded to 6 places)",
+   "ok": true,
+   "detail": "max diff 4.4e-07"
+  },
+  {
+   "name": "regional pooled: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.140278, ci [0.11555555555555556, 0.1622222222222222]"
+  },
+  {
+   "name": "regional pooled: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.1156 to 0.1625"
+  },
+  {
+   "name": "regional pooled: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "2026 on-demand basis: 9 workloads, mean equals the workload average, interval brackets it",
+   "ok": true,
+   "detail": "mean 0.816667, ci [0.7388888888888888, 0.8888888888888888]"
+  },
+  {
+   "name": "2026 on-demand basis: cluster bootstrap interval recomputed (abs tol 0.01)",
+   "ok": true,
+   "detail": "ours 0.7333 to 0.8944"
+  },
+  {
+   "name": "2026 on-demand basis: per-workload values recomputed from the dumps",
+   "ok": true,
+   "detail": "max diff 0; failing []"
+  },
+  {
+   "name": "no cell lost its only feasible configuration at new prices",
+   "ok": true,
+   "detail": "0 (budget, draw) pairs"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the primary rates of workloads A and B",
+   "rejected": true,
+   "failed_checks": [
+    "primary seed 0: per-workload values recomputed from the dumps",
+    "seed 0: material and provider switch are subsets of changed"
+   ]
+  },
+  {
+   "name": "reorder: reverse the budget list",
+   "rejected": true,
+   "failed_checks": [
+    "summary budgets are $5,000 to $100,000 in $5,000 steps"
+   ]
+  },
+  {
+   "name": "score change: latency of the $20K choice in B raised 10%",
+   "rejected": true,
+   "failed_checks": [
+    "B: 2021 re-selection equals the C code's printed choice at 20 budgets"
+   ]
+  },
+  {
+   "name": "score change: primary mean raised by 0.002",
+   "rejected": true,
+   "failed_checks": [
+    "primary seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+    "seed spread recomputed and within 1 percentage point"
+   ]
+  },
+  {
+   "name": "score change: workload C rate raised by 0.01 with a consistent mean",
+   "rejected": true,
+   "failed_checks": [
+    "primary seed 0: per-workload values recomputed from the dumps",
+    "seed spread recomputed and within 1 percentage point"
+   ]
+  },
+  {
+   "name": "membership change: drop the $50K chosen row from the C dump",
+   "rejected": true,
+   "failed_checks": [
+    "C: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+    "C: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)",
+    "C: 2021 re-selection equals the C code's printed choice at 20 budgets"
+   ]
+  },
+  {
+   "name": "membership change: drop workload J from the run",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership"
+   ]
+  },
+  {
+   "name": "membership change: add the development slice to the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership",
+    "development slice D kept out of the sealed run",
+    "D: workload settings match PROTOCOL.md",
+    "D: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)"
+   ]
+  },
+  {
+   "name": "membership change: drop J from the summary and re-average",
+   "rejected": true,
+   "failed_checks": [
+    "primary seed 0: 9 workloads, mean equals the workload average, interval brackets it",
+    "primary seed 0: cluster bootstrap interval recomputed (abs tol 0.01)",
+    "primary seed 0: per-workload values recomputed from the dumps",
+    "summary structure readable"
+   ]
+  },
+  {
+   "name": "label flip: design class of the $50K choice in E",
+   "rejected": true,
+   "failed_checks": [
+    "E: 2021 re-selection equals the C code's printed choice at 20 budgets"
+   ]
+  },
+  {
+   "name": "label flip: provider of the first row in A",
+   "rejected": true,
+   "failed_checks": [
+    "A: dump structure (600 rows, 12 fields, one VM type per row, unique provider/type/count)",
+    "A: cost rebuild storage + count x 720 x rate (rel err <= 1e-6)"
+   ]
+  },
+  {
+   "name": "label flip: verdict set to supports",
+   "rejected": true,
+   "failed_checks": [
+    "verdict follows the protocol rule"
+   ]
+  },
+  {
+   "name": "hash: one byte of the sealed price table changed",
+   "rejected": true,
+   "failed_checks": [
+    "seal hash data/prices-2026.csv"
+   ]
+  },
+  {
+   "name": "hash: binary sha256 in one workload.json replaced",
+   "rejected": true,
+   "failed_checks": [
+    "G: binary hash"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.34753555555555554,
+  "primary_endpoint_reported": 0.34753555555555554,
+  "primary_ci95_own_bootstrap": [
+   0.2734101805555555,
+   0.44330390277777776
+  ],
+  "primary_per_workload": {
+   "A": 0.375695,
+   "B": 0.659585,
+   "C": 0.18142,
+   "E": 0.237145,
+   "F": 0.37399,
+   "G": 0.354435,
+   "H": 0.33482,
+   "I": 0.352385,
+   "J": 0.258345
+  },
+  "primary_by_seed": {
+   "0": 0.34753555555555554,
+   "1": 0.34780388888888886,
+   "2": 0.34803666666666666,
+   "3": 0.3479877777777778,
+   "4": 0.34762222222222217
+  },
+  "primary_independent_stream": 0.3476527777777778,
+  "verdict": "contradicts the report sentence",
+  "valid_2021_cells_total": 180,
+  "overrun_size_when_over": {
+   "n": 435017,
+   "median": 0.043002203245055375,
+   "max": 0.14606009543720921
+  },
+  "rerun_gain_when_changed_and_feasible": {
+   "n": 421124,
+   "median": 0.08972603691318502,
+   "p95": 0.4292805410209257
+  },
+  "regional_pooled": 0.1402777777777778,
+  "ondemand_2026_basis": 0.8166666666666668,
+  "dose_independent_stream": {
+   "independent": {
+    "0.02": 0.04153888888888889,
+    "0.05": 0.09554166666666666,
+    "0.1": 0.25081166666666665,
+    "0.15": 0.34821499999999994
+   },
+   "provider_level": {
+    "0.02": 0.04140833333333334,
+    "0.05": 0.09539111111111111,
+    "0.1": 0.24836833333333333,
+    "0.15": 0.3446605555555555
+   }
+  }
+ },
+ "notes": [
+  "Primary and secondary rates use the protocol's seed rule read as PCG64([seed, ord(letter)]) with one uniform draw per VM type in printed order (AWS, GCP, Azure); they are compared exactly.",
+  "The protocol fixes no seed for the dose-response draws or the bootstrap, so those are compared with independent streams within 4 Monte Carlo standard errors and 0.01 respectively.",
+  "Selection, material, overrun, switch and gain rules were written from PROTOCOL.md Methods 2 to 4 and Secondary measures; no project module is imported."
+ ]
+}

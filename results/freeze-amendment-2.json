@@ -1,0 +1,20 @@
+{
+ "label": "amendment-2",
+ "sealed_at": "2026-12-15T08:58:11+0530",
+ "files": {
+  "AMENDMENT-2.md": "cd35a4d11f740f013502daf3e2d82b3c5c3b50f5055851cbe9f74e0af7705464",
+  "data/prices-2026.csv": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+  "data/prices-2026.manifest.json": "26fd2832d09249ce5916cad6c11e546b46bed1b3f67485c7096022bae2ff0ccf",
+  "environment/pyproject.toml": "4d136c2ad82a1773130bd1c512be63f117fb7c17e83cfd4eb3b4295daecbc8c4",
+  "environment/uv.lock": "b73325d5a4c72f802ce4e95e3b962fc3d2b0194cb2ba1a0d5951ea21328f197b",
+  "private/notes/cosine-dump.patch": "d15e706e8449f17cdd39ce1767cbe15ed8d96feee7c15dfb1cd34d705befc28f",
+  "private/upstream/cosine_dump/build/a.out": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32",
+  "results/build-equivalence/summary.json": "f483ae73bdef03ca5c037321967c1e99db7dc380917527a89a554a69518c92e9",
+  "results/extension/amend-1-main/summary.json": "42ee76477635c061dd0d688a023c59201953d5220d795fc0393386fc6034e984",
+  "results/extension/main-1/summary.json": "d47074b25ab7f79c8090eb467aab1cfecdf335ebb5127ca5432ae408ef2e6bea",
+  "scripts/run_amendment_2.py": "b04c7edc967bc9df1a4d27eb71cd7aeefdd0ca37a4c9fb74220295045e030e39",
+  "src/cosine_run.py": "d25d278d200611987d5692a0900ed6793653e897a66adc793df14f41b9c0ebcd",
+  "src/prices.py": "b2279e5289f5aabf38c2849a5813db7baf223c46b634aeccc49fe3d5b9b081b1",
+  "src/reprice.py": "5bbaedcaaa9a903dcef61980350549df7c022bab97290cf0967881a9cd642b52"
+ }
+}

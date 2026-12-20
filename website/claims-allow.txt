@@ -1,0 +1,8 @@
+# Structural numbers shown on the site that are not study results
+# hours per month the released cost model multiplies by
+720
+# publication year of the paper
+2022
+# the paper DOI, an identifier
+10.14778
+3485450.3485461

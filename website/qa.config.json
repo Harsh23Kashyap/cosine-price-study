@@ -1,0 +1,213 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "cosine-price-study:prefs"
+ ],
+ "steps": [
+  {
+   "name": "choose workload B",
+   "actions": [
+    {
+     "click": "label.seg__opt:has(input[value=B])"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#mix",
+      "Workload B: 70% lookups"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "choose budget 45K",
+   "actions": [
+    {
+     "select": [
+      "#budget",
+      "45000"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "\\$45K"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "choose region pair us-west-1 and West US",
+   "actions": [
+    {
+     "select": [
+      "#aws-region",
+      "aws-us-west-1"
+     ]
+    },
+    {
+     "select": [
+      "#azure-region",
+      "azure-westus"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#pick-2026",
+      "AWS us-west-1, Azure West US"
+     ]
+    },
+    {
+     "text": [
+      "#ribbon-count",
+      "the same rate the sealed run recorded"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "select a ribbon cell",
+   "actions": [
+    {
+     "click": "#rb-2021 li:nth-child(4) button"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "\\$20K"
+     ]
+    },
+    {
+     "count": [
+      "#rb-2021 button[aria-pressed=true]",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "arrow key moves along the ribbon",
+   "actions": [
+    {
+     "focus": "#rb-2021 li:nth-child(4) button"
+    },
+    {
+     "press": "ArrowRight"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "\\$25K"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "methods details start collapsed",
+   "actions": [],
+   "expect": [
+    {
+     "count": [
+      "#methods details[open]",
+      0
+     ]
+    },
+    {
+     "hidden": "#methods details:nth-child(1) p"
+    }
+   ]
+  },
+  {
+   "name": "open the four methods disclosures",
+   "actions": [
+    {
+     "click": "#methods details:nth-child(1) summary"
+    },
+    {
+     "click": "#methods details:nth-child(2) summary"
+    },
+    {
+     "click": "#methods details:nth-child(3) summary"
+    },
+    {
+     "click": "#methods details:nth-child(4) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#methods details[open] p"
+    },
+    {
+     "count": [
+      "#methods details[open]",
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "close the methods disclosures",
+   "actions": [
+    {
+     "click": "#methods details:nth-child(1) summary"
+    },
+    {
+     "click": "#methods details:nth-child(2) summary"
+    },
+    {
+     "click": "#methods details:nth-child(3) summary"
+    },
+    {
+     "click": "#methods details:nth-child(4) summary"
+    }
+   ],
+   "expect": [
+    {
+     "count": [
+      "#methods details[open]",
+      0
+     ]
+    },
+    {
+     "hidden": "#methods details:nth-child(1) p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "minTabStops": 8
+}

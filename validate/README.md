@@ -1,0 +1,12 @@
+# validate
+
+Written from PROTOCOL.md and the raw run outputs, with no imports from src/ or scripts/.
+
+- `validate_extension.py <run-id> <out.json>`: recomputes every reported rate from the 9 configs.tsv dumps, checks seal hashes, receipts, workload settings and dump structure, and runs 14 planted corruptions that must each be rejected.
+- `compare_rerun.py <sealed-run-id> <rerun-id> <out.json> <commands-json>`: compares a rerun with the sealed run byte for byte, excluding only wall-clock fields and the run id.
+- `validate_amendment_1.py <run-id> <out.json>`: the second implementation for AMENDMENT-1. It reuses this folder's parsing and selection code, recomputes the slice D and 10% and 15% threshold results from the 10 dumps, checks both seals and the identity with main-1, and runs 15 planted corruptions.
+- `compare_amendment_rerun.py <first-run-id> <rerun-id> <out.json> <commands-json>`: the same byte-for-byte rerun comparison for the amendment runs.
+- `check_amendment_claims.py`: re-reads every computed display value of claims C24 to C32 from its JSON pointer.
+- `validate_amendment_2.py <run-id> <out.json>`: the second implementation for AMENDMENT-2. It reuses the dump and rate parser and price model of `validate_extension.py`, selects with its own running-minimum method, recomputes the slack sweep (5 slacks, 5 streams), the cap-forced and feasible-regret split, hard overrun, no-feasible cells, equal-spend regret, the latency cost of slack, the global multiplier control, leave-one-out and without-G-and-H rates, slice D and the N check from the raw dumps, checks the three seals, the input dump hashes and the identities with main-1 and amend-1-main, and runs 20 planted corruptions. Workload-resampling intervals are compared within 1 percentage point of a second resampling stream, because the producer's generator index per measure family is not stated.
+- `compare_amendment_2_rerun.py <first-run-id> <rerun-id> <out.json> <commands-json> [<environment>]`: compares every file of an AMENDMENT-2 rerun with the first run by the amendment's rerun tolerance (values identical, N-check dumps byte-identical; only seconds, run id, resume flag, binary path, receipt working directory and the build-time line excluded).
+- `check_amendment_2_claims.py`: re-reads every computed display value of claims C33 to C52 from its JSON pointer and checks that every display value of C33 to C53 appears in its claim text.

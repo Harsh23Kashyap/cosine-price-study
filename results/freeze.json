@@ -1,0 +1,19 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T14:02:51+0530",
+ "files": {
+  "PROTOCOL.md": "fa308db00d1a32116830a3e0f0e9d4ac4949f035729dec7848bae22f9b4b20a6",
+  "data/prices-2026.csv": "6ab2ac8cd9bedab9e4bcabbfdc829af6c043425dc7698a9de8b23718b1ecfd99",
+  "data/prices-2026.manifest.json": "26fd2832d09249ce5916cad6c11e546b46bed1b3f67485c7096022bae2ff0ccf",
+  "environment/pyproject.toml": "4d136c2ad82a1773130bd1c512be63f117fb7c17e83cfd4eb3b4295daecbc8c4",
+  "environment/uv.lock": "b73325d5a4c72f802ce4e95e3b962fc3d2b0194cb2ba1a0d5951ea21328f197b",
+  "private/notes/cosine-dump.patch": "d15e706e8449f17cdd39ce1767cbe15ed8d96feee7c15dfb1cd34d705befc28f",
+  "private/upstream/cosine_dump/build/a.out": "9adc98a1d79529b6b4515c0a94c9674e9ccdcad981fee39f6f09fd67c4d3bf32",
+  "scripts/build_env.sh": "f1418d99687ceae9b844302d6c0b7bf15ad80240d5ae04031f2b35aa648967c3",
+  "scripts/run_extension.py": "66fef22b070a8c924e7322ef6feb974b66db356e2f75653a4550a2705bc59b8f",
+  "src/cosine_run.py": "d25d278d200611987d5692a0900ed6793653e897a66adc793df14f41b9c0ebcd",
+  "src/prices.py": "b2279e5289f5aabf38c2849a5813db7baf223c46b634aeccc49fe3d5b9b081b1",
+  "src/reprice.py": "5bbaedcaaa9a903dcef61980350549df7c022bab97290cf0967881a9cd642b52",
+  "tests/test_reprice.py": "914ec34d58098395fca21ce37abdb77fe6ed3bc9aa95b86372d5c7925ac19f3b"
+ }
+}
