@@ -10,6 +10,9 @@ Public copies of execution records may contain relative path substitutions. Thei
 
 The presentation pass corrected budget playback and disclosure behavior. It also changed the price-comparison wording to “about 0.5%”: the saved maximum is 0.5494505%, so 0.5% is a rounded description, not an exact upper bound. No new scientific run was made during this pass.
 
+
+The prepared sites use an absolute root base by default, with a configurable absolute prefix. Not-found assets and home links were checked from a nested missing address. Source downloads are linked from the site; the download output is generated after the release copy to avoid recursive self-archives.
+
 ## Original and release-copy hashes
 
 | File | Original SHA-256 | Release SHA-256 |
