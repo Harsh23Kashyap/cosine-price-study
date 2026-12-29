@@ -10,3 +10,5 @@ A static site for the reproduction and price study of the Cosine cost models. Vi
 - No sitemap, by the hosting rule for this study. `verify.mjs` from the /ui skill requires `/sitemap.xml`, so on this build it reports exactly one failure, "/sitemap.xml returns HTTP 404"; every other verify check passes. That failure is the rule being followed, not a defect.
 
 The default base is the domain root, so not-found assets also load at nested missing addresses. Set SITE_BASE to an absolute path prefix for a subpath deployment.
+
+Public release builds use `../RELEASE_COPY_PROVENANCE.json` to verify the exact path-redacted workload records. The file also lists withheld original execution receipts by hash. The build reports those receipts as unverified executions; it does not treat them as a matching original protocol seal. Unlisted missing inputs and changed release bytes still stop the build. Run `python3 website/tools/test_release_inputs.py` from the repository root to check this boundary without running the study.

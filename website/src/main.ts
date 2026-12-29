@@ -72,7 +72,7 @@ function renderCards(): void {
     extra.push(["Modelled latency", step.same ? "Same configuration" : `${d <= 0 ? "" : "+"}${pct(d)} against the 2021 pick`]);
   }
   if (step.baseAtNew !== null) extra.push(["The 2021 pick at these rates", `${money.format(step.baseAtNew)}${step.baseAtNew > state.budget ? `, ${pct(step.baseAtNew / state.budget - 1)} over budget` : ", still fits"}`]);
-  pickBody(document.querySelector("#pick-2026")!, "Pick at 2026 regional rates", `Code rates x 2026 regional ratios: AWS ${aws}, Azure ${azure}`, step.next, extra);
+  pickBody(document.querySelector("#pick-2026")!, "Pick using saved 2026 regional ratios", `Code rates x 2026 regional ratios: AWS ${aws}, Azure ${azure}`, step.next, extra);
   renderPreview();
   const verdict = document.querySelector<HTMLElement>("#verdict")!;
   verdict.dataset.state = step.material ? "changed" : step.same ? "same" : "minor";
@@ -237,7 +237,7 @@ function render(d: StudyData): void {
     });
     document.querySelector("#export")!.addEventListener("click", exportCase);
   }
-  const hidePlay = () => { document.querySelector<HTMLElement>("#play")!.hidden = reducedMotion.matches; document.querySelector<HTMLElement>("#playstate")!.hidden = reducedMotion.matches; };
+  const hidePlay = () => { if (reducedMotion.matches) player?.pause(); document.querySelector<HTMLElement>("#play")!.hidden = reducedMotion.matches; document.querySelector<HTMLElement>("#playstate")!.hidden = reducedMotion.matches; };
   hidePlay();
   reducedMotion.addEventListener?.("change", hidePlay);
 }

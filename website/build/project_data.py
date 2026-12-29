@@ -28,6 +28,28 @@ def sha256(path):
     return hashlib.sha256(open(path, "rb").read()).hexdigest()
 
 
+def check_input_hash(rel, expected, validation):
+    path = os.path.join(PKG, rel)
+    actual = sha256(path) if os.path.isfile(path) else None
+    if actual == expected:
+        return
+    provenance = os.path.join(PKG, "RELEASE_COPY_PROVENANCE.json")
+    if os.path.isfile(provenance):
+        with open(provenance) as stream:
+            record = json.load(stream)
+        assert record.get("schema") == 1 and record.get("scope") == "publication-path-redaction", "unexpected release provenance"
+        entry = record.get("files", {}).get(rel, {})
+        if actual is not None and entry.get("original_sha256") == expected and entry.get("release_sha256") == actual:
+            print(f"Verified path-redacted release copy: {rel}; original execution seal not revalidated")
+            return
+        withheld = record.get("withheld_inputs", {}).get(rel, {})
+        if actual is None and rel.startswith("results/extension/") and rel.endswith("/receipt.json.gz"):
+            if withheld.get("original_sha256") == expected and withheld.get("reason") == "execution-receipt-workstation-paths":
+                print(f"Withheld original execution receipt: {rel}; original execution not revalidated")
+                return
+    raise AssertionError(f"{rel} changed or is missing after {validation}")
+
+
 def read_dump(path):
     """configs.tsv: provider, one-hot VM counts, memory, storage cost, cost, latency, ..., design."""
     offsets = [0, 6, 13]
@@ -96,7 +118,7 @@ def main():
         # older records list every input; the AMENDMENT-2 records pin the run's summary instead
         pinned = rec.get("inputs") or {os.path.join(rec["run"], "summary.json"): rec["summary_sha256"]}
         for rel, digest in pinned.items():
-            assert sha256(os.path.join(PKG, rel)) == digest, f"{rel} changed after {name}"
+            check_input_hash(rel, digest, name)
     summary = json.load(open(os.path.join(RUN, "summary.json")))
     assert summary["budgets"] == BUDGETS
 

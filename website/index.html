@@ -63,7 +63,7 @@
             <li><span class="hf__sw hf__sw--cap" aria-hidden="true"></span>17.3% cap-forced: the 2021 pick no longer fits</li>
             <li><span class="hf__sw hf__sw--reg" aria-hidden="true"></span>17.4% feasible regret: a faster pick now fits</li>
           </ul>
-          <p class="hf__control"><b>Control.</b> At the same new spend as the 2021 pick, one more than 5% faster exists in 2.9% of pairs (1.2% to 5.1%), which is inconclusive.</p>
+          <p class="hf__control"><b>Control.</b> At the same new spend as the 2021 pick, a configuration more than 5% faster is available in 2.9% of pairs (1.2% to 5.1%), which is inconclusive.</p>
         </div>
         <div class="btn-row"><a class="btn btn--primary" href="#explorer">Compare a configuration<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#study">Read the price study</a></div>
         <p class="hero__proof">Saved example: at $20K the rebuilt search picks 30 x <span class="vm">r5d.2xlarge</span> on AWS with <span class="vm">T, K, Z = 64, 1, 1</span>, the paper's own label.</p>
@@ -98,7 +98,7 @@
   <section class="section" id="paper" style="--hm: 2" aria-labelledby="paper-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="paper-h">What the Cosine paper does. <span class="muted">It searches designs, VMs and clouds at once.</span></h2>
+        <h2 id="paper-h">The search in the Cosine paper. <span class="muted">It searches designs, VMs and clouds at once.</span></h2>
       </div>
       <div class="grid grid--top">
         <div class="span-5 paper-text">
@@ -148,7 +148,7 @@
   <section class="section ground-surface" id="study" style="--hm: 2" aria-labelledby="study-h">
     <div class="wrap">
         <div class="section-head">
-          <h2 id="study-h">Our extension: re-pricing the released models</h2>
+          <h2 id="study-h">Re-pricing the released models</h2>
           <p>We drew price multipliers of up to 15% per VM type and re-ran the search on 9 reconstructed Figure 5 workload mixes x 20 budgets x 10,000 draws, then split every changed pick by why it changed.</p>
         </div>
         <div class="grid result-row">
@@ -176,7 +176,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="slack-h">Slack margin under the budget</h2>
-        <p>A second sealed amendment re-ran both picks at a cost of at most (1 - m) times the budget. The overruns go and feasible regret stays; at 13.04% no draw can push the 2021 pick over budget.</p>
+        <p>A second sealed amendment re-ran both picks at a cost of at most (1 - m) times the budget. The overrun rate falls as the margin grows; feasible regret remains. At 13.04% no draw can push the 2021 pick over budget.</p>
       </div>
       <div class="grid study-charts">
         <figure class="span-6 chart-card" aria-labelledby="slack-chart-h">
@@ -315,7 +315,7 @@
         </div>
         <p id="status" class="t-small" role="status" aria-live="polite" aria-busy="true">Loading the saved configurations</p>
         <div id="error" class="load-error" hidden>
-          <p><b>The saved configurations could not be loaded.</b> The file data.json did not arrive or was not readable, so the explorer has nothing to search. Check the connection and try again.</p>
+          <p><b>The saved configurations could not be loaded.</b> The explorer could not load data.json. Check your connection and retry.</p>
           <button id="retry" class="btn btn--secondary" type="button">Retry loading</button>
         </div>
         <div id="app" class="bench ui ui-bench grid grid--top" hidden>
@@ -366,7 +366,7 @@
             <p class="t-small muted" id="playstate" aria-live="polite">Playback stopped</p>
           </div>
           <div class="span-6 start-7 preview">
-            <p class="preview__head">What the file will hold</p>
+            <p class="preview__head">Comparison preview</p>
             <dl class="pair-list" id="export-preview"><dt>Case</dt><dd>Waiting for the saved configurations</dd></dl>
           </div>
         </div>
@@ -382,8 +382,8 @@
       </div>
       <div class="grid grid--top disclosures">
         <details class="span-6"><summary><svg class="lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>How the reproduction ran</summary><p>We built the released <code>cosine_models</code> code and dumped every configuration it evaluates, 600 per workload. Every dumped cost rebuilds from count x 720 hours x hourly rate plus storage with a worst relative error of 2.2e-16. A private copy fixes a buffer the code fills past its end; a pristine build gave byte-identical dumps on all 10 workloads.</p></details>
-        <details class="span-6"><summary><svg class="lucide lucide-dice-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><path d="M16 8h.01"/><path d="M8 8h.01"/><path d="M8 16h.01"/><path d="M16 16h.01"/><path d="M12 12h.01"/></svg>How the price study ran</summary><p>The protocol and each of its two amendments were locally hash-sealed before their runs. Each VM price is multiplied by a draw in 1 - s to 1 + s, the search is re-run at every budget, and the pick is compared with the 2021 pick. Intervals are workload-resampling intervals over the 9 mixes with 10,000 resamples. Five draw streams give 34.75% to 34.80%. On the Figure 5(D) slice alone the rate is 60.9%, descriptive.</p></details>
-        <details class="span-6"><summary><svg class="lucide lucide-monitor-play" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg>What the explorer computes</summary><p>Your browser repeats the search on the dumped configurations at the code's rates and at the region pair's 2026 price ratios. The build script runs the same rule and stops if any region pair disagrees with the sealed run.</p></details>
+        <details class="span-6"><summary><svg class="lucide lucide-dice-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><path d="M16 8h.01"/><path d="M8 8h.01"/><path d="M8 16h.01"/><path d="M16 16h.01"/><path d="M12 12h.01"/></svg>Price draws and intervals</summary><p>The protocol and each of its two amendments were locally hash-sealed before their runs. Each VM price is multiplied by a draw in 1 - s to 1 + s, the search is re-run at every budget, and the pick is compared with the 2021 pick. Intervals are workload-resampling intervals over the 9 mixes with 10,000 resamples. Five draw streams give 34.75% to 34.80%. On the Figure 5(D) slice alone the rate is 60.9%, descriptive.</p></details>
+        <details class="span-6"><summary><svg class="lucide lucide-monitor-play" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg>Search and price basis</summary><p>Your browser repeats the search on the dumped configurations at the code's rates and at the region pair's 2026 price ratios. The build script runs the same rule and stops if any region pair disagrees with the sealed run.</p></details>
         <details class="span-6"><summary><svg class="lucide lucide-badge-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m16 9-5.5 5.5L8 12"/></svg>Validation and rerun</summary><p>A second implementation recomputed every rate from the raw dumps: 216 of 216 checks and 14 of 14 planted corruptions rejected for the sealed run, 212 of 212 and 15 of 15 for the first amendment, 1,115 of 1,115 and 20 of 20 for the second. Clean reruns in fresh venvs matched with 0 differences over 56, 62 and 157 files, and a rerun from a fresh copy of the package matched over 56.</p></details>
       </div>
     </div>
@@ -392,12 +392,12 @@
   <section class="section" id="limits" style="--hm: 2" aria-labelledby="limits-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="limits-h">Limits and sources of the Cosine study</h2>
+        <h2 id="limits-h">Limitations and evidence</h2>
         <p>What the study does not cover, where each number lives and what the page builds on.</p>
       </div>
       <div class="grid grid--top disclosures">
         <details class="span-6"><summary><svg class="lucide lucide-triangle-exclamation-point" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>Limits of the price study</summary><p>Neither model was checked against cloud runs. At plain sensitivity thresholds of 10% and 15% the rate is 22.1% (15.1% to 32.2%) and an inconclusive 10.8% (4.5% to 19.4%). Leaving one workload out gives 30.9% to 36.8%, and other data sizes 32.5% and 30.9%. Storage prices stay fixed, and 9 workload clusters make every interval coarse.</p></details>
-        <details class="span-6"><summary><svg class="lucide lucide-circle-off" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 2 20 20"/><path d="M8.35 2.69A10 10 0 0 1 21.3 15.65"/><path d="M19.08 19.08A10 10 0 1 1 4.92 4.92"/></svg>What did not run</summary><p>The paper's 15% budget figure (it needs paid Azure runs), GCP prices on any basis, a like-for-like Azure comparison (no Ev3 reservation is listed) and any measurement on a deployed cloud system.</p></details>
+        <details class="span-6"><summary><svg class="lucide lucide-circle-off" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 2 20 20"/><path d="M8.35 2.69A10 10 0 0 1 21.3 15.65"/><path d="M19.08 19.08A10 10 0 1 1 4.92 4.92"/></svg>Untested settings</summary><p>The paper's 15% budget figure (it needs paid Azure runs), GCP prices on any basis, a like-for-like Azure comparison (no Ev3 reservation is listed) and any measurement on a deployed cloud system.</p></details>
         <details class="span-6"><summary><svg class="lucide lucide-folder-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>Evidence files</summary><p>The summaries of the sealed run and both amendment runs, their configuration dumps with receipts, the validation records and the rerun comparisons sit in the study's repository under <code>results/</code>; <code>CLAIMS.md</code> maps every number on this page to one of them.</p></details>
         <details class="span-6"><summary><svg class="lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg>Sources and licences</summary><p>Paper: Chatterjee, Jagadeesan, Qin, Idreos, "Cosine: A Cloud-Cost Optimized Self-Designing Key-Value Storage Engine", PVLDB 15(1), 2022, <a class="link link--plain" href="https://doi.org/10.14778/3485450.3485461">doi.org/10.14778/3485450.3485461</a>. Code: <a class="link link--plain" href="https://github.com/cloud-demo-2021/CosineCodeBase">github.com/cloud-demo-2021/CosineCodeBase</a>, which carries no licence, so none of it is copied here. Prices: the public AWS and Azure price files, fetched 2026-12-09, and the AWS bulk price list and Azure Retail Prices API, fetched 2026-12-15. Fonts: SUSE and JetBrains Mono (OFL). Page kit: tasteskill (MIT).</p></details>
       </div>

@@ -118,3 +118,11 @@ The prepared sites use an absolute root base by default, with a configurable abs
 | results/extension-run.json | c0a7f7ae6f6a8ab35924ad1f155ab967c553ad5f8fefcc395785ff84cfaef45b | 885134e64795068a68c0c979af8c2c04f7f2df822cb30265335f357492b62c3e |
 | results/rerun.json | 866dce7bcd17106da5a58644f9163528df085f497e15b4fd189c19b65a9fad5f | 702c612975d95bbedc3d5fff923595e2b6efa05939c82bf5158174df52065803 |
 | scripts/build_env.sh | f1418d99687ceae9b844302d6c0b7bf15ad80240d5ae04031f2b35aa648967c3 | 818e632967c684f666fb34d5289ec46b9927ddce5909117a132f5808fd9e4dcf |
+
+## Website copy, playback and release-build revision
+
+Simplified comparison wording, headings and loading help, and labelled the saved regional ratios explicitly. Enabling reduced motion now pauses an active budget playback before hiding its controls. Numerical claims, saved configurations and study results are unchanged.
+
+The public website builder now reads RELEASE_COPY_PROVENANCE.json. It accepts only the exact original-to-release hash mappings listed there, and explicitly identifies the 38 withheld execution receipts. The 38 mapped workload records differ only in their command's executable path; their workload parameters and binary hashes match the originals. Missing or changed inputs outside these exact mappings still fail. A successful public projection verifies the distributed results and selection rule; it does not revalidate the withheld original executions or the original protocol seal. The original strict projector was separately run against the unchanged local archive. Its scientific fields agree with the public data; the public data retains the earlier C48 qualification from "at most 0.5%" to "up to about 0.5%" and its corresponding data hash.
+
+No model call, cloud benchmark run, new price acquisition, statistical resampling or research experiment was run for this revision.
