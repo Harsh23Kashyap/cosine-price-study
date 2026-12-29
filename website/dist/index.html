@@ -315,7 +315,7 @@
       <div>
         <div class="section-head">
           <h2 id="explorer-h">Cosine configuration explorer</h2>
-          <p>Your browser re-runs the released search on the 600 dumped configurations of one workload, at the code's 2021 rates and at 2026 regional price ratios against <span class="nw">us-east-1</span> and East US.</p>
+          <p>Your browser selects from 600 saved configurations per workload, using the code's 2021 rates and December 2026 regional price ratios relative to <span class="nw">us-east-1</span> and East US. Migration costs and transition time are outside this comparison.</p>
         </div>
         <p id="status" class="t-small" role="status" aria-live="polite" aria-busy="true">Loading the saved configurations</p>
         <div id="error" class="load-error" hidden>
@@ -362,7 +362,7 @@
         <div class="grid grid--top bench__out">
           <div class="span-6 bench__act">
             <h3>Comparison file and its checker</h3>
-            <p>The file holds the case, both picks, the price ratios used and the data hash. The bundled <code>tools/check_export.py</code> re-runs the search and accepts the file only if every field agrees.</p>
+            <p>The file records your case, both picks, the price ratios and the data hash. Run <code>website/tools/check_export.py</code> from the repository root to check its choices, costs and counts against the bundled configurations.</p>
             <div class="bench__actions">
               <button class="btn btn--secondary" type="button" id="export" disabled>Export this comparison</button>
               <button class="btn btn--secondary" type="button" id="play" aria-pressed="false" disabled>Step through budgets</button>

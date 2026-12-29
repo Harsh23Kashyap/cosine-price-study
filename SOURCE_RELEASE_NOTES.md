@@ -130,3 +130,7 @@ No model call, cloud benchmark run, new price acquisition, statistical resamplin
 ## Setup-guide correction
 
 The setup guides now distinguish the public website and saved-export checks from the historical experiment runners. The old build_env.sh is retained unchanged: its relative paths after directory changes are unsuitable as a portable installer. The original upstream source, binary and instrumentation patch remain withheld, and the public copy does not match the historical execution seals. The guides use an external private/.venv and identify the vendored helper as an import dependency rather than the complete original toolkit. The website build example supplies the actual hosted URL; noindex remains intentional. No scientific source, saved result, historical failure or protocol seal changed.
+
+## Explorer scope clarification
+
+The explorer now states that it selects from saved configurations at saved regional price ratios and excludes migration costs and transition time. The technical report treats dynamic switching costs as a separate problem (Section 10). The export help now gives the checker path from the repository root and describes its checks of choices, costs and counts. This is a presentation clarification; the selection rule, saved data, numerical results and export schema are unchanged.
