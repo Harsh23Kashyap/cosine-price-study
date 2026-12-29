@@ -1,5 +1,9 @@
 # Cosine price study
 
+[Open the website](https://harsh-cosine-price-study.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/cosine-price-study)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 This project reproduces and extends the released cost models from "Cosine: A Cloud-Cost Optimized Self-Designing Key-Value Storage Engine" (Chatterjee, Jagadeesan, Qin, Idreos, PVLDB 15(1), 2022, DOI 10.14778/3485450.3485461).
 
 ## Question
