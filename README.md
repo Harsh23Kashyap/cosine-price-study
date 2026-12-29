@@ -25,18 +25,42 @@ Every number is a model output of the released code, not a measured cloud deploy
 - Found in the released code: the cost printed beside a chosen configuration is the cost of its list slot, not of the configuration (higher at 134 of 200 cells, up to 1.796 times). Selection is unaffected.
 - Website (website/): an explorer where a visitor picks a workload, a budget and an AWS and Azure region pair, repeats the search in the browser at 2021 and 2026 price ratios, and exports a comparison file that website/tools/check_export.py re-checks.
 
-## Install and run
+## Build the website and check saved results
 
-Requirements: macOS or Linux, a C compiler, make, uv (uv fetches CPython 3.13 from environment/uv.lock) and Node.js (built here with Node 24.18.0).
+The public release includes the saved configurations, analysis outputs and browser explorer. Building the website does not run Cosine, draw new price samples or measure a cloud deployment.
 
-1. Released code: the Cosine repository (github.com/cloud-demo-2021/CosineCodeBase, commit f8e48b90a62f42e75f108e4a6297fa0533e73d10) has no license, so it is not included. environment/README.md explains how to fetch it and make the instrumented copy.
-2. Environment (kept outside environment/): `UV_PROJECT_ENVIRONMENT="$PWD/private/.venv" uv sync --frozen --project environment`
-3. Tests: `private/.venv/bin/python -B -m pytest -q -p no:cacheprovider tests` (13 tests).
-4. Sealed run: `private/.venv/bin/python scripts/run_extension.py <run-id>` (about 4 minutes on one core; needs the instrumented binary at private/upstream/cosine_dump/build/a.out). Amendments: `scripts/run_amendment_1.py <run-id>` and `scripts/run_amendment_2.py <run-id>`.
-5. Validators: `private/.venv/bin/python validate/validate_extension.py main-1 <out.json>`, and `validate/validate_amendment_1.py` and `validate/validate_amendment_2.py` for the amendments (validate/README.md has the arguments).
-6. Rerun comparison: `private/.venv/bin/python validate/compare_rerun.py main-1 <run-id> <out.json> '[]'`
-7. Price basis: `private/.venv/bin/python scripts/compare_reserved_prices.py` (needs the saved public price rows; scripts/README.md).
-8. Site: `cd website && npm ci && npm run build && npm run check && npm run preview` (serves on 127.0.0.1).
+From the repository root, with Python 3 and the locked Node dependencies available:
+
+```sh
+cd website
+npm ci
+SITE_URL=https://harsh-cosine-price-study.dhruv249983.chatgpt.site npm run build
+npm run check
+npm run preview
+```
+
+The build checks the distributed inputs, reconstructs the regional choices from saved configuration dumps and compares all 40 region-pair rates with the saved run. It explicitly reports the original execution receipts withheld from this release. Those checks do not reproduce the original executions or establish that the original protocol seal matches this path-redacted copy.
+
+After exporting a comparison from the explorer, check it from the repository root:
+
+```sh
+python3 website/tools/check_export.py /path/to/comparison.json
+```
+
+The checker compares the exported picks, costs, change flags and counts with the bundled saved configurations. It also checks the data hash and the recorded claim IDs.
+
+## Python checks and historical experiments
+
+The analysis environment pins CPython 3.13 and its dependencies. To install it outside the sealed environment directory, run from the repository root:
+
+```sh
+UV_PROJECT_ENVIRONMENT="$PWD/private/.venv" uv sync --frozen --project environment
+PYTHONPATH=vendor private/.venv/bin/python -B -m pytest -q -p no:cacheprovider tests
+```
+
+The 13 tests include small synthetic selection cases, price-multiplier generation and a bootstrap exercise. They do not rerun the research cohort or measure model accuracy. The vendored `prt.integrity` module supplies hashes and run receipts; the full original toolkit CLI and scheduler are not included.
+
+The original experiment runners require upstream binaries and private inputs that are absent here. Their seal checks are expected to reject this publication copy. Keep the original seals and results intact; use a separate execution copy and a new protocol if reconstructing an experiment. The historical methods and limitations are in PROTOCOL.md, BASELINE_FIDELITY.md, environment/README.md and SOURCE_RELEASE_NOTES.md. The saved validators also include resampling, so they are separate from the website and export checks above.
 
 ## Evidence labels
 
@@ -58,6 +82,6 @@ Each claim in CLAIMS.md carries one label: `actual local execution` (ran here), 
 
 This project is not affiliated with or endorsed by the Cosine authors or Harvard University.
 
-## Running the scripts from this repository
+## Helper imports
 
-The scripts import one helper module, prt.integrity (file hashes and run receipts), which is included in vendor/prt/. Run them from the repository root with PYTHONPATH=vendor, for example `PYTHONPATH=vendor python3 -B scripts/<script>.py`. Where a command above sets PYTHONPATH=../../toolkit, use PYTHONPATH=vendor instead.
+When inspecting Python scripts from the repository root, use `PYTHONPATH=vendor` for the included hash and receipt helpers. This resolves imports only; it does not supply the missing upstream binary, original toolkit services or a matching original execution seal.

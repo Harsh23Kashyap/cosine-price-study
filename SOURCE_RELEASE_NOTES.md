@@ -2,7 +2,7 @@
 
 This archive contains a release copy of the study. The original sealed files and first-run records are retained unchanged in the supplied local package. This copy removes absolute workstation paths. It does not replace or reseal the originals.
 
-The original freeze manifests remain historical records. Checking the original seal against this release copy reports changed protocol paths and missing private build inputs; it must not be presented as a matching original seal. The release has its own MANIFEST.sha256 for its actual bytes.
+The original freeze manifests remain historical records. Checking the original seal against this release copy reports changed protocol paths and missing private build inputs; it must not be presented as a matching original seal. MANIFEST.sha256 is the earlier publication inventory. After the setup-guide correction below, RELEASE_FILES.sha256 records the current distributed files; neither inventory replaces an original execution seal.
 
 The upstream Cosine implementation has no stated license. Its source, binaries, raw acquisition files and source-diff excerpts are withheld. The exported selection and repricing implementations are the study's own code. Build receipts requiring the withheld upstream inputs cannot be reproduced from this archive alone. Source references and published model outputs remain available.
 
@@ -126,3 +126,7 @@ Simplified comparison wording, headings and loading help, and labelled the saved
 The public website builder now reads RELEASE_COPY_PROVENANCE.json. It accepts only the exact original-to-release hash mappings listed there, and explicitly identifies the 38 withheld execution receipts. The 38 mapped workload records differ only in their command's executable path; their workload parameters and binary hashes match the originals. Missing or changed inputs outside these exact mappings still fail. A successful public projection verifies the distributed results and selection rule; it does not revalidate the withheld original executions or the original protocol seal. The original strict projector was separately run against the unchanged local archive. Its scientific fields agree with the public data; the public data retains the earlier C48 qualification from "at most 0.5%" to "up to about 0.5%" and its corresponding data hash.
 
 No model call, cloud benchmark run, new price acquisition, statistical resampling or research experiment was run for this revision.
+
+## Setup-guide correction
+
+The setup guides now distinguish the public website and saved-export checks from the historical experiment runners. The old build_env.sh is retained unchanged: its relative paths after directory changes are unsuitable as a portable installer. The original upstream source, binary and instrumentation patch remain withheld, and the public copy does not match the historical execution seals. The guides use an external private/.venv and identify the vendored helper as an import dependency rather than the complete original toolkit. The website build example supplies the actual hosted URL; noindex remains intentional. No scientific source, saved result, historical failure or protocol seal changed.

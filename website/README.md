@@ -1,14 +1,22 @@
 # Cosine price study website
 
-A static site for the reproduction and price study of the Cosine cost models. Vite and TypeScript, the tasteskill page kit in `public/kit/`, fonts self-hosted through @fontsource.
+The static Vite and TypeScript explorer compares saved configurations under the code's 2021 rates and saved 2026 regional price ratios. It does not make live provider calls or run Cosine in the visitor's browser.
 
-- `npm ci && npm run build` writes `dist/` (index.html, 404.html, data.json, robots.txt, share.png; no sitemap). `build/project_data.py` writes `public/data.json` from the validated results only and stops if a validation failed or an input changed.
-- `npm run check` compares `dist/data.json` back to claims.json and the sealed run.
-- `python3 website/tools/check_export.py <file>` (from the package folder) accepts an exported comparison only if the bundled data reproduces every field.
-- `SITE_URL` sets the address used for the share card and the canonical link (default: the proposed https://cosine-price-study.pages.dev/). The page stays `noindex` until it is published.
-- `SITE_BASE` sets the path the host serves the site under (default `/`).
-- No sitemap, by the hosting rule for this study. `verify.mjs` from the /ui skill requires `/sitemap.xml`, so on this build it reports exactly one failure, "/sitemap.xml returns HTTP 404"; every other verify check passes. That failure is the rule being followed, not a defect.
+From this website directory:
 
-The default base is the domain root, so not-found assets also load at nested missing addresses. Set SITE_BASE to an absolute path prefix for a subpath deployment.
+```sh
+npm ci
+SITE_URL=https://harsh-cosine-price-study.dhruv249983.chatgpt.site npm run build
+npm run check
+npm run preview
+```
 
-Public release builds use `../RELEASE_COPY_PROVENANCE.json` to verify the exact path-redacted workload records. The file also lists withheld original execution receipts by hash. The build reports those receipts as unverified executions; it does not treat them as a matching original protocol seal. Unlisted missing inputs and changed release bytes still stop the build. Run `python3 website/tools/test_release_inputs.py` from the repository root to check this boundary without running the study.
+`build/project_data.py` reads the saved dumps, reconstructs choices for 40 regional scenarios, checks them against the saved rates and writes public/data.json. Vite builds dist/. The projection checker compares the built data with the claims, saved rates, counts and source hashes. The checks do not independently reconstruct every historical analysis interval.
+
+The public builder uses ../RELEASE_COPY_PROVENANCE.json for exact path-redacted input mappings and explicitly lists the withheld execution receipts. It rejects other missing or changed inputs. A passing build verifies this distributed projection; it does not verify the original execution seal or reproduce withheld executions. From the repository root, `python3 website/tools/test_release_inputs.py` checks this boundary without running the study.
+
+After downloading a comparison, run `python3 website/tools/check_export.py /path/to/comparison.json` from the repository root. It recomputes the exported case using the bundled configurations.
+
+SITE_URL sets the canonical and share-card address. Supply the live URL above: the retained configuration defaults to a proposed pages.dev address. SITE_BASE defaults to `/`; set an absolute prefix for a subpath deployment. The page remains noindex by design even when published, and this study's hosting configuration intentionally has no sitemap. An external check that requires a sitemap will therefore report it missing.
+
+The page kit is in public/kit/. Fonts are self-hosted; required licences are listed in THIRD_PARTY_NOTICES.md. Source downloads are packaged after the release copy so the archive never includes itself.
