@@ -134,3 +134,19 @@ The setup guides now distinguish the public website and saved-export checks from
 ## Explorer scope clarification
 
 The explorer now states that it selects from saved configurations at saved regional price ratios and excludes migration costs and transition time. The technical report treats dynamic switching costs as a separate problem (Section 10). The export help now gives the checker path from the repository root and describes its checks of choices, costs and counts. This is a presentation clarification; the selection rule, saved data, numerical results and export schema are unchanged.
+
+## Rerun command path correction
+
+The nine second-rerun workload manifests use relative executable paths. Their workload arguments and recorded binary hashes are unchanged.
+
+| File | Original SHA-256 | Release SHA-256 |
+|---|---|---|
+| results/extension/rerun-2/continua/workload-A/workload.json | 4b226f7e4358630ce3a33c9c051e90938ea02d94db26bee7d03dba9357569f1d | 4730367cbbb55c91c1491783f01de60508b8716675a211689c5efed1be23c5eb |
+| results/extension/rerun-2/continua/workload-B/workload.json | 3a2083e12dcf2225c0bbacc8008db5294b6e7d189caa938b4b72cc21a1f9b0d5 | 14db0b8b9e91539ae30277b24e0075557db15a802cfe6a90aab3c27da7be03ea |
+| results/extension/rerun-2/continua/workload-C/workload.json | 60a4ae08a2f85a49144d82381741b11026d907b7504c4664414d7ba8abdba2f3 | 844d13cea3d4bb22e85cc12f31a693df3702cf46aa3d749005eb0f012cef3f0a |
+| results/extension/rerun-2/continua/workload-E/workload.json | b31b3e984f6f523400878159f55e4b9df079f7c2cb914e13f0531073b4d8e5ca | e4d8ef9172466f850fe1446fab2e5586384f8cc7710adaff98f651d377a19cd0 |
+| results/extension/rerun-2/continua/workload-F/workload.json | 567553ef959205901f30f78d2b13cc2992b17f02dda867e36bd36459377f08b5 | 3bde54cefd267dc7ee0ff4a7cceb98ef2378a68a2fdbc83ac35d5fd34a43723c |
+| results/extension/rerun-2/continua/workload-G/workload.json | 5568abf7072e615aab2b037d2155e07701e95f0fc62226494ef6c3c4e1b10de2 | f95d755367d4744f14ee72ec25af61bd2d3dba5c74edaf5bd0aa750485928938 |
+| results/extension/rerun-2/continua/workload-H/workload.json | 75bbdc8456d3791f70ebba7ef2090f1186575d172295b0ec4ec64c4bea026be9 | b9dea32d2fe2f7e589203662bb3f1a9e7531325c27efb0412bca25627b165c0e |
+| results/extension/rerun-2/continua/workload-I/workload.json | 0be8d269548910f9a418430dc880c670dff035214c8b62e6bfedb0f4e41e577d | cac6f529d2a81ad9e0e9738a208a4998c76bdedbe20697bece17a679d4f5dfdf |
+| results/extension/rerun-2/continua/workload-J/workload.json | 43caec88fff288046af584d3b7727b3c19c70eb19495dd784a7553dbf4202190 | 08028135364add0a8e7f91c9ef4883c49dc4477a1af7516495055562a7dccd95 |
